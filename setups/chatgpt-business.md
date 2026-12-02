@@ -1,6 +1,6 @@
 # Set up ChatGPT Business for a small team
 
-A step-by-step checklist for an owner or office manager. It covers buying a workspace for 2 to 5
+A step-by-step checklist for an owner or office manager. It covers buying a workspace for 1 to 5
 people, keeping your data private, and making sure AI asks before it sends, posts or pays.
 
 - **Time needed:** about 45 minutes
@@ -20,9 +20,11 @@ people, keeping your data private, and making sure AI asks before it sends, post
 Source: [OpenAI Business FAQ](https://help.openai.com/en/articles/8542115-chatgpt-business-general-faq).
 
 - Prices are in US dollars, and they vary by country.
-- OpenAI's [sign-up help](https://help.openai.com/en/articles/8980713-signing-up-for-chatgpt-business) says you can start with **1** seat, while its
-  [pricing page](https://chatgpt.com/pricing) says "starting at 2 users." Checkout shows the real minimum. Two seats, you plus one staff member,
-  is a sensible start either way: **$40 a month billed yearly, or $50 billed monthly.**
+- **You can start with 1 seat.** OpenAI's [sign-up help](https://help.openai.com/en/articles/8980713-signing-up-for-chatgpt-business)
+  says so, and a 1-seat workspace went through checkout when we tested it on December 2, 2026.
+  OpenAI's [pricing page](https://chatgpt.com/pricing) still says "starting at 2 users", but that
+  wasn't enforced. Running the business alone? Buy 1 seat: **$20 a month billed yearly, or $25
+  billed monthly.** Add staff seats when they need them.
 - Some accounts are offered a **free month for up to 5 Standard seats** at sign-up. It needs a
   card, and it renews automatically unless you cancel ([OpenAI](https://help.openai.com/en/articles/8980713-signing-up-for-chatgpt-business)).
 - **Paid extras:** past the included usage, ChatGPT can draw on paid workspace credits if your
