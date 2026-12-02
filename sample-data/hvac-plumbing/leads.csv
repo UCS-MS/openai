@@ -1,0 +1,31 @@
+lead_id,received_at,channel,request_text,service_area,urgency,first_response_minutes,outcome
+L-001,2026-09-29 08:12,web form,Our AC is running but the house won't get below 80. Can someone look at it this week?,in area,soon,9,booked
+L-002,2026-09-30 19:40,web form,Water heater is leaking from the bottom. I shut the water off to it for now. Need someone ASAP.,in area,emergency,735,lost - went elsewhere
+L-003,2026-10-01 10:25,phone message,Calling about a furnace tune-up before it gets cold. Please call me back.,in area,flexible,22,booked
+L-004,2026-10-03 14:05,email,Looking for a quote to replace our old furnace. It still works but it's loud and rattles.,in area,flexible,2820,lost - went elsewhere
+L-005,2026-10-05 07:48,phone message,Kitchen sink is completely clogged and we have company coming Saturday.,in area,soon,14,booked
+L-006,2026-10-07 21:15,email,Toilet keeps running and now it's overflowing a little. Can someone come tomorrow?,in area,soon,640,lost - went elsewhere
+L-007,2026-10-09 16:50,phone message,"Our basement drain is backing up. Please call, I'll be home all evening.",in area,emergency,11,booked
+L-008,2026-10-10 09:30,web form,Need an estimate to replace our 14-year-old water heater with a 50 gallon.,in area,soon,25,"quoted, waiting"
+L-009,2026-10-11 11:20,email,Furnace is banging loudly every time it starts up. Is that dangerous? Please advise.,in area,soon,,lost - no reply
+L-010,2026-10-13 13:10,web form,We run a small restaurant and the rooftop cooling unit stopped. Can you come today?,in area,emergency,12,not a fit
+L-011,2026-10-14 18:05,phone message,No hot water since this morning. Please call me back.,in area,soon,,lost - no reply
+L-012,2026-10-15 09:00,email,Can I get a price on clearing the main drain? Slow drains in every bathroom.,in area,soon,17,booked
+L-013,2026-10-17 08:40,phone message,Saw your furnace tune-up special. Weekdays after 4 work best for us.,in area,flexible,35,booked
+L-014,2026-10-18 19:25,phone message,Our furnace quit and it's 38 degrees out tonight. Please call right away.,in area,emergency,7,booked
+L-015,2026-10-21 22:10,email,Water is dripping through the ceiling under our upstairs bathroom.,in area,emergency,,lost - no reply
+L-016,2026-10-22 15:30,phone message,Garbage disposal quit and just hums. Can someone replace it?,in area,soon,52,lost - went elsewhere
+L-017,2026-10-24 15:45,web form,One side of the house is always cold and the thermostat seems off. Can someone check it?,in area,flexible,,lost - no reply
+L-018,2026-10-27 17:35,email,What does a furnace tune-up cost? And do you clean ducts?,in area,flexible,840,"quoted, waiting"
+L-019,2026-10-29 20:50,phone message,I smell gas in the basement near the furnace. Not sure what to do.,in area,emergency,4,booked
+L-020,2026-10-31 10:10,web form,Looking for a quote on a new AC at a rental property about 50 miles out.,outside area,flexible,45,not a fit
+L-021,2026-11-02 12:15,phone message,Our water heater is 12 years old and rusty at the bottom. I'd like a price on a 40 gallon.,in area,soon,16,booked
+L-022,2026-11-03 21:30,email,The pilot on our water heater is out and won't relight. Can someone come this week?,in area,soon,575,lost - went elsewhere
+L-023,2026-11-05 09:40,web form,Furnace is blowing cold air. Please call me.,in area,soon,8,booked
+L-024,2026-11-07 13:20,phone message,Furnace keeps turning on and off every couple of minutes. Weekends are the only time we're home.,in area,soon,,lost - no reply
+L-025,2026-11-10 14:00,email,"Looking for a quote on installing thermostats, one for each floor.",in area,flexible,40,"quoted, waiting"
+L-026,2026-11-14 18:30,web form,No heat and the house is down to 55. We have a baby at home.,in area,emergency,6,booked
+L-027,2026-11-15 10:05,email,Can you flush our water heater? Also a slow drip under the kitchen sink.,in area,flexible,1560,lost - went elsewhere
+L-028,2026-11-16 07:25,web form,We're building a new house and need a quote for the plumbing rough-in.,in area,flexible,21,not a fit
+L-029,2026-11-19 20:15,email,Our 50 gallon water heater is leaking slowly. What would a replacement cost?,in area,soon,700,lost - went elsewhere
+L-030,2026-11-22 16:20,phone message,Is anyone available this week to look at our furnace? It smells like burning dust.,in area,soon,,lost - no reply

@@ -1,0 +1,12 @@
+process,unit,rate,notes
+Plasma cutting,hour,135.00,Includes operator and programming; consumables included
+Laser cutting (flat sheet),hour,165.00,Sheet and light plate only; no tube laser
+Sawing,hour,85.00,"Band saw; tube, bar, angle and beam"
+Press brake forming,hour,120.00,175-ton brake; new tooling is quoted separately
+MIG welding,hour,95.00,Certified welders; fixtures extra if needed
+TIG welding,hour,110.00,Thin material and exposed seams
+Powder coat,sq ft,2.75,"Standard colors, one coat; special colors quoted"
+Assembly,hour,80.00,"Hardware install, sub-assemblies, light fit-up"
+Minimum order charge,order,250.00,Applies when the job total comes in under this
+Rush fee,percent,25,Added to the job total; Walt approves each rush
+Material markup,percent,15,Added to material cost; see the escalation clause

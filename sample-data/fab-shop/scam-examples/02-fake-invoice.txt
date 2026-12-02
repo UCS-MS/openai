@@ -1,0 +1,27 @@
+From: Billing <billing@cutting-supply.example>
+To: ap@example.com
+Date: Wed, Dec 2, 2026 6:41 AM
+Subject: URGENT: Invoice 3351 past due, laser tube cutting consumables
+
+Hello Accounts Payable,
+
+Our records show invoice 3351 is unpaid. Please see the details below and pay today to avoid
+a 15% late fee and a hold on your account.
+
+  Invoice: 3351
+  PO reference: 2290-L
+  Description: Laser tube cutting consumables (nozzles, lenses, ceramic rings), 1 lot
+  Amount due: $486.20
+  Due: Today, December 2, 2026
+
+Pay online here: pay-portal.example/invoice/3351
+Or by ACH to the account shown on the attached invoice.
+
+If you have already paid, please disregard this notice and send your remittance so we can
+close the file.
+
+Thank you,
+
+Example Cutting Supply
+Billing Department
+(555) 555-0152

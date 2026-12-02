@@ -1,0 +1,26 @@
+prospect_id,type,distance_miles,what_they_make,likely_needs,size,how_found,notes
+Prospect 01,trailer manufacturer,40,Flatbed and utility trailers,"Cut-to-length frame members, crossmembers, brackets, powder coat",65,trade directory,Good fit; buys steel in volume. Likely wants repeat releases
+Prospect 02,farm equipment maker,55,Tillage tools and hitches,"Heavy plate brackets, formed guards, welded hitches",90,trade directory,"Strong fit. Seasonal, so busiest in winter"
+Prospect 03,conveyor builder,25,Light-duty conveyor frames,"Side rails, supports, guards, powder coat",45,referral,Strong fit; Customer 001 mentioned them
+Prospect 04,truck body upfitter,30,Service bodies and toolbox mounts,"Mounting brackets, formed panels, small weldments",35,web search,Good fit; many small repeat parts
+Prospect 05,HVAC equipment maker,70,Rooftop unit frames and curbs,"Formed sheet, tube frames, powder coat",120,trade directory,"Fit; sheet-heavy, may want laser"
+Prospect 06,playground equipment maker,60,Steel play structures,"Tube bending-free weldments, brackets, powder coat",40,web search,Fit if no tube bending; powder coat is the draw
+Prospect 07,grain handling equipment maker,85,Augers and bin accessories,"Plate parts, hoppers, guards",75,referral,"Strong fit, farm tie-in"
+Prospect 08,solar racking installer,35,Ground-mount racking,"Cut and punched tube, brackets",25,job board posting,"Fit; hiring welders, so may be overloaded"
+Prospect 09,fence and gate contractor,20,Commercial gates and railing,"Gate frames, posts, brackets, powder coat",12,web search,"Good fit; small jobs, quick turn"
+Prospect 10,general contractor,15,Light commercial buildings,"Stair railings, lintels, embeds",30,referral,Fit for small structural parts only; engineering stays with them
+Prospect 11,stair and railing contractor,22,Interior and exterior stairs,"Stringers, handrail frames, brackets",15,trade directory,Good fit; wants fast quotes
+Prospect 12,agricultural implement dealer,45,Equipment sales and repair,"Replacement brackets, guards, one-offs",28,referral,"Moderate fit; many one-off parts, low volume"
+Prospect 13,mining equipment supplier,120,Wear plates and mounts,"Heavy plate cutting, weldments",150,trade directory,Far for deliveries; heavy plate may exceed our limits
+Prospect 14,machine shop,18,Precision machined parts,Overflow cutting and forming,22,job board posting,Partner more than customer; send them overflow only if asked
+Prospect 15,food processing equipment maker,50,Stainless washdown tables,Sanitary stainless welding,55,trade directory,"Poor fit: needs food-grade sanitary stainless welding, which we don't do"
+Prospect 16,boat dock and marine hardware maker,65,Dock frames and hardware,Anodized aluminum parts,20,web search,Poor fit: needs aluminum anodizing
+Prospect 17,signage and display company,28,Illuminated signs and frames,Anodized aluminum frames,14,web search,Poor fit: aluminum anodizing
+Prospect 18,trailer manufacturer,240,Livestock trailers,Frame parts and gates,80,trade directory,Poor fit: too far for freight to make sense
+Prospect 19,equipment maker,310,Specialty vehicle bodies,Plate and formed parts,200,job board posting,Poor fit: too far; revisit only if they ask
+Prospect 20,hobby welding shop,8,Custom grills and yard art,Occasional cut parts,3,web search,"Poor fit: too small, would rarely meet the order minimum"
+Prospect 21,garage door hardware maker,38,Residential door brackets,High-volume small stamped-style parts,150,job board posting,"Poor fit: needs stamping and progressive dies, not job-shop work"
+Prospect 22,steel erector,33,Structural steel erection,Field work and shop-welded connections,60,referral,"Partial fit: we can make plates and clips, but we don't do field erection"
+Prospect 23,equipment skid builder,52,Pump and tank skids,"Base frames, brackets, powder coat",38,trade directory,Good fit; recurring base frames
+Prospect 24,school bus and shuttle upfitter,42,Wheelchair lifts and seat rails,"Rails, brackets, formed panels",30,job board posting,"Good fit; may need quality paperwork, ask Walt"
+Prospect 25,lawn and turf equipment maker,58,Mower decks and attachments,"Formed decks, welded frames, powder coat",85,web search,Strong fit; powder coat plus welding

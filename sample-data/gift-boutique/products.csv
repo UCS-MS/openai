@@ -1,0 +1,61 @@
+sku,product,category,supplier,unit_cost,retail_price,on_hand,reorder_point,reorder_qty
+CAN-101,"Soy candle, 8 oz, cedar",Candles,Supplier A,6.40,16.00,19,19,48
+CAN-102,"Soy candle, 8 oz, vanilla",Candles,Supplier A,6.40,16.00,26,11,24
+CAN-103,"Soy candle, 8 oz, pine and fir",Candles,Supplier A,6.60,16.00,7,27,48
+CAN-104,"Soy candle, 12 oz, amber",Candles,Supplier A,9.75,24.00,16,9,18
+CAN-105,"Soy candle, 4 oz travel tin, lavender",Candles,Supplier A,3.60,9.00,30,11,24
+CAN-106,"Beeswax taper candles, pair",Candles,Supplier A,4.50,11.00,6,3,6
+CAN-107,"Tealight set, 12 pack, unscented",Candles,Supplier A,2.00,5.00,5,4,6
+CAN-108,"Candle snuffer, brass",Candles,Supplier A,3.80,9.50,14,0,0
+CRD-201,"Greeting card, birthday, assorted",Cards,Supplier B,1.40,3.50,35,14,36
+CRD-202,"Greeting card, thank you, assorted",Cards,Supplier B,1.40,3.50,16,9,24
+CRD-203,"Greeting card, sympathy",Cards,Supplier B,1.40,3.50,10,3,6
+CRD-204,"Holiday card box, 10 count, snowflake",Cards,Supplier B,5.75,14.00,11,14,42
+CRD-205,"Holiday card box, 10 count, evergreen",Cards,Supplier B,5.75,14.00,35,10,24
+CRD-206,"Gift tags, set of 12",Cards,Supplier B,1.60,4.00,22,6,12
+STA-301,"Notebook, A5 dotted, linen cover",Stationery,Supplier B,4.90,12.00,25,10,24
+STA-302,"Notebook, pocket size, 3 pack",Stationery,Supplier B,3.40,8.00,9,4,6
+STA-303,"Gel pen set, 6 colors",Stationery,Supplier B,3.20,8.00,21,7,18
+STA-304,"Weekly planner, 2027",Stationery,Supplier B,7.40,18.00,10,15,48
+STA-305,"Sticky note set, floral",Stationery,Supplier B,2.60,6.00,5,3,6
+STA-306,"Washi tape, 5 roll set",Stationery,Supplier B,2.80,7.00,14,5,12
+STA-307,"Leather bookmark, embossed",Stationery,Supplier B,3.00,7.00,22,0,0
+STA-308,"Desk calendar, 2026",Stationery,Supplier B,6.00,15.00,18,0,0
+HOM-401,"Ceramic mug, 12 oz, speckled",Home Goods,Supplier C,5.00,12.00,18,18,60
+HOM-402,Stoneware bowl set of 2,Home Goods,Supplier C,11.50,28.00,14,5,12
+HOM-403,"Linen tea towel, 2 pack",Home Goods,Supplier C,5.75,14.00,13,6,12
+HOM-404,"Cotton throw blanket, 50 x 60 in",Home Goods,Supplier C,17.00,42.00,15,5,12
+HOM-405,"Wooden cutting board, small",Home Goods,Supplier C,9.00,22.00,9,4,6
+HOM-407,"Ceramic planter, 4 in",Home Goods,Supplier C,4.80,12.00,16,5,12
+HOM-408,Ceramic diffuser with oil set,Home Goods,Supplier C,11.50,28.00,11,5,12
+HOM-409,"Photo frame, 5 x 7, wood",Home Goods,Supplier C,5.20,13.00,16,0,0
+HOM-410,"Coaster set of 4, cork",Home Goods,Supplier C,3.40,8.00,20,7,18
+CRF-501,"Hand-poured soap bar, oatmeal",Crafts,Supplier D,2.40,6.00,14,6,12
+CRF-502,"Wildflower honey, 8 oz jar",Crafts,Supplier D,5.00,12.00,13,6,12
+CRF-503,Hand-stamped canvas tote bag,Crafts,Supplier D,6.20,15.00,13,5,12
+CRF-504,"Woven basket, small",Crafts,Supplier D,9.00,22.00,4,3,6
+CRF-505,Hand-knit beanie,Crafts,Supplier D,9.00,22.00,7,4,6
+CRF-506,"Macrame wall hanging, small",Crafts,Supplier D,10.50,26.00,9,0,0
+JWL-601,"Stud earrings, gold-tone",Jewelry,Supplier D,4.80,12.00,13,7,18
+JWL-602,"Pendant necklace, silver-tone",Jewelry,Supplier D,8.00,20.00,13,7,18
+JWL-603,"Beaded bracelet, assorted",Jewelry,Supplier D,4.20,10.00,18,9,24
+JWL-604,"Hoop earrings, medium",Jewelry,Supplier D,5.60,14.00,8,4,12
+JWL-605,"Stackable rings, set of 3, adjustable",Jewelry,Supplier D,4.40,11.00,20,0,0
+KID-701,"Wooden stacking blocks, 24 piece",Kids,Supplier E,11.00,26.00,11,4,12
+KID-702,"Plush bear, 10 in",Kids,Supplier E,7.50,18.00,14,21,84
+KID-703,Coloring book and crayon set,Kids,Supplier E,3.20,8.00,28,9,24
+KID-704,"Jigsaw puzzle, 100 piece, animals",Kids,Supplier E,6.00,15.00,19,6,12
+KID-705,Board book set of 3,Kids,Supplier E,6.20,15.00,17,7,18
+KID-706,"Bath toy set, 4 ducks",Kids,Supplier E,3.60,9.00,9,3,6
+KID-707,"Dress-up cape, felt",Kids,Supplier E,8.00,20.00,11,0,0
+KID-708,"Wooden train set, 20 piece",Kids,Supplier E,14.00,34.00,11,11,36
+SEA-801,"Glass ornament, snowflake",Seasonal,Supplier F,3.20,8.00,38,12,30
+SEA-802,Felt ornament set of 3,Seasonal,Supplier F,5.75,14.00,28,8,18
+SEA-803,"Faux pine wreath, 14 in",Seasonal,Supplier F,14.00,35.00,14,5,12
+SEA-804,Knit stocking,Seasonal,Supplier F,7.40,18.00,23,6,12
+SEA-805,"Kraft gift wrap roll, 20 sq ft",Seasonal,Supplier F,3.20,8.00,32,10,24
+SEA-806,"Gift bag, medium, assorted",Seasonal,Supplier F,1.60,4.00,79,23,60
+SEA-807,Red velvet ribbon spool,Seasonal,Supplier F,2.00,5.00,31,13,30
+SEA-808,Autumn leaf garland,Seasonal,Supplier F,5.00,12.50,26,0,0
+SEA-809,"Bat string lights, battery",Seasonal,Supplier F,4.50,11.00,30,0,0
+SEA-810,Wooden advent calendar,Seasonal,Supplier F,12.00,30.00,8,18,48

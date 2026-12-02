@@ -1,0 +1,16 @@
+material,unit,current_cost,supplier
+A36 plate 1/4 in,lb,0.662,Supplier B
+A36 plate 3/8 in,lb,0.648,Supplier B
+A36 plate 1/2 in,lb,0.638,Supplier B
+HR sheet 11 ga (4x8),sheet,76.91,Supplier A
+HR sheet 14 ga (4x8),sheet,58.90,Supplier A
+CR sheet 16 ga (4x8),sheet,84.47,Supplier B
+Square tube 1x1x1/8,ft,1.46,Supplier C
+Square tube 2x2x1/8,ft,2.95,Supplier C
+Rectangular tube 2x4x1/4,ft,6.85,Supplier C
+Angle 2x2x1/4,ft,2.61,Supplier D
+Flat bar 2x1/4,ft,1.92,Supplier D
+Round bar 1 in,ft,4.10,Supplier D
+Channel C3x4.1,ft,5.35,Supplier A
+MIG wire ER70S-6 0.035,lb,2.32,Supplier D
+Powder coat standard colors,lb,9.40,Supplier E

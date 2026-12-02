@@ -1,0 +1,35 @@
+From: Supplier B Accounts <accounts@supp1ierb.example>
+Reply-To: payments-update@supp1ierb.example
+To: ap@example.com
+Date: Tue, Dec 1, 2026 8:12 AM
+Subject: Important: updated banking details for open invoice SB-20817
+
+Hello,
+
+Thank you for your continued business with Supplier B.
+
+We have recently moved our accounts to a new bank as part of a system upgrade. Effective
+immediately, all payments should be sent to our new account. Our previous account is being
+closed and any payment sent to it may be delayed or returned.
+
+Open invoice: SB-20817
+Amount due: $14,860.00
+Original due date: December 15, 2026
+
+To avoid late fees and any interruption to your material deliveries, please remit today,
+December 1, to the following account:
+
+  Bank: Example Regional Bank
+  Account name: Supplier B Materials
+  Account number: 000123456789
+  Routing number: 000000000
+
+Please reply to this email once the payment has been released so we can apply it right away.
+We are unable to take calls about this change this week while our systems migrate. Email is the
+best way to reach us.
+
+Kind regards,
+
+Accounts Receivable
+Supplier B
+Phone: (555) 555-0147

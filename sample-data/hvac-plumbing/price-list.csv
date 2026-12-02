@@ -1,0 +1,21 @@
+code,service,unit,price,notes
+FEE-SVC,Service call / diagnostic fee,per visit,89.00,Covers the visit and finding the problem. Waived if you approve the work on the same visit
+LAB-HR,"Hourly labor, one technician",per hour,125.00,For repairs that aren't a flat-rate job. Billed in half-hour steps after the first hour
+MULT-AH,After-hours and emergency multiplier,multiplier,1.5,"Applies to the service call fee and hourly labor on work outside regular hours, on Sundays and on holidays. Not applied to flat-rate jobs, equipment or parts"
+MARKUP-PARTS,Parts and materials markup,percent,30,Parts and materials are billed at our cost plus 30%
+HVAC-AC-TUNE,Air conditioner tune-up,flat rate,149.00,"Clean, inspect and test. Best booked in spring"
+HVAC-FUR-TUNE,Furnace tune-up,flat rate,129.00,"Clean, inspect and test. Regular price"
+HVAC-FUR-TUNE-SPL,"Furnace tune-up, seasonal special",flat rate,99.00,"October 1 through December 31, 2026 only"
+HVAC-THERM,Thermostat install,flat rate,175.00,Labor only. A thermostat from us is extra at cost plus 30%
+HVAC-CAP,Air conditioner capacitor replacement,flat rate,265.00,Part included
+HVAC-REPL,Furnace or air conditioner replacement,estimate,quote only,"Free in-home estimate. Dana quotes it on site, never by email or phone"
+PLB-DRAIN,"Drain clearing, sink, tub or shower",flat rate,189.00,One drain. Includes a camera look if needed
+PLB-DRAIN-MAIN,Main line drain clearing,flat rate,325.00,Clears the main line to the street or septic connection
+PLB-TOILET,Toilet replacement,flat rate,225.00,Labor and haul-away of the old toilet. A toilet from us is extra at cost plus 30%
+PLB-FAUCET,Faucet replacement,flat rate,195.00,Labor per faucet. A faucet from us is extra at cost plus 30%
+PLB-DISP,Garbage disposal replacement,flat rate,215.00,Labor. A disposal from us is extra at cost plus 30%
+PLB-VALVE,Shutoff valve or supply line replacement,flat rate,165.00,Per fixture. Parts included
+PLB-WH-FLUSH,Water heater flush,flat rate,149.00,Tank-style water heaters
+WH-40,"Water heater install, 40-gallon tank",flat rate,1650.00,"Unit, install, permit and haul-away. Same fuel type as the old one. Deposit required"
+WH-50,"Water heater install, 50-gallon tank",flat rate,1950.00,"Unit, install, permit and haul-away. Same fuel type as the old one. Deposit required"
+WH-TANKLESS,"Water heater install, tankless",flat rate,4950.00,"Unit, install, permit and haul-away. Gas line or venting changes are quoted separately on site. Deposit required"

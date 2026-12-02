@@ -1,0 +1,251 @@
+week_starting,supplier,item,unit,price
+2026-09-28,Supplier A,A36 plate 1/2 in,lb,0.627
+2026-09-28,Supplier B,A36 plate 1/2 in,lb,0.642
+2026-09-28,Supplier A,A36 plate 1/4 in,lb,0.639
+2026-09-28,Supplier B,A36 plate 1/4 in,lb,0.655
+2026-09-28,Supplier C,A36 plate 1/4 in,lb,0.662
+2026-09-28,Supplier A,Angle 2x2x1/4,ft,2.72
+2026-09-28,Supplier D,Angle 2x2x1/4,ft,2.64
+2026-09-28,Supplier B,CR sheet 16 ga,sheet,84.57
+2026-09-28,Supplier C,CR sheet 16 ga,sheet,85.89
+2026-09-28,Supplier C,Grinding discs 4.5 in (box of 25),box,50.16
+2026-09-28,Supplier D,Grinding discs 4.5 in (box of 25),box,47.07
+2026-09-28,Supplier E,Grinding discs 4.5 in (box of 25),box,48.82
+2026-09-28,Supplier A,HR sheet 11 ga,sheet,76.48
+2026-09-28,Supplier B,HR sheet 11 ga,sheet,78.19
+2026-09-28,Supplier C,HR sheet 11 ga,sheet,80.01
+2026-09-28,Supplier D,MIG wire ER70S-6 0.035,lb,2.30
+2026-09-28,Supplier E,MIG wire ER70S-6 0.035,lb,2.40
+2026-09-28,Supplier B,Powder coat standard colors,lb,9.93
+2026-09-28,Supplier D,Powder coat standard colors,lb,9.61
+2026-09-28,Supplier E,Powder coat standard colors,lb,9.36
+2026-09-28,Supplier D,Shielding gas 75/25 cylinder,cylinder,59.91
+2026-09-28,Supplier E,Shielding gas 75/25 cylinder,cylinder,57.16
+2026-09-28,Supplier A,Square tube 2x2x1/8,ft,3.17
+2026-09-28,Supplier B,Square tube 2x2x1/8,ft,3.12
+2026-09-28,Supplier C,Square tube 2x2x1/8,ft,2.97
+2026-10-05,Supplier A,A36 plate 1/2 in,lb,0.628
+2026-10-05,Supplier B,A36 plate 1/2 in,lb,0.641
+2026-10-05,Supplier A,A36 plate 1/4 in,lb,0.640
+2026-10-05,Supplier B,A36 plate 1/4 in,lb,0.656
+2026-10-05,Supplier C,A36 plate 1/4 in,lb,0.664
+2026-10-05,Supplier A,Angle 2x2x1/4,ft,2.71
+2026-10-05,Supplier D,Angle 2x2x1/4,ft,2.63
+2026-10-05,Supplier B,CR sheet 16 ga,sheet,83.99
+2026-10-05,Supplier C,CR sheet 16 ga,sheet,85.60
+2026-10-05,Supplier C,Grinding discs 4.5 in (box of 25),box,50.08
+2026-10-05,Supplier D,Grinding discs 4.5 in (box of 25),box,46.96
+2026-10-05,Supplier E,Grinding discs 4.5 in (box of 25),box,48.88
+2026-10-05,Supplier A,HR sheet 11 ga,sheet,76.82
+2026-10-05,Supplier B,HR sheet 11 ga,sheet,78.53
+2026-10-05,Supplier C,HR sheet 11 ga,sheet,80.19
+2026-10-05,Supplier D,MIG wire ER70S-6 0.035,lb,2.31
+2026-10-05,Supplier E,MIG wire ER70S-6 0.035,lb,2.42
+2026-10-05,Supplier B,Powder coat standard colors,lb,9.91
+2026-10-05,Supplier D,Powder coat standard colors,lb,9.57
+2026-10-05,Supplier E,Powder coat standard colors,lb,9.33
+2026-10-05,Supplier D,Shielding gas 75/25 cylinder,cylinder,59.91
+2026-10-05,Supplier E,Shielding gas 75/25 cylinder,cylinder,56.94
+2026-10-05,Supplier A,Square tube 2x2x1/8,ft,3.19
+2026-10-05,Supplier B,Square tube 2x2x1/8,ft,3.12
+2026-10-05,Supplier C,Square tube 2x2x1/8,ft,2.97
+2026-10-12,Supplier A,A36 plate 1/2 in,lb,0.626
+2026-10-12,Supplier B,A36 plate 1/2 in,lb,0.640
+2026-10-12,Supplier A,A36 plate 1/4 in,lb,0.643
+2026-10-12,Supplier B,A36 plate 1/4 in,lb,0.657
+2026-10-12,Supplier C,A36 plate 1/4 in,lb,0.665
+2026-10-12,Supplier A,Angle 2x2x1/4,ft,2.71
+2026-10-12,Supplier D,Angle 2x2x1/4,ft,2.61
+2026-10-12,Supplier B,CR sheet 16 ga,sheet,83.96
+2026-10-12,Supplier C,CR sheet 16 ga,sheet,85.28
+2026-10-12,Supplier C,Grinding discs 4.5 in (box of 25),box,50.36
+2026-10-12,Supplier D,Grinding discs 4.5 in (box of 25),box,47.18
+2026-10-12,Supplier E,Grinding discs 4.5 in (box of 25),box,48.90
+2026-10-12,Supplier A,HR sheet 11 ga,sheet,76.82
+2026-10-12,Supplier B,HR sheet 11 ga,sheet,90.14
+2026-10-12,Supplier C,HR sheet 11 ga,sheet,79.98
+2026-10-12,Supplier D,MIG wire ER70S-6 0.035,lb,2.31
+2026-10-12,Supplier E,MIG wire ER70S-6 0.035,lb,2.43
+2026-10-12,Supplier B,Powder coat standard colors,lb,9.93
+2026-10-12,Supplier D,Powder coat standard colors,lb,9.63
+2026-10-12,Supplier E,Powder coat standard colors,lb,9.38
+2026-10-12,Supplier D,Shielding gas 75/25 cylinder,cylinder,59.84
+2026-10-12,Supplier E,Shielding gas 75/25 cylinder,cylinder,57.00
+2026-10-12,Supplier A,Square tube 2x2x1/8,ft,3.21
+2026-10-12,Supplier B,Square tube 2x2x1/8,ft,3.15
+2026-10-12,Supplier C,Square tube 2x2x1/8,ft,2.98
+2026-10-19,Supplier A,A36 plate 1/2 in,lb,0.626
+2026-10-19,Supplier B,A36 plate 1/2 in,lb,0.642
+2026-10-19,Supplier A,A36 plate 1/4 in,lb,0.644
+2026-10-19,Supplier B,A36 plate 1/4 in,lb,0.659
+2026-10-19,Supplier C,A36 plate 1/4 in,lb,0.665
+2026-10-19,Supplier A,Angle 2x2x1/4,ft,2.72
+2026-10-19,Supplier D,Angle 2x2x1/4,ft,2.62
+2026-10-19,Supplier B,CR sheet 16 ga,sheet,83.56
+2026-10-19,Supplier C,CR sheet 16 ga,sheet,85.03
+2026-10-19,Supplier C,Grinding discs 4.5 in (box of 25),box,50.03
+2026-10-19,Supplier D,Grinding discs 4.5 in (box of 25),box,46.90
+2026-10-19,Supplier E,Grinding discs 4.5 in (box of 25),box,48.77
+2026-10-19,Supplier A,HR sheet 11 ga,sheet,76.88
+2026-10-19,Supplier B,HR sheet 11 ga,sheet,78.53
+2026-10-19,Supplier C,HR sheet 11 ga,sheet,80.12
+2026-10-19,Supplier D,MIG wire ER70S-6 0.035,lb,2.32
+2026-10-19,Supplier E,MIG wire ER70S-6 0.035,lb,2.43
+2026-10-19,Supplier B,Powder coat standard colors,lb,9.94
+2026-10-19,Supplier D,Powder coat standard colors,lb,9.64
+2026-10-19,Supplier E,Powder coat standard colors,lb,9.42
+2026-10-19,Supplier D,Shielding gas 75/25 cylinder,cylinder,59.87
+2026-10-19,Supplier E,Shielding gas 75/25 cylinder,cylinder,57.07
+2026-10-19,Supplier A,Square tube 2x2x1/8,ft,3.20
+2026-10-19,Supplier B,Square tube 2x2x1/8,ft,3.14
+2026-10-19,Supplier C,Square tube 2x2x1/8,ft,2.97
+2026-10-26,Supplier A,A36 plate 1/2 in,lb,0.640
+2026-10-26,Supplier B,A36 plate 1/2 in,lb,0.640
+2026-10-26,Supplier A,A36 plate 1/4 in,lb,0.658
+2026-10-26,Supplier B,A36 plate 1/4 in,lb,0.660
+2026-10-26,Supplier C,A36 plate 1/4 in,lb,0.666
+2026-10-26,Supplier A,Angle 2x2x1/4,ft,2.72
+2026-10-26,Supplier D,Angle 2x2x1/4,ft,2.62
+2026-10-26,Supplier B,CR sheet 16 ga,sheet,84.07
+2026-10-26,Supplier C,CR sheet 16 ga,sheet,85.13
+2026-10-26,Supplier C,Grinding discs 4.5 in (box of 25),box,50.06
+2026-10-26,Supplier D,Grinding discs 4.5 in (box of 25),box,46.98
+2026-10-26,Supplier E,Grinding discs 4.5 in (box of 25),box,48.96
+2026-10-26,Supplier A,HR sheet 11 ga,sheet,76.70
+2026-10-26,Supplier B,HR sheet 11 ga,sheet,78.38
+2026-10-26,Supplier C,HR sheet 11 ga,sheet,79.91
+2026-10-26,Supplier D,MIG wire ER70S-6 0.035,lb,2.33
+2026-10-26,Supplier E,MIG wire ER70S-6 0.035,lb,2.44
+2026-10-26,Supplier B,Powder coat standard colors,lb,9.98
+2026-10-26,Supplier D,Powder coat standard colors,lb,9.66
+2026-10-26,Supplier E,Powder coat standard colors,lb,9.39
+2026-10-26,Supplier D,Shielding gas 75/25 cylinder,cylinder,59.79
+2026-10-26,Supplier E,Shielding gas 75/25 cylinder,cylinder,56.78
+2026-10-26,Supplier A,Square tube 2x2x1/8,ft,3.18
+2026-10-26,Supplier B,Square tube 2x2x1/8,ft,3.13
+2026-10-26,Supplier C,Square tube 2x2x1/8,ft,2.96
+2026-11-02,Supplier A,A36 plate 1/2 in,lb,0.655
+2026-11-02,Supplier B,A36 plate 1/2 in,lb,0.637
+2026-11-02,Supplier A,A36 plate 1/4 in,lb,0.678
+2026-11-02,Supplier B,A36 plate 1/4 in,lb,0.662
+2026-11-02,Supplier C,A36 plate 1/4 in,lb,0.667
+2026-11-02,Supplier A,Angle 2x2x1/4,ft,2.72
+2026-11-02,Supplier D,Angle 2x2x1/4,ft,2.64
+2026-11-02,Supplier B,CR sheet 16 ga,sheet,83.92
+2026-11-02,Supplier C,CR sheet 16 ga,sheet,85.61
+2026-11-02,Supplier C,Grinding discs 4.5 in (box of 25),box,50.27
+2026-11-02,Supplier D,Grinding discs 4.5 in (box of 25),box,47.08
+2026-11-02,Supplier E,Grinding discs 4.5 in (box of 25),box,48.91
+2026-11-02,Supplier A,HR sheet 11 ga,sheet,76.64
+2026-11-02,Supplier B,HR sheet 11 ga,sheet,78.54
+2026-11-02,Supplier C,HR sheet 11 ga,sheet,79.83
+2026-11-02,Supplier D,MIG wire ER70S-6 0.035,lb,2.33
+2026-11-02,Supplier E,MIG wire ER70S-6 0.035,lb,2.44
+2026-11-02,Supplier B,Powder coat standard colors,lb,9.93
+2026-11-02,Supplier D,Powder coat standard colors,lb,9.68
+2026-11-02,Supplier E,Powder coat standard colors,lb,9.42
+2026-11-02,Supplier D,Shielding gas 75/25 cylinder,cylinder,59.61
+2026-11-02,Supplier E,Shielding gas 75/25 cylinder,cylinder,56.80
+2026-11-02,Supplier A,Square tube 2x2x1/8,ft,3.18
+2026-11-02,Supplier B,Square tube 2x2x1/8,ft,3.13
+2026-11-02,Supplier C,Square tube 2x2x1/8,ft,2.95
+2026-11-09,Supplier A,A36 plate 1/2 in,lb,0.667
+2026-11-09,Supplier B,A36 plate 1/2 in,lb,0.636
+2026-11-09,Supplier A,A36 plate 1/4 in,lb,0.693
+2026-11-09,Supplier B,A36 plate 1/4 in,lb,0.661
+2026-11-09,Supplier C,A36 plate 1/4 in,lb,0.668
+2026-11-09,Supplier A,Angle 2x2x1/4,ft,2.72
+2026-11-09,Supplier D,Angle 2x2x1/4,ft,2.63
+2026-11-09,Supplier B,CR sheet 16 ga,sheet,84.45
+2026-11-09,Supplier C,CR sheet 16 ga,sheet,85.80
+2026-11-09,Supplier C,Grinding discs 4.5 in (box of 25),box,50.35
+2026-11-09,Supplier D,Grinding discs 4.5 in (box of 25),box,47.17
+2026-11-09,Supplier E,Grinding discs 4.5 in (box of 25),box,49.08
+2026-11-09,Supplier A,HR sheet 11 ga,sheet,76.64
+2026-11-09,Supplier B,HR sheet 11 ga,sheet,78.49
+2026-11-09,Supplier C,HR sheet 11 ga,sheet,80.09
+2026-11-09,Supplier D,MIG wire ER70S-6 0.035,lb,2.33
+2026-11-09,Supplier E,MIG wire ER70S-6 0.035,lb,2.45
+2026-11-09,Supplier B,Powder coat standard colors,lb,9.97
+2026-11-09,Supplier D,Powder coat standard colors,lb,9.66
+2026-11-09,Supplier E,Powder coat standard colors,lb,9.44
+2026-11-09,Supplier D,Shielding gas 75/25 cylinder,cylinder,59.74
+2026-11-09,Supplier E,Shielding gas 75/25 cylinder,cylinder,66.81
+2026-11-09,Supplier A,Square tube 2x2x1/8,ft,3.18
+2026-11-09,Supplier B,Square tube 2x2x1/8,ft,3.12
+2026-11-09,Supplier C,Square tube 2x2x1/8,ft,2.96
+2026-11-16,Supplier A,A36 plate 1/2 in,lb,0.671
+2026-11-16,Supplier B,A36 plate 1/2 in,lb,0.637
+2026-11-16,Supplier A,A36 plate 1/4 in,lb,0.694
+2026-11-16,Supplier B,A36 plate 1/4 in,lb,0.660
+2026-11-16,Supplier C,A36 plate 1/4 in,lb,0.669
+2026-11-16,Supplier A,Angle 2x2x1/4,ft,2.71
+2026-11-16,Supplier D,Angle 2x2x1/4,ft,2.62
+2026-11-16,Supplier B,CR sheet 16 ga,sheet,84.14
+2026-11-16,Supplier C,CR sheet 16 ga,sheet,85.71
+2026-11-16,Supplier C,Grinding discs 4.5 in (box of 25),box,50.40
+2026-11-16,Supplier D,Grinding discs 4.5 in (box of 25),box,47.38
+2026-11-16,Supplier E,Grinding discs 4.5 in (box of 25),box,49.00
+2026-11-16,Supplier A,HR sheet 11 ga,sheet,76.86
+2026-11-16,Supplier B,HR sheet 11 ga,sheet,78.53
+2026-11-16,Supplier C,HR sheet 11 ga,sheet,79.89
+2026-11-16,Supplier D,MIG wire ER70S-6 0.035,lb,2.33
+2026-11-16,Supplier E,MIG wire ER70S-6 0.035,lb,2.44
+2026-11-16,Supplier B,Powder coat standard colors,lb,9.94
+2026-11-16,Supplier D,Powder coat standard colors,lb,9.66
+2026-11-16,Supplier E,Powder coat standard colors,lb,9.42
+2026-11-16,Supplier D,Shielding gas 75/25 cylinder,cylinder,59.41
+2026-11-16,Supplier E,Shielding gas 75/25 cylinder,cylinder,66.64
+2026-11-16,Supplier A,Square tube 2x2x1/8,ft,3.18
+2026-11-16,Supplier B,Square tube 2x2x1/8,ft,3.11
+2026-11-16,Supplier C,Square tube 2x2x1/8,ft,2.96
+2026-11-23,Supplier A,A36 plate 1/2 in,lb,0.670
+2026-11-23,Supplier B,A36 plate 1/2 in,lb,0.639
+2026-11-23,Supplier A,A36 plate 1/4 in,lb,0.693
+2026-11-23,Supplier B,A36 plate 1/4 in,lb,0.662
+2026-11-23,Supplier C,A36 plate 1/4 in,lb,0.671
+2026-11-23,Supplier A,Angle 2x2x1/4,ft,2.71
+2026-11-23,Supplier D,Angle 2x2x1/4,ft,2.62
+2026-11-23,Supplier B,CR sheet 16 ga,sheet,84.50
+2026-11-23,Supplier C,CR sheet 16 ga,sheet,86.10
+2026-11-23,Supplier C,Grinding discs 4.5 in (box of 25),box,50.64
+2026-11-23,Supplier D,Grinding discs 4.5 in (box of 25),box,47.65
+2026-11-23,Supplier E,Grinding discs 4.5 in (box of 25),box,49.39
+2026-11-23,Supplier A,HR sheet 11 ga,sheet,76.74
+2026-11-23,Supplier B,HR sheet 11 ga,sheet,78.72
+2026-11-23,Supplier C,HR sheet 11 ga,sheet,80.38
+2026-11-23,Supplier D,MIG wire ER70S-6 0.035,lb,2.32
+2026-11-23,Supplier E,MIG wire ER70S-6 0.035,lb,2.44
+2026-11-23,Supplier B,Powder coat standard colors,lb,9.96
+2026-11-23,Supplier D,Powder coat standard colors,lb,9.64
+2026-11-23,Supplier E,Powder coat standard colors,lb,9.39
+2026-11-23,Supplier D,Shielding gas 75/25 cylinder,cylinder,59.70
+2026-11-23,Supplier E,Shielding gas 75/25 cylinder,cylinder,67.07
+2026-11-23,Supplier A,Square tube 2x2x1/8,ft,3.16
+2026-11-23,Supplier B,Square tube 2x2x1/8,ft,3.10
+2026-11-23,Supplier C,Square tube 2x2x1/8,ft,2.94
+2026-11-30,Supplier A,A36 plate 1/2 in,lb,0.670
+2026-11-30,Supplier B,A36 plate 1/2 in,lb,0.638
+2026-11-30,Supplier A,A36 plate 1/4 in,lb,0.695
+2026-11-30,Supplier B,A36 plate 1/4 in,lb,0.662
+2026-11-30,Supplier C,A36 plate 1/4 in,lb,0.672
+2026-11-30,Supplier A,Angle 2x2x1/4,ft,2.71
+2026-11-30,Supplier D,Angle 2x2x1/4,ft,2.61
+2026-11-30,Supplier B,CR sheet 16 ga,sheet,84.47
+2026-11-30,Supplier C,CR sheet 16 ga,sheet,85.67
+2026-11-30,Supplier C,Grinding discs 4.5 in (box of 25),box,50.92
+2026-11-30,Supplier D,Grinding discs 4.5 in (box of 25),box,47.77
+2026-11-30,Supplier E,Grinding discs 4.5 in (box of 25),box,49.45
+2026-11-30,Supplier A,HR sheet 11 ga,sheet,76.91
+2026-11-30,Supplier B,HR sheet 11 ga,sheet,78.86
+2026-11-30,Supplier C,HR sheet 11 ga,sheet,80.48
+2026-11-30,Supplier D,MIG wire ER70S-6 0.035,lb,2.32
+2026-11-30,Supplier E,MIG wire ER70S-6 0.035,lb,2.43
+2026-11-30,Supplier B,Powder coat standard colors,lb,9.99
+2026-11-30,Supplier D,Powder coat standard colors,lb,9.69
+2026-11-30,Supplier E,Powder coat standard colors,lb,9.40
+2026-11-30,Supplier D,Shielding gas 75/25 cylinder,cylinder,59.70
+2026-11-30,Supplier E,Shielding gas 75/25 cylinder,cylinder,66.85
+2026-11-30,Supplier A,Square tube 2x2x1/8,ft,3.17
+2026-11-30,Supplier B,Square tube 2x2x1/8,ft,3.10
+2026-11-30,Supplier C,Square tube 2x2x1/8,ft,2.95
