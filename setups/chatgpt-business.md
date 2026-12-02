@@ -1,182 +1,201 @@
-# Set up ChatGPT Business for a small team
+# Set up ChatGPT Business for your business
 
-A step-by-step checklist for an owner or office manager. It covers buying a workspace for 1 to 5
-people, keeping your data private, and making sure AI asks before it sends, posts or pays.
+A step-by-step checklist for the owner, or whoever runs the office. It covers paying for
+ChatGPT Business for 1 to 5 people, keeping your business information private, and making sure
+ChatGPT asks you before it sends, posts or pays for anything.
 
 - **Time needed:** about 45 minutes
 - **Last checked:** December 2, 2026
-- **Heads-up:** OpenAI changes these screens and prices often. If something here doesn't match
-  what you see, trust the screen and check the [sources](#sources) at the end.
+- **Heads-up:** OpenAI changes its screens and prices often. If something here doesn't match
+  what you see, go with the screen, and check the [sources](#sources) at the end.
+
+## The short version
+
+1. Buy one account ("seat") per person, signed up with your **business** email.
+2. **Don't merge** your personal ChatGPT into it.
+3. Set ChatGPT to **Always ask** before it acts, and keep connected apps **read-only** for now.
+4. Put your business facts in a shared **Project**.
+5. Set extra spending to **$0**.
 
 ---
 
 ## What it costs
 
-| Seat type | Billed monthly | Billed yearly | Who it's for |
+| Plan | Paid monthly | Paid yearly | Who it's for |
 | --- | --- | --- | --- |
-| Standard | $25 per person per month | $20 per person per month | Almost everyone |
-| Premium | $125 per person per month | $100 per person per month | Heavy daily users who keep hitting usage limits |
+| Standard | $25 per person, per month | $20 per person, per month | Almost everyone |
+| Premium | $125 per person, per month | $100 per person, per month | Someone who uses it all day and keeps hitting the limit |
 
-Source: [OpenAI Business FAQ](https://help.openai.com/en/articles/8542115-chatgpt-business-general-faq).
+Source: [OpenAI](https://help.openai.com/en/articles/8542115-chatgpt-business-general-faq).
+Prices are in US dollars, and they vary by country.
 
-- Prices are in US dollars, and they vary by country.
-- **You can start with 1 seat.** OpenAI's [sign-up help](https://help.openai.com/en/articles/8980713-signing-up-for-chatgpt-business)
-  says so, and a 1-seat workspace went through checkout when we tested it on December 2, 2026.
-  OpenAI's [pricing page](https://chatgpt.com/pricing) still says "starting at 2 users", but that
-  wasn't enforced. Running the business alone? Buy 1 seat: **$20 a month billed yearly, or $25
-  billed monthly.** Add staff seats when they need them.
-- Some accounts are offered a **free month for up to 5 Standard seats** at sign-up. It needs a
-  card, and it renews automatically unless you cancel ([OpenAI](https://help.openai.com/en/articles/8980713-signing-up-for-chatgpt-business)).
-- **Paid extras:** past the included usage, ChatGPT can draw on paid workspace credits if your
-  spending settings allow it (step 7) ([OpenAI](https://help.openai.com/en/articles/12003714)). The Word, Excel and PowerPoint add-in is
-  billed by usage too ([OpenAI](https://help.openai.com/en/articles/20001526-chatgpt-for-word)).
-
----
-
-## Before you start: decide these four things
-
-- [ ] **Who owns the workspace.** The owner controls billing, seats and settings. Use a
-  **business email** (you@yourbusiness.com), not a personal one, so the account stays with the business.
-- [ ] **Who else needs a seat now.** Add seats later when you need them. Added seats are charged
-  right away (prorated). Removing a person does **not** remove the paid seat; you reduce seats
-  separately, from the next billing cycle ([OpenAI](https://help.openai.com/en/articles/8792536-manage-billing-on-chatgpt-team)).
-- [ ] **Monthly or yearly.** Monthly costs more but lets you stop sooner. Try monthly first if you're unsure.
-- [ ] **Where your data is stored.** You can only pick this **at checkout, for a new workspace**,
-  and you can't change it later ([OpenAI](https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored)). If you have no legal reason to keep data in a particular region,
-  the default is fine.
+- **One person is enough to start.** OpenAI's [sign-up help](https://help.openai.com/en/articles/8980713-signing-up-for-chatgpt-business)
+  says so, and we bought a 1-person account on December 2, 2026 without a problem. OpenAI's
+  [pricing page](https://chatgpt.com/pricing) still says "starting at 2 users", but that wasn't
+  enforced. On your own, that's **$25 a month, or $20 a month if you pay for the year**. Add
+  people when they need it.
+- **Free month:** some businesses are offered a free first month for up to 5 people. It needs a
+  card and renews automatically unless you cancel
+  ([OpenAI](https://help.openai.com/en/articles/8980713-signing-up-for-chatgpt-business)).
+- **Extra charges:** if you use more than your plan includes, ChatGPT can charge extra, but only
+  if your spending settings allow it. Step 7 sets that to $0
+  ([OpenAI](https://help.openai.com/en/articles/12003714)). The add-in for Word, Excel and
+  PowerPoint is charged by use too
+  ([OpenAI](https://help.openai.com/en/articles/20001526-chatgpt-for-word)).
 
 ---
 
-## Step 1: Buy the workspace
+## Before you start: three decisions
 
-- [ ] Go to **chatgpt.com/team-sign-up** and sign in with the owner's business email.
-- [ ] Choose **Business**, the number of seats, and monthly or yearly billing.
-- [ ] Make the data-storage choice now, if it's offered (see above).
-- [ ] Enter payment details and finish checkout.
+- [ ] **Whose email runs the account.** That person, the owner, controls billing and settings.
+  Use a **business email** such as you@yourbusiness.com, not a personal one, so the account
+  stays with the business.
+- [ ] **How many people now.** Add more later. A new person is charged from the day you add them.
+  Removing someone **doesn't lower your bill by itself**: you also reduce the number of people
+  you pay for, and that takes effect at your next bill
+  ([OpenAI](https://help.openai.com/en/articles/8792536-manage-billing-on-chatgpt-team)).
+- [ ] **Monthly or yearly.** Monthly costs more but you can stop sooner. Not sure? Start monthly.
+
+---
+
+## Step 1: Pay for the account
+
+- [ ] Go to **chatgpt.com/team-sign-up** and sign in with your business email.
+- [ ] Choose **Business**, how many people, and monthly or yearly.
+- [ ] If checkout asks **where to store your data**, keep the default unless a law or contract
+  says otherwise. You can't change it later
+  ([OpenAI](https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored)).
+- [ ] Pay and finish.
 
 ## Step 2: Keep your personal ChatGPT separate
 
-If you already pay for ChatGPT Plus on the same email, you'll be asked whether to **merge** your
-personal account into the business workspace.
+If you already pay for ChatGPT on the same email, it will ask whether to **merge** your personal
+account into the business one.
 
 - [ ] **Our advice: don't merge**, unless every chat you've ever had is about the business.
-  - A merge moves **all** your personal chats, files, GPTs, projects and memory into the business
-    workspace. You can't choose which ones.
+  - Merging moves **everything** over: all your chats, files and saved settings. You can't pick
+    and choose.
   - It **can't be undone**.
-  - Your Plus subscription is canceled with a prorated refund. If you pay through the App Store
-    or Google Play, cancel it there yourself.
+  - Your personal plan is canceled with a partial refund. If you pay through the App Store or
+    Google Play, cancel it there yourself.
   - Source: [OpenAI](https://help.openai.com/en/articles/8801890-migrating-your-personal-workspace-to-chatgpt-business).
 
-## Step 3: Invite your team
+## Step 3: Add your team
 
 - [ ] Go to **Workspace settings > Members > Invite member** and type each person's work email.
-- [ ] Give each person a role ([OpenAI](https://help.openai.com/en/articles/8542216-managing-members-seat-types-and-roles-in-chatgpt-business)):
+- [ ] Choose what each person can do
+  ([OpenAI](https://help.openai.com/en/articles/8542216-managing-members-seat-types-and-roles-in-chatgpt-business)):
 
-| Role | Can do | Give it to |
+| Choose | They can | Give it to |
 | --- | --- | --- |
-| Owner | Everything, including billing | You, plus ideally one trusted backup, so you're never locked out |
-| Admin | Invite and remove people, change workspace settings and apps | A manager who helps run things |
-| Member | Use ChatGPT, create GPTs, invite others | Everyone else |
+| Owner | Everything, including billing | You, plus one person you trust, so you're never locked out |
+| Admin | Add and remove people, change settings | A manager, if you have one |
+| Member | Use ChatGPT and invite others | Everyone else |
 
-- [ ] Note that members can invite other people while you have spare seats. Keep the seat
-  count tight if that worries you.
+- [ ] Members can invite other people while you have spare places paid for. If that worries you,
+  only pay for the people you have.
 
-## Step 4: Check your privacy settings
+## Step 4: Check privacy
 
-**Training:** OpenAI [says](https://openai.com/enterprise-privacy/) it doesn't train its models on Business workspace data by default.
-There's nothing to switch off.
+**Is your data used to train ChatGPT?** Not on Business, says
+[OpenAI](https://openai.com/enterprise-privacy/). There's nothing to switch off.
 
-- [ ] Tell staff **not to send feedback** (thumbs up or down with comments) on chats that
-  contain customer or private details. Feedback is one way data can be opted in to training.
+- [ ] Tell your team **not to use the thumbs up or down** on chats with customer or private
+  details. Sending feedback is one way a chat can end up used for training.
 
-**What the owner can see:** OpenAI's [help pages](https://help.openai.com/en/articles/8798634-managing-data-in-the-chatgpt-business-workspace) say admins can't see members' private chats by
-default. Its [privacy page](https://openai.com/enterprise-privacy/) says Business admins can view, export and delete conversations.
+**Can the owner read staff chats?** OpenAI's
+[help pages](https://help.openai.com/en/articles/8798634-managing-data-in-the-chatgpt-business-workspace)
+say no, not by default. Its [privacy page](https://openai.com/enterprise-privacy/) says yes.
 
-- [ ] Play it safe: **tell staff to assume the owner can read workspace chats**, and to keep
+- [ ] Play it safe: **tell your team to assume the owner can read work chats**, and to keep
   personal matters out of them.
 
-**Shared links:** a link to a shared chat only opens for people in your workspace. You can't
-turn sharing off for the whole workspace on this plan ([OpenAI](https://help.openai.com/en/articles/8798634-managing-data-in-the-chatgpt-business-workspace)).
+**Shared links:** if someone shares a chat, the link only opens for people on your account. You
+can't turn sharing off for everyone on this plan
+([OpenAI](https://help.openai.com/en/articles/8798634-managing-data-in-the-chatgpt-business-workspace)).
 
-- [ ] Show staff how to delete old links: **Settings > Data controls > Shared links > Manage**.
+- [ ] Show your team how to delete old links: **Settings > Data controls > Shared links > Manage**.
 
-**Memory:** ChatGPT can remember things between chats.
+**Memory:** ChatGPT can remember things from one chat to the next.
 
-- [ ] Each person should open memory in **Settings**, read what's saved, and delete anything
-  private. Anyone who'd rather it remembered nothing can turn it off ([OpenAI](https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes)).
+- [ ] Each person opens memory in **Settings**, reads what's saved, and deletes anything private.
+  Anyone can turn memory off
+  ([OpenAI](https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes)).
 
-## Step 5: Turn on "ask me first"
+## Step 5: Make ChatGPT ask first
 
-The biggest safety step. Make ChatGPT ask before it does anything that leaves the building.
+This is the most important step. ChatGPT can connect to your other accounts, such as email,
+calendar, files or QuickBooks, through **apps** (also called plugins). Make sure it asks you
+before it does anything with them.
 
-- [ ] **Each person:** go to **Settings > Plugins > Permissions** and choose **Always ask**.
-  The default, "Allow low-risk", lets some actions run without asking. Even on the default,
-  ChatGPT asks before it:
-  - sends an email or message;
-  - creates, edits or deletes files or records;
-  - changes sharing settings;
-  - buys anything.
+- [ ] **Everyone:** go to **Settings > Plugins > Permissions** and choose **Always ask**. Even
+  without this, ChatGPT asks before it sends an email or message, changes or deletes files or
+  records, changes sharing, or buys anything. "Always ask" makes it check with you for the rest
+  too ([OpenAI](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt)).
+- [ ] **Owner:** go to **Workspace settings > Apps**. For each connected app, set it to
+  **read-only**: ChatGPT can look but not change anything. Microsoft and Google apps start out
+  that way, so leave them
+  ([OpenAI](https://help.openai.com/en/articles/11509118-admin-controls-security-and-compliance-in-apps-enterprise-edu-and-business)).
+- [ ] **Owner:** under **Plugins** in the admin settings, add only the apps you'll actually use.
+  You can add more later.
+- [ ] **Anything that runs on its own**, such as a scheduled task or an always-on assistant (a
+  "dot"): tell it in plain words, *"Draft it for me to review. Don't send it."* Scheduled tasks
+  already stop before sending anything
+  ([OpenAI](https://help.openai.com/en/articles/10291617-tasks-in-chatgpt)). Stopping a dot
+  doesn't undo what it already did ([OpenAI](https://learn.chatgpt.com/docs/dots)).
 
-  Source: [OpenAI](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt).
-- [ ] **Owner or admin:** go to **Workspace settings > Apps**. For each connected app (Gmail,
-  Google Drive, Outlook, QuickBooks and so on), set the action control to **read-only** until
-  you actually need ChatGPT to make changes there. Microsoft and Google apps start with writing
-  turned off. Leave them that way for now ([OpenAI](https://help.openai.com/en/articles/11509118-admin-controls-security-and-compliance-in-apps-enterprise-edu-and-business)).
-- [ ] **Owner or admin:** in the admin console under **Plugins**, install only the plugins you'll
-  use. You can add more later.
-- [ ] When you set up scheduled tasks or a "dot" (an always-on assistant), tell it in plain words:
-  *"Draft it for me to review. Don't send it."* Scheduled tasks already pause before sending
-  messages or changing outside data ([OpenAI](https://help.openai.com/en/articles/10291617-tasks-in-chatgpt)). Stopping a dot doesn't undo
-  anything it has already done ([OpenAI](https://learn.chatgpt.com/docs/dots)).
+## Step 6: Give ChatGPT your business facts
 
-## Step 6: Load your Business Brain into a shared Project
-
-A Project keeps your business facts in one place so everyone's answers start from them.
+A **Project** is a shared folder in ChatGPT. Put your business facts in it, and every chat
+inside it starts from them.
 
 - [ ] Fill in the **Business Brain** template:
   [templates/business-brain.md](https://github.com/UCS-MS/openai/blob/main/templates/business-brain.md).
-- [ ] In ChatGPT, create a **Project**, for example "Our business". Upload the Business Brain
-  file and paste its starter instructions into **Project settings > Instructions**.
-- [ ] Share the project with your team. Give most people **Chat** access and keep **Edit** for
-  whoever maintains the Business Brain.
-- [ ] Limits: up to 40 files per project, uploaded at most 10 at a time ([OpenAI](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)).
+- [ ] In ChatGPT, create a **Project**, for example "Our business". Upload your Business Brain,
+  and paste its starter instructions into **Project settings > Instructions**.
+- [ ] Share the project with your team. Most people get **Chat**. Only whoever keeps the Business
+  Brain up to date gets **Edit**.
+- [ ] A project holds up to 40 files, uploaded 10 at a time
+  ([OpenAI](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)).
 - [ ] One catch: **scheduled tasks can't read project files**. If a scheduled task needs your
-  business facts, paste the key ones into the task itself ([OpenAI](https://help.openai.com/en/articles/10291617-tasks-in-chatgpt)).
+  business facts, paste them into the task itself
+  ([OpenAI](https://help.openai.com/en/articles/10291617-tasks-in-chatgpt)).
 
-## Step 7: Put a cap on extra spending
+## Step 7: Stop surprise charges
 
-- [ ] **Owner or admin:** find the **spending controls** in the admin console and set extra
-  credit spending to **$0**, or a small monthly cap. Raise it only once you know you need more.
-- [ ] Check usage after the first month. Move someone to a Premium seat only if they keep
-  hitting limits.
+- [ ] **Owner:** find **spending controls** in the admin settings and set extra spending to
+  **$0**, or a small monthly limit. Raise it only if you find you need more.
+- [ ] After the first month, check how much each person used. Move someone to Premium only if
+  they keep running out.
 
 ## Step 8 (optional): Word, Excel, PowerPoint, Slack and Teams
 
-- [ ] **Microsoft Office:** one ChatGPT add-in covers Word, Excel and PowerPoint. Your ChatGPT
-  admin turns it on in the admin console, and whoever manages your Microsoft 365 must allow the
-  add-in. It's billed by usage ([OpenAI](https://help.openai.com/en/articles/20001526-chatgpt-for-word)).
-- [ ] **Slack or Microsoft Teams:** a ChatGPT owner or admin connects it under **Agents** in the
-  admin console. Then your Slack or Teams admin approves and installs it ([OpenAI](https://help.openai.com/en/articles/20001538)).
+- [ ] **Word, Excel and PowerPoint:** one ChatGPT add-in covers all three. You turn it on in
+  ChatGPT's admin settings, and whoever runs your Microsoft 365 has to allow it. It's charged by
+  use ([OpenAI](https://help.openai.com/en/articles/20001526-chatgpt-for-word)).
+- [ ] **Slack or Microsoft Teams:** the ChatGPT owner connects it under **Agents** in the admin
+  settings. Then whoever runs your Slack or Teams approves it
+  ([OpenAI](https://help.openai.com/en/articles/20001538)).
 
 ---
 
 ## Check before you trust it
 
-Run these five checks once setup is done.
+Do these five checks when you're done.
 
-1. **Log in as a staff member.** The workspace name should appear, and their chats should not
-   mention anything from your personal account.
+1. **Log in as a team member.** Your business name should show, and nothing from your personal
+   ChatGPT should be there.
 2. **Open Settings > Plugins > Permissions** on each person's account. It should say **Always ask**.
-3. **Ask ChatGPT to email someone**, for example yourself, through a connected email app. It
-   should stop and ask before sending.
-4. **Share a test chat, then open the link in a private browser window** where you're not
-   logged in. It should **not** open.
-5. **Open Workspace settings > Billing.** Check the seat count, monthly or yearly billing, and
-   any trial end date. Put the renewal date in your calendar.
+3. **Ask ChatGPT to email you** through a connected email app. It should stop and ask before
+   sending.
+4. **Share a test chat, then open the link in a private browser window** where you're not logged
+   in. It should **not** open.
+5. **Open Workspace settings > Billing.** Check the number of people, monthly or yearly, and any
+   free-trial end date. Put the renewal date in your calendar.
 
 ## Next
 
-- Write down the rules for your staff with the **staff AI-use policy** template:
+- Write down your team's rules with the **staff AI policy** template:
   [templates/staff-ai-policy.md](https://github.com/UCS-MS/openai/blob/main/templates/staff-ai-policy.md).
 - Watch for the "what never to paste into AI" video in this series.
 
@@ -186,14 +205,14 @@ Run these five checks once setup is done.
 
 All checked December 2, 2026.
 
-- [ChatGPT Business general FAQ](https://help.openai.com/en/articles/8542115-chatgpt-business-general-faq): prices, seat cap, roles, Pro users
-- [Signing up for ChatGPT Business](https://help.openai.com/en/articles/8980713-signing-up-for-chatgpt-business): sign-up steps, 1-seat start, free trial
+- [ChatGPT Business general FAQ](https://help.openai.com/en/articles/8542115-chatgpt-business-general-faq): prices, roles
+- [Signing up for ChatGPT Business](https://help.openai.com/en/articles/8980713-signing-up-for-chatgpt-business): sign-up, 1-person start, free month
 - [ChatGPT pricing](https://chatgpt.com/pricing): "starting at 2 users"
-- [Manage billing](https://help.openai.com/en/articles/8792536-manage-billing-on-chatgpt-team): seat changes, invoices
-- [Migrating your personal workspace](https://help.openai.com/en/articles/8801890-migrating-your-personal-workspace-to-chatgpt-business): merge rules
+- [Manage billing](https://help.openai.com/en/articles/8792536-manage-billing-on-chatgpt-team): adding and removing people
+- [Migrating your personal workspace](https://help.openai.com/en/articles/8801890-migrating-your-personal-workspace-to-chatgpt-business): merging
 - [Managing members, seat types and roles](https://help.openai.com/en/articles/8542216-managing-members-seat-types-and-roles-in-chatgpt-business)
-- [Managing data in the Business workspace](https://help.openai.com/en/articles/8798634-managing-data-in-the-chatgpt-business-workspace): admin visibility, shared links
-- [Enterprise privacy](https://openai.com/enterprise-privacy/): training, admin access, SOC 2
+- [Managing data in the Business workspace](https://help.openai.com/en/articles/8798634-managing-data-in-the-chatgpt-business-workspace): who can see chats, shared links
+- [Enterprise privacy](https://openai.com/enterprise-privacy/): training, who can see chats
 - [Where your Business content is stored](https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored)
 - [Managing app permissions](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt)
 - [Admin controls for apps](https://help.openai.com/en/articles/11509118-admin-controls-security-and-compliance-in-apps-enterprise-edu-and-business)
@@ -201,8 +220,8 @@ All checked December 2, 2026.
 - [Tasks in ChatGPT](https://help.openai.com/en/articles/10291617-tasks-in-chatgpt)
 - [Dots](https://learn.chatgpt.com/docs/dots)
 - [ChatGPT for Word](https://help.openai.com/en/articles/20001526-chatgpt-for-word)
-- [ChatGPT Business release notes](https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes)
-- [ChatGPT Work and usage limits](https://help.openai.com/en/articles/12003714)
+- [ChatGPT Business release notes](https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes): memory
+- [ChatGPT Work and usage limits](https://help.openai.com/en/articles/12003714): extra charges
 - [ChatGPT in Slack and Teams](https://help.openai.com/en/articles/20001538)
 
 *Checklist by UCS · [github.com/UCS-MS/openai](https://github.com/UCS-MS/openai) · licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*

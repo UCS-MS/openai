@@ -131,7 +131,9 @@ Scammers use AI to fake voices, emails and invoices. A call can sound exactly li
 **If anyone asks you to send money, change bank details, buy gift cards or share a password,
 stop.** Hang up and call back on a number you already have, not one they gave you
 ([FTC](https://consumer.ftc.gov/scams/family-emergency-scams)). Do this even when it seems urgent,
-and even when it sounds like the owner.
+and even when it sounds like the owner. Use the
+[payment check](https://github.com/UCS-MS/openai/blob/main/templates/payment-verification-checklist.md)
+before paying any invoice.
 
 ## 7. If something goes wrong
 

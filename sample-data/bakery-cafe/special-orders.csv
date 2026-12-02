@@ -1,0 +1,31 @@
+order_id,order_date,pickup_date,item,quantity,unit_price,total,deposit_paid,balance_due_at_pickup,status,customer,notes
+SO-001,2026-09-23,2026-10-02,10-inch layer cake,1,68.00,68.00,34.00,34.00,Picked up,Customer 006,"vanilla, write 'Congratulations'"
+SO-002,2026-09-23,2026-10-02,"Pastry box, one dozen",1,42.00,42.00,21.00,21.00,Picked up,Customer 015,no chocolate croissants please
+SO-003,2026-09-26,2026-10-02,8-inch layer cake,1,48.00,48.00,24.00,24.00,Picked up,Customer 012,"chocolate, write 'Happy Anniversary'"
+SO-004,2026-09-27,2026-10-04,"Pastry box, one dozen",3,42.00,126.00,63.00,63.00,Picked up,Customer 017,
+SO-005,2026-09-28,2026-10-03,"Pastry box, one dozen",1,42.00,42.00,21.00,21.00,Picked up,Customer 010,
+SO-006,2026-09-29,2026-10-03,10-inch layer cake,1,68.00,68.00,34.00,34.00,Picked up,Customer 016,"chocolate, simple, no writing"
+SO-007,2026-09-29,2026-10-04,"Pastry box, one dozen",3,42.00,126.00,63.00,63.00,Picked up,Customer 006,for an office meeting
+SO-008,2026-10-05,2026-10-14,"Pastry box, one dozen",1,42.00,42.00,21.00,21.00,Picked up,Customer 017,for an office meeting
+SO-009,2026-10-06,2026-10-08,"Cookie tray, two dozen",2,55.00,110.00,55.00,55.00,Picked up,Customer 013,mostly chocolate chip please
+SO-010,2026-10-06,2026-10-13,"Cookie tray, two dozen",1,55.00,55.00,27.50,27.50,Picked up,Customer 005,mostly chocolate chip please
+SO-011,2026-10-08,2026-10-14,8-inch layer cake,1,48.00,48.00,24.00,24.00,Picked up,Customer 015,"carrot, no nuts on top please"
+SO-012,2026-10-10,2026-10-21,8-inch layer cake,1,48.00,48.00,24.00,24.00,Picked up,Customer 016,"carrot, simple, no writing"
+SO-013,2026-10-17,2026-10-22,"Pastry box, one dozen",1,42.00,42.00,21.00,21.00,Picked up,Customer 002,for a family brunch
+SO-014,2026-10-18,2026-10-24,10-inch layer cake,2,68.00,136.00,68.00,68.00,Picked up,Customer 017,"carrot, write 'Happy Anniversary'"
+SO-015,2026-10-20,2026-10-24,"Cookie tray, two dozen",1,55.00,55.00,27.50,27.50,Picked up,Customer 001,
+SO-016,2026-10-20,2026-10-30,8-inch layer cake,1,48.00,48.00,24.00,24.00,Picked up,Customer 017,"carrot, extra frosting on the side please"
+SO-017,2026-10-23,2026-10-27,"Cookie tray, two dozen",2,55.00,110.00,55.00,55.00,Picked up,Customer 008,mostly chocolate chip please
+SO-018,2026-10-24,2026-10-30,"Cookie tray, two dozen",1,55.00,55.00,27.50,27.50,Picked up,Customer 010,
+SO-019,2026-10-24,2026-10-30,"Pastry box, one dozen",2,42.00,84.00,42.00,42.00,Picked up,Customer 015,
+SO-020,2026-10-26,2026-10-31,"Pastry box, one dozen",2,42.00,84.00,42.00,0.00,Cancelled,Customer 008,"for an office meeting; cancelled more than 48 hours ahead, deposit refunded"
+SO-021,2026-10-28,2026-11-05,"Pastry box, one dozen",1,42.00,42.00,21.00,0.00,Cancelled,Customer 014,"cancelled less than 48 hours ahead, deposit kept"
+SO-022,2026-10-29,2026-11-01,10-inch layer cake,1,68.00,68.00,34.00,34.00,Picked up,Customer 013,"vanilla, write 'Congratulations'"
+SO-023,2026-11-01,2026-11-08,8-inch layer cake,1,48.00,48.00,24.00,24.00,Picked up,Customer 006,"vanilla, write 'Happy Birthday'"
+SO-024,2026-11-04,2026-11-11,"Cookie tray, two dozen",1,55.00,55.00,27.50,27.50,Picked up,Customer 003,mix of all three kinds
+SO-025,2026-11-04,2026-11-15,8-inch layer cake,1,48.00,48.00,24.00,24.00,Picked up,Customer 003,"vanilla, simple, no writing"
+SO-026,2026-11-04,2026-11-15,10-inch layer cake,1,68.00,68.00,34.00,0.00,Cancelled,Customer 018,"carrot, write 'Happy Anniversary'; cancelled more than 48 hours ahead, deposit refunded"
+SO-027,2026-11-05,2026-11-08,10-inch layer cake,1,68.00,68.00,34.00,34.00,Picked up,Customer 006,"chocolate, write 'Happy Anniversary'"
+SO-028,2026-11-07,2026-11-17,10-inch layer cake,1,68.00,68.00,34.00,34.00,Picked up,Customer 004,"vanilla, write 'Congratulations'"
+SO-029,2026-11-11,2026-11-17,"Pastry box, one dozen",1,42.00,42.00,21.00,21.00,Picked up,Customer 017,
+SO-030,2026-11-16,2026-11-20,"Cookie tray, two dozen",1,55.00,55.00,27.50,27.50,Picked up,Customer 016,

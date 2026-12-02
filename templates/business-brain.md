@@ -23,16 +23,16 @@ The AI tool will read and store this document. Leave out:
 - employee personal details such as pay, home addresses or health information;
 - anything you wouldn't want a stranger to read.
 
-Use a **business** plan where you can:
+Use a **business** plan if you can:
 
-- **Business plans.** OpenAI (ChatGPT Business), Anthropic (Claude's Team and Enterprise plans)
-  and Google (Gemini in Google Workspace) all say they don't train their AI on your business
-  content by default ([OpenAI](https://openai.com/enterprise-privacy/), [Anthropic](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training), [Google](https://support.google.com/a/answer/15706919)).
-- **Personal plans.** On ChatGPT Free, Plus or Pro and on Claude Free, Pro or Max, your chats
-  can be used for training unless you switch that off in your settings ([OpenAI](https://help.openai.com/en/articles/7730893-data-controls-faq-for-chatgpt),
+- **On a business plan,** OpenAI, Anthropic and Google all say they don't use what you type to
+  train their AI. That covers ChatGPT Business, Claude's Team and Enterprise plans, and Gemini
+  in Google Workspace ([OpenAI](https://openai.com/enterprise-privacy/), [Anthropic](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training), [Google](https://support.google.com/a/answer/15706919)).
+- **On a personal plan** (ChatGPT Free, Plus or Pro; Claude Free, Pro or Max), your chats can be
+  used for training unless you switch that off in settings ([OpenAI](https://help.openai.com/en/articles/7730893-data-controls-faq-for-chatgpt),
   [Anthropic](https://privacy.claude.com/en/articles/10023555-how-is-my-data-used-in-model-training)).
-- **Feedback.** On ChatGPT and Claude, sending feedback on a chat (thumbs up or down) can let
-  that conversation be used for training, even on a business plan ([OpenAI](https://help.openai.com/en/articles/7730893-data-controls-faq-for-chatgpt),
+- **On any plan, skip the thumbs up or down** on chats with private details. On ChatGPT and
+  Claude, rating a chat can let it be used for training ([OpenAI](https://help.openai.com/en/articles/7730893-data-controls-faq-for-chatgpt),
   [Anthropic](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training)).
 
 Check your settings before you load it: see the `setups/` folder at github.com/UCS-MS/openai.
@@ -147,14 +147,15 @@ Keep these rules. Add your own at the end.
 
 ## Load it into your AI tool
 
-Save this file, then add it to your tool. The screens change often. Step-by-step guides for each
-tool are in the `setups/` folder at github.com/UCS-MS/openai.
+Each AI tool has a place to keep a document it reads before every chat. Save this file and put it
+there. The screens change often. Step-by-step guides are in the `setups/` folder at
+github.com/UCS-MS/openai.
 
 | Tool | Where it goes |
 | --- | --- |
-| ChatGPT | Create a **Project**, add this file to the project's files, and paste the starter instructions below into the project instructions ([OpenAI](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)) |
-| Claude | Create a **Project**, add this file to the project knowledge, and paste the starter instructions into the project instructions ([Anthropic](https://support.claude.com/en/articles/9517075)) |
-| Gemini | Create a **Gem**, add this file as a knowledge file, and paste the starter instructions into the Gem's instructions ([Google](https://support.google.com/gemini/answer/15146780)) |
+| ChatGPT | Make a **Project** (a shared folder). Upload this file, then paste the starter instructions below into the project's instructions ([OpenAI](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)) |
+| Claude | Make a **Project**. Add this file to its knowledge, then paste the starter instructions into the project's instructions ([Anthropic](https://support.claude.com/en/articles/9517075)) |
+| Gemini | Make a **Gem** (a saved assistant). Add this file under Knowledge, then paste the starter instructions into the Gem's instructions ([Google](https://support.google.com/gemini/answer/15146780)) |
 
 **Starter instructions** (copy and paste, then change the business name):
 

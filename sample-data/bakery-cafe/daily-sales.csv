@@ -1,0 +1,705 @@
+date,weekday,item,category,units_sold,unit_price,revenue
+2026-09-29,Tuesday,Sourdough loaf,Bakery,13,9.00,117.00
+2026-09-29,Tuesday,Butter croissant,Bakery,26,4.50,117.00
+2026-09-29,Tuesday,Chocolate croissant,Bakery,17,5.00,85.00
+2026-09-29,Tuesday,Cinnamon roll,Bakery,14,5.00,70.00
+2026-09-29,Tuesday,Muffin of the day,Bakery,19,3.75,71.25
+2026-09-29,Tuesday,Cookie,Bakery,15,3.00,45.00
+2026-09-29,Tuesday,Flourless chocolate cookie,Bakery,6,3.50,21.00
+2026-09-29,Tuesday,Soup of the day (cup),Café,12,5.00,60.00
+2026-09-29,Tuesday,Soup of the day (bowl),Café,9,8.00,72.00
+2026-09-29,Tuesday,Sandwich,Café,12,11.50,138.00
+2026-09-29,Tuesday,Soup and half-sandwich,Café,6,12.50,75.00
+2026-09-29,Tuesday,Drip coffee,Café,47,3.00,141.00
+2026-09-29,Tuesday,Latte or cappuccino,Café,28,5.25,147.00
+2026-09-29,Tuesday,Hot tea,Café,9,3.00,27.00
+2026-09-30,Wednesday,Sourdough loaf,Bakery,15,9.00,135.00
+2026-09-30,Wednesday,Seeded rye loaf,Bakery,8,10.00,80.00
+2026-09-30,Wednesday,Butter croissant,Bakery,30,4.50,135.00
+2026-09-30,Wednesday,Chocolate croissant,Bakery,20,5.00,100.00
+2026-09-30,Wednesday,Cinnamon roll,Bakery,14,5.00,70.00
+2026-09-30,Wednesday,Muffin of the day,Bakery,18,3.75,67.50
+2026-09-30,Wednesday,Cookie,Bakery,19,3.00,57.00
+2026-09-30,Wednesday,Flourless chocolate cookie,Bakery,8,3.50,28.00
+2026-09-30,Wednesday,Soup of the day (cup),Café,16,5.00,80.00
+2026-09-30,Wednesday,Soup of the day (bowl),Café,11,8.00,88.00
+2026-09-30,Wednesday,Sandwich,Café,15,11.50,172.50
+2026-09-30,Wednesday,Soup and half-sandwich,Café,5,12.50,62.50
+2026-09-30,Wednesday,Drip coffee,Café,50,3.00,150.00
+2026-09-30,Wednesday,Latte or cappuccino,Café,36,5.25,189.00
+2026-09-30,Wednesday,Hot tea,Café,9,3.00,27.00
+2026-10-01,Thursday,Sourdough loaf,Bakery,13,9.00,117.00
+2026-10-01,Thursday,Butter croissant,Bakery,40,4.50,180.00
+2026-10-01,Thursday,Chocolate croissant,Bakery,21,5.00,105.00
+2026-10-01,Thursday,Cinnamon roll,Bakery,14,5.00,70.00
+2026-10-01,Thursday,Muffin of the day,Bakery,21,3.75,78.75
+2026-10-01,Thursday,Cookie,Bakery,19,3.00,57.00
+2026-10-01,Thursday,Flourless chocolate cookie,Bakery,7,3.50,24.50
+2026-10-01,Thursday,Soup of the day (cup),Café,12,5.00,60.00
+2026-10-01,Thursday,Soup of the day (bowl),Café,11,8.00,88.00
+2026-10-01,Thursday,Sandwich,Café,14,11.50,161.00
+2026-10-01,Thursday,Soup and half-sandwich,Café,8,12.50,100.00
+2026-10-01,Thursday,Drip coffee,Café,50,3.00,150.00
+2026-10-01,Thursday,Latte or cappuccino,Café,40,5.25,210.00
+2026-10-01,Thursday,Hot tea,Café,10,3.00,30.00
+2026-10-02,Friday,Sourdough loaf,Bakery,12,9.00,108.00
+2026-10-02,Friday,Butter croissant,Bakery,30,4.50,135.00
+2026-10-02,Friday,Chocolate croissant,Bakery,21,5.00,105.00
+2026-10-02,Friday,Cinnamon roll,Bakery,16,5.00,80.00
+2026-10-02,Friday,Muffin of the day,Bakery,25,3.75,93.75
+2026-10-02,Friday,Cookie,Bakery,22,3.00,66.00
+2026-10-02,Friday,Flourless chocolate cookie,Bakery,8,3.50,28.00
+2026-10-02,Friday,Soup of the day (cup),Café,14,5.00,70.00
+2026-10-02,Friday,Soup of the day (bowl),Café,12,8.00,96.00
+2026-10-02,Friday,Sandwich,Café,14,11.50,161.00
+2026-10-02,Friday,Soup and half-sandwich,Café,10,12.50,125.00
+2026-10-02,Friday,Drip coffee,Café,64,3.00,192.00
+2026-10-02,Friday,Latte or cappuccino,Café,41,5.25,215.25
+2026-10-02,Friday,Hot tea,Café,11,3.00,33.00
+2026-10-03,Saturday,Sourdough loaf,Bakery,18,9.00,162.00
+2026-10-03,Saturday,Seeded rye loaf,Bakery,10,10.00,100.00
+2026-10-03,Saturday,Butter croissant,Bakery,48,4.50,216.00
+2026-10-03,Saturday,Chocolate croissant,Bakery,27,5.00,135.00
+2026-10-03,Saturday,Cardamom bun,Bakery,32,5.00,160.00
+2026-10-03,Saturday,Cinnamon roll,Bakery,20,5.00,100.00
+2026-10-03,Saturday,Muffin of the day,Bakery,27,3.75,101.25
+2026-10-03,Saturday,Cookie,Bakery,28,3.00,84.00
+2026-10-03,Saturday,Flourless chocolate cookie,Bakery,14,3.50,49.00
+2026-10-03,Saturday,Soup of the day (cup),Café,17,5.00,85.00
+2026-10-03,Saturday,Soup of the day (bowl),Café,15,8.00,120.00
+2026-10-03,Saturday,Sandwich,Café,18,11.50,207.00
+2026-10-03,Saturday,Soup and half-sandwich,Café,12,12.50,150.00
+2026-10-03,Saturday,Drip coffee,Café,69,3.00,207.00
+2026-10-03,Saturday,Latte or cappuccino,Café,54,5.25,283.50
+2026-10-03,Saturday,Hot tea,Café,12,3.00,36.00
+2026-10-04,Sunday,Sourdough loaf,Bakery,16,9.00,144.00
+2026-10-04,Sunday,Butter croissant,Bakery,39,4.50,175.50
+2026-10-04,Sunday,Chocolate croissant,Bakery,23,5.00,115.00
+2026-10-04,Sunday,Cardamom bun,Bakery,33,5.00,165.00
+2026-10-04,Sunday,Cinnamon roll,Bakery,18,5.00,90.00
+2026-10-04,Sunday,Muffin of the day,Bakery,22,3.75,82.50
+2026-10-04,Sunday,Cookie,Bakery,20,3.00,60.00
+2026-10-04,Sunday,Flourless chocolate cookie,Bakery,8,3.50,28.00
+2026-10-04,Sunday,Soup of the day (cup),Café,7,5.00,35.00
+2026-10-04,Sunday,Soup of the day (bowl),Café,5,8.00,40.00
+2026-10-04,Sunday,Sandwich,Café,7,11.50,80.50
+2026-10-04,Sunday,Soup and half-sandwich,Café,5,12.50,62.50
+2026-10-04,Sunday,Drip coffee,Café,68,3.00,204.00
+2026-10-04,Sunday,Latte or cappuccino,Café,34,5.25,178.50
+2026-10-04,Sunday,Hot tea,Café,11,3.00,33.00
+2026-10-06,Tuesday,Sourdough loaf,Bakery,10,9.00,90.00
+2026-10-06,Tuesday,Butter croissant,Bakery,37,4.50,166.50
+2026-10-06,Tuesday,Chocolate croissant,Bakery,15,5.00,75.00
+2026-10-06,Tuesday,Cinnamon roll,Bakery,12,5.00,60.00
+2026-10-06,Tuesday,Muffin of the day,Bakery,22,3.75,82.50
+2026-10-06,Tuesday,Cookie,Bakery,19,3.00,57.00
+2026-10-06,Tuesday,Flourless chocolate cookie,Bakery,7,3.50,24.50
+2026-10-06,Tuesday,Soup of the day (cup),Café,12,5.00,60.00
+2026-10-06,Tuesday,Soup of the day (bowl),Café,9,8.00,72.00
+2026-10-06,Tuesday,Sandwich,Café,9,11.50,103.50
+2026-10-06,Tuesday,Soup and half-sandwich,Café,8,12.50,100.00
+2026-10-06,Tuesday,Drip coffee,Café,55,3.00,165.00
+2026-10-06,Tuesday,Latte or cappuccino,Café,30,5.25,157.50
+2026-10-06,Tuesday,Hot tea,Café,8,3.00,24.00
+2026-10-07,Wednesday,Sourdough loaf,Bakery,12,9.00,108.00
+2026-10-07,Wednesday,Seeded rye loaf,Bakery,8,10.00,80.00
+2026-10-07,Wednesday,Butter croissant,Bakery,39,4.50,175.50
+2026-10-07,Wednesday,Chocolate croissant,Bakery,20,5.00,100.00
+2026-10-07,Wednesday,Cinnamon roll,Bakery,13,5.00,65.00
+2026-10-07,Wednesday,Muffin of the day,Bakery,21,3.75,78.75
+2026-10-07,Wednesday,Cookie,Bakery,18,3.00,54.00
+2026-10-07,Wednesday,Flourless chocolate cookie,Bakery,7,3.50,24.50
+2026-10-07,Wednesday,Soup of the day (cup),Café,11,5.00,55.00
+2026-10-07,Wednesday,Soup of the day (bowl),Café,10,8.00,80.00
+2026-10-07,Wednesday,Sandwich,Café,15,11.50,172.50
+2026-10-07,Wednesday,Soup and half-sandwich,Café,9,12.50,112.50
+2026-10-07,Wednesday,Drip coffee,Café,50,3.00,150.00
+2026-10-07,Wednesday,Latte or cappuccino,Café,39,5.25,204.75
+2026-10-07,Wednesday,Hot tea,Café,9,3.00,27.00
+2026-10-08,Thursday,Sourdough loaf,Bakery,11,9.00,99.00
+2026-10-08,Thursday,Butter croissant,Bakery,28,4.50,126.00
+2026-10-08,Thursday,Chocolate croissant,Bakery,17,5.00,85.00
+2026-10-08,Thursday,Cinnamon roll,Bakery,14,5.00,70.00
+2026-10-08,Thursday,Muffin of the day,Bakery,16,3.75,60.00
+2026-10-08,Thursday,Cookie,Bakery,15,3.00,45.00
+2026-10-08,Thursday,Flourless chocolate cookie,Bakery,7,3.50,24.50
+2026-10-08,Thursday,Soup of the day (cup),Café,12,5.00,60.00
+2026-10-08,Thursday,Soup of the day (bowl),Café,10,8.00,80.00
+2026-10-08,Thursday,Sandwich,Café,11,11.50,126.50
+2026-10-08,Thursday,Soup and half-sandwich,Café,8,12.50,100.00
+2026-10-08,Thursday,Drip coffee,Café,52,3.00,156.00
+2026-10-08,Thursday,Latte or cappuccino,Café,38,5.25,199.50
+2026-10-08,Thursday,Hot tea,Café,8,3.00,24.00
+2026-10-09,Friday,Sourdough loaf,Bakery,14,9.00,126.00
+2026-10-09,Friday,Butter croissant,Bakery,34,4.50,153.00
+2026-10-09,Friday,Chocolate croissant,Bakery,16,5.00,80.00
+2026-10-09,Friday,Cinnamon roll,Bakery,17,5.00,85.00
+2026-10-09,Friday,Muffin of the day,Bakery,17,3.75,63.75
+2026-10-09,Friday,Cookie,Bakery,19,3.00,57.00
+2026-10-09,Friday,Flourless chocolate cookie,Bakery,9,3.50,31.50
+2026-10-09,Friday,Soup of the day (cup),Café,15,5.00,75.00
+2026-10-09,Friday,Soup of the day (bowl),Café,11,8.00,88.00
+2026-10-09,Friday,Sandwich,Café,14,11.50,161.00
+2026-10-09,Friday,Soup and half-sandwich,Café,10,12.50,125.00
+2026-10-09,Friday,Drip coffee,Café,64,3.00,192.00
+2026-10-09,Friday,Latte or cappuccino,Café,43,5.25,225.75
+2026-10-09,Friday,Hot tea,Café,11,3.00,33.00
+2026-10-10,Saturday,Sourdough loaf,Bakery,18,9.00,162.00
+2026-10-10,Saturday,Seeded rye loaf,Bakery,13,10.00,130.00
+2026-10-10,Saturday,Butter croissant,Bakery,59,4.50,265.50
+2026-10-10,Saturday,Chocolate croissant,Bakery,28,5.00,140.00
+2026-10-10,Saturday,Cardamom bun,Bakery,32,5.00,160.00
+2026-10-10,Saturday,Cinnamon roll,Bakery,24,5.00,120.00
+2026-10-10,Saturday,Muffin of the day,Bakery,30,3.75,112.50
+2026-10-10,Saturday,Cookie,Bakery,29,3.00,87.00
+2026-10-10,Saturday,Flourless chocolate cookie,Bakery,13,3.50,45.50
+2026-10-10,Saturday,Soup of the day (cup),Café,20,5.00,100.00
+2026-10-10,Saturday,Soup of the day (bowl),Café,18,8.00,144.00
+2026-10-10,Saturday,Sandwich,Café,18,11.50,207.00
+2026-10-10,Saturday,Soup and half-sandwich,Café,12,12.50,150.00
+2026-10-10,Saturday,Drip coffee,Café,76,3.00,228.00
+2026-10-10,Saturday,Latte or cappuccino,Café,49,5.25,257.25
+2026-10-10,Saturday,Hot tea,Café,16,3.00,48.00
+2026-10-11,Sunday,Sourdough loaf,Bakery,16,9.00,144.00
+2026-10-11,Sunday,Butter croissant,Bakery,43,4.50,193.50
+2026-10-11,Sunday,Chocolate croissant,Bakery,25,5.00,125.00
+2026-10-11,Sunday,Cardamom bun,Bakery,37,5.00,185.00
+2026-10-11,Sunday,Cinnamon roll,Bakery,19,5.00,95.00
+2026-10-11,Sunday,Muffin of the day,Bakery,21,3.75,78.75
+2026-10-11,Sunday,Cookie,Bakery,23,3.00,69.00
+2026-10-11,Sunday,Flourless chocolate cookie,Bakery,8,3.50,28.00
+2026-10-11,Sunday,Soup of the day (cup),Café,9,5.00,45.00
+2026-10-11,Sunday,Soup of the day (bowl),Café,7,8.00,56.00
+2026-10-11,Sunday,Sandwich,Café,9,11.50,103.50
+2026-10-11,Sunday,Soup and half-sandwich,Café,5,12.50,62.50
+2026-10-11,Sunday,Drip coffee,Café,63,3.00,189.00
+2026-10-11,Sunday,Latte or cappuccino,Café,37,5.25,194.25
+2026-10-11,Sunday,Hot tea,Café,12,3.00,36.00
+2026-10-13,Tuesday,Sourdough loaf,Bakery,10,9.00,90.00
+2026-10-13,Tuesday,Butter croissant,Bakery,31,4.50,139.50
+2026-10-13,Tuesday,Chocolate croissant,Bakery,17,5.00,85.00
+2026-10-13,Tuesday,Cinnamon roll,Bakery,11,5.00,55.00
+2026-10-13,Tuesday,Muffin of the day,Bakery,17,3.75,63.75
+2026-10-13,Tuesday,Cookie,Bakery,14,3.00,42.00
+2026-10-13,Tuesday,Flourless chocolate cookie,Bakery,6,3.50,21.00
+2026-10-13,Tuesday,Soup of the day (cup),Café,11,5.00,55.00
+2026-10-13,Tuesday,Soup of the day (bowl),Café,10,8.00,80.00
+2026-10-13,Tuesday,Sandwich,Café,10,11.50,115.00
+2026-10-13,Tuesday,Soup and half-sandwich,Café,8,12.50,100.00
+2026-10-13,Tuesday,Drip coffee,Café,41,3.00,123.00
+2026-10-13,Tuesday,Latte or cappuccino,Café,25,5.25,131.25
+2026-10-13,Tuesday,Hot tea,Café,7,3.00,21.00
+2026-10-14,Wednesday,Sourdough loaf,Bakery,8,9.00,72.00
+2026-10-14,Wednesday,Seeded rye loaf,Bakery,5,10.00,50.00
+2026-10-14,Wednesday,Butter croissant,Bakery,25,4.50,112.50
+2026-10-14,Wednesday,Chocolate croissant,Bakery,11,5.00,55.00
+2026-10-14,Wednesday,Cinnamon roll,Bakery,11,5.00,55.00
+2026-10-14,Wednesday,Muffin of the day,Bakery,11,3.75,41.25
+2026-10-14,Wednesday,Cookie,Bakery,13,3.00,39.00
+2026-10-14,Wednesday,Flourless chocolate cookie,Bakery,6,3.50,21.00
+2026-10-14,Wednesday,Soup of the day (cup),Café,11,5.00,55.00
+2026-10-14,Wednesday,Soup of the day (bowl),Café,7,8.00,56.00
+2026-10-14,Wednesday,Sandwich,Café,8,11.50,92.00
+2026-10-14,Wednesday,Soup and half-sandwich,Café,7,12.50,87.50
+2026-10-14,Wednesday,Drip coffee,Café,38,3.00,114.00
+2026-10-14,Wednesday,Latte or cappuccino,Café,21,5.25,110.25
+2026-10-14,Wednesday,Hot tea,Café,7,3.00,21.00
+2026-10-15,Thursday,Sourdough loaf,Bakery,14,9.00,126.00
+2026-10-15,Thursday,Butter croissant,Bakery,38,4.50,171.00
+2026-10-15,Thursday,Chocolate croissant,Bakery,16,5.00,80.00
+2026-10-15,Thursday,Cinnamon roll,Bakery,14,5.00,70.00
+2026-10-15,Thursday,Muffin of the day,Bakery,23,3.75,86.25
+2026-10-15,Thursday,Cookie,Bakery,20,3.00,60.00
+2026-10-15,Thursday,Flourless chocolate cookie,Bakery,6,3.50,21.00
+2026-10-15,Thursday,Soup of the day (cup),Café,13,5.00,65.00
+2026-10-15,Thursday,Soup of the day (bowl),Café,12,8.00,96.00
+2026-10-15,Thursday,Sandwich,Café,14,11.50,161.00
+2026-10-15,Thursday,Soup and half-sandwich,Café,9,12.50,112.50
+2026-10-15,Thursday,Drip coffee,Café,56,3.00,168.00
+2026-10-15,Thursday,Latte or cappuccino,Café,37,5.25,194.25
+2026-10-15,Thursday,Hot tea,Café,10,3.00,30.00
+2026-10-16,Friday,Sourdough loaf,Bakery,14,9.00,126.00
+2026-10-16,Friday,Butter croissant,Bakery,37,4.50,166.50
+2026-10-16,Friday,Chocolate croissant,Bakery,18,5.00,90.00
+2026-10-16,Friday,Cinnamon roll,Bakery,17,5.00,85.00
+2026-10-16,Friday,Muffin of the day,Bakery,22,3.75,82.50
+2026-10-16,Friday,Cookie,Bakery,19,3.00,57.00
+2026-10-16,Friday,Flourless chocolate cookie,Bakery,8,3.50,28.00
+2026-10-16,Friday,Soup of the day (cup),Café,15,5.00,75.00
+2026-10-16,Friday,Soup of the day (bowl),Café,16,8.00,128.00
+2026-10-16,Friday,Sandwich,Café,14,11.50,161.00
+2026-10-16,Friday,Soup and half-sandwich,Café,11,12.50,137.50
+2026-10-16,Friday,Drip coffee,Café,57,3.00,171.00
+2026-10-16,Friday,Latte or cappuccino,Café,41,5.25,215.25
+2026-10-16,Friday,Hot tea,Café,9,3.00,27.00
+2026-10-17,Saturday,Sourdough loaf,Bakery,21,9.00,189.00
+2026-10-17,Saturday,Seeded rye loaf,Bakery,10,10.00,100.00
+2026-10-17,Saturday,Butter croissant,Bakery,57,4.50,256.50
+2026-10-17,Saturday,Chocolate croissant,Bakery,29,5.00,145.00
+2026-10-17,Saturday,Cardamom bun,Bakery,32,5.00,160.00
+2026-10-17,Saturday,Cinnamon roll,Bakery,23,5.00,115.00
+2026-10-17,Saturday,Muffin of the day,Bakery,30,3.75,112.50
+2026-10-17,Saturday,Cookie,Bakery,25,3.00,75.00
+2026-10-17,Saturday,Flourless chocolate cookie,Bakery,13,3.50,45.50
+2026-10-17,Saturday,Soup of the day (cup),Café,21,5.00,105.00
+2026-10-17,Saturday,Soup of the day (bowl),Café,20,8.00,160.00
+2026-10-17,Saturday,Sandwich,Café,17,11.50,195.50
+2026-10-17,Saturday,Soup and half-sandwich,Café,13,12.50,162.50
+2026-10-17,Saturday,Drip coffee,Café,70,3.00,210.00
+2026-10-17,Saturday,Latte or cappuccino,Café,59,5.25,309.75
+2026-10-17,Saturday,Hot tea,Café,14,3.00,42.00
+2026-10-18,Sunday,Sourdough loaf,Bakery,19,9.00,171.00
+2026-10-18,Sunday,Butter croissant,Bakery,55,4.50,247.50
+2026-10-18,Sunday,Chocolate croissant,Bakery,24,5.00,120.00
+2026-10-18,Sunday,Cardamom bun,Bakery,34,5.00,170.00
+2026-10-18,Sunday,Cinnamon roll,Bakery,16,5.00,80.00
+2026-10-18,Sunday,Muffin of the day,Bakery,24,3.75,90.00
+2026-10-18,Sunday,Cookie,Bakery,19,3.00,57.00
+2026-10-18,Sunday,Flourless chocolate cookie,Bakery,8,3.50,28.00
+2026-10-18,Sunday,Soup of the day (cup),Café,10,5.00,50.00
+2026-10-18,Sunday,Soup of the day (bowl),Café,7,8.00,56.00
+2026-10-18,Sunday,Sandwich,Café,9,11.50,103.50
+2026-10-18,Sunday,Soup and half-sandwich,Café,5,12.50,62.50
+2026-10-18,Sunday,Drip coffee,Café,67,3.00,201.00
+2026-10-18,Sunday,Latte or cappuccino,Café,45,5.25,236.25
+2026-10-18,Sunday,Hot tea,Café,11,3.00,33.00
+2026-10-20,Tuesday,Sourdough loaf,Bakery,12,9.00,108.00
+2026-10-20,Tuesday,Butter croissant,Bakery,37,4.50,166.50
+2026-10-20,Tuesday,Chocolate croissant,Bakery,20,5.00,100.00
+2026-10-20,Tuesday,Cinnamon roll,Bakery,13,5.00,65.00
+2026-10-20,Tuesday,Muffin of the day,Bakery,23,3.75,86.25
+2026-10-20,Tuesday,Cookie,Bakery,16,3.00,48.00
+2026-10-20,Tuesday,Flourless chocolate cookie,Bakery,7,3.50,24.50
+2026-10-20,Tuesday,Soup of the day (cup),Café,12,5.00,60.00
+2026-10-20,Tuesday,Soup of the day (bowl),Café,11,8.00,88.00
+2026-10-20,Tuesday,Sandwich,Café,14,11.50,161.00
+2026-10-20,Tuesday,Soup and half-sandwich,Café,10,12.50,125.00
+2026-10-20,Tuesday,Drip coffee,Café,50,3.00,150.00
+2026-10-20,Tuesday,Latte or cappuccino,Café,34,5.25,178.50
+2026-10-20,Tuesday,Hot tea,Café,8,3.00,24.00
+2026-10-21,Wednesday,Sourdough loaf,Bakery,13,9.00,117.00
+2026-10-21,Wednesday,Seeded rye loaf,Bakery,7,10.00,70.00
+2026-10-21,Wednesday,Butter croissant,Bakery,33,4.50,148.50
+2026-10-21,Wednesday,Chocolate croissant,Bakery,18,5.00,90.00
+2026-10-21,Wednesday,Cinnamon roll,Bakery,14,5.00,70.00
+2026-10-21,Wednesday,Muffin of the day,Bakery,22,3.75,82.50
+2026-10-21,Wednesday,Cookie,Bakery,18,3.00,54.00
+2026-10-21,Wednesday,Flourless chocolate cookie,Bakery,8,3.50,28.00
+2026-10-21,Wednesday,Soup of the day (cup),Café,16,5.00,80.00
+2026-10-21,Wednesday,Soup of the day (bowl),Café,14,8.00,112.00
+2026-10-21,Wednesday,Sandwich,Café,12,11.50,138.00
+2026-10-21,Wednesday,Soup and half-sandwich,Café,8,12.50,100.00
+2026-10-21,Wednesday,Drip coffee,Café,50,3.00,150.00
+2026-10-21,Wednesday,Latte or cappuccino,Café,32,5.25,168.00
+2026-10-21,Wednesday,Hot tea,Café,9,3.00,27.00
+2026-10-22,Thursday,Sourdough loaf,Bakery,14,9.00,126.00
+2026-10-22,Thursday,Butter croissant,Bakery,36,4.50,162.00
+2026-10-22,Thursday,Chocolate croissant,Bakery,17,5.00,85.00
+2026-10-22,Thursday,Cinnamon roll,Bakery,15,5.00,75.00
+2026-10-22,Thursday,Muffin of the day,Bakery,19,3.75,71.25
+2026-10-22,Thursday,Cookie,Bakery,23,3.00,69.00
+2026-10-22,Thursday,Flourless chocolate cookie,Bakery,6,3.50,21.00
+2026-10-22,Thursday,Soup of the day (cup),Café,13,5.00,65.00
+2026-10-22,Thursday,Soup of the day (bowl),Café,11,8.00,88.00
+2026-10-22,Thursday,Sandwich,Café,13,11.50,149.50
+2026-10-22,Thursday,Soup and half-sandwich,Café,11,12.50,137.50
+2026-10-22,Thursday,Drip coffee,Café,50,3.00,150.00
+2026-10-22,Thursday,Latte or cappuccino,Café,35,5.25,183.75
+2026-10-22,Thursday,Hot tea,Café,11,3.00,33.00
+2026-10-23,Friday,Sourdough loaf,Bakery,13,9.00,117.00
+2026-10-23,Friday,Butter croissant,Bakery,38,4.50,171.00
+2026-10-23,Friday,Chocolate croissant,Bakery,20,5.00,100.00
+2026-10-23,Friday,Cinnamon roll,Bakery,18,5.00,90.00
+2026-10-23,Friday,Muffin of the day,Bakery,22,3.75,82.50
+2026-10-23,Friday,Cookie,Bakery,23,3.00,69.00
+2026-10-23,Friday,Flourless chocolate cookie,Bakery,8,3.50,28.00
+2026-10-23,Friday,Soup of the day (cup),Café,19,5.00,95.00
+2026-10-23,Friday,Soup of the day (bowl),Café,11,8.00,88.00
+2026-10-23,Friday,Sandwich,Café,15,11.50,172.50
+2026-10-23,Friday,Soup and half-sandwich,Café,10,12.50,125.00
+2026-10-23,Friday,Drip coffee,Café,70,3.00,210.00
+2026-10-23,Friday,Latte or cappuccino,Café,37,5.25,194.25
+2026-10-23,Friday,Hot tea,Café,10,3.00,30.00
+2026-10-24,Saturday,Sourdough loaf,Bakery,20,9.00,180.00
+2026-10-24,Saturday,Seeded rye loaf,Bakery,13,10.00,130.00
+2026-10-24,Saturday,Butter croissant,Bakery,51,4.50,229.50
+2026-10-24,Saturday,Chocolate croissant,Bakery,33,5.00,165.00
+2026-10-24,Saturday,Cardamom bun,Bakery,32,5.00,160.00
+2026-10-24,Saturday,Cinnamon roll,Bakery,23,5.00,115.00
+2026-10-24,Saturday,Muffin of the day,Bakery,34,3.75,127.50
+2026-10-24,Saturday,Cookie,Bakery,26,3.00,78.00
+2026-10-24,Saturday,Flourless chocolate cookie,Bakery,12,3.50,42.00
+2026-10-24,Saturday,Soup of the day (cup),Café,27,5.00,135.00
+2026-10-24,Saturday,Soup of the day (bowl),Café,23,8.00,184.00
+2026-10-24,Saturday,Sandwich,Café,24,11.50,276.00
+2026-10-24,Saturday,Soup and half-sandwich,Café,18,12.50,225.00
+2026-10-24,Saturday,Drip coffee,Café,77,3.00,231.00
+2026-10-24,Saturday,Latte or cappuccino,Café,61,5.25,320.25
+2026-10-24,Saturday,Hot tea,Café,13,3.00,39.00
+2026-10-25,Sunday,Sourdough loaf,Bakery,15,9.00,135.00
+2026-10-25,Sunday,Butter croissant,Bakery,50,4.50,225.00
+2026-10-25,Sunday,Chocolate croissant,Bakery,26,5.00,130.00
+2026-10-25,Sunday,Cardamom bun,Bakery,36,5.00,180.00
+2026-10-25,Sunday,Cinnamon roll,Bakery,18,5.00,90.00
+2026-10-25,Sunday,Muffin of the day,Bakery,26,3.75,97.50
+2026-10-25,Sunday,Cookie,Bakery,15,3.00,45.00
+2026-10-25,Sunday,Flourless chocolate cookie,Bakery,10,3.50,35.00
+2026-10-25,Sunday,Soup of the day (cup),Café,9,5.00,45.00
+2026-10-25,Sunday,Soup of the day (bowl),Café,8,8.00,64.00
+2026-10-25,Sunday,Sandwich,Café,7,11.50,80.50
+2026-10-25,Sunday,Soup and half-sandwich,Café,4,12.50,50.00
+2026-10-25,Sunday,Drip coffee,Café,60,3.00,180.00
+2026-10-25,Sunday,Latte or cappuccino,Café,38,5.25,199.50
+2026-10-25,Sunday,Hot tea,Café,14,3.00,42.00
+2026-10-27,Tuesday,Sourdough loaf,Bakery,11,9.00,99.00
+2026-10-27,Tuesday,Butter croissant,Bakery,31,4.50,139.50
+2026-10-27,Tuesday,Chocolate croissant,Bakery,17,5.00,85.00
+2026-10-27,Tuesday,Cinnamon roll,Bakery,14,5.00,70.00
+2026-10-27,Tuesday,Muffin of the day,Bakery,18,3.75,67.50
+2026-10-27,Tuesday,Cookie,Bakery,15,3.00,45.00
+2026-10-27,Tuesday,Flourless chocolate cookie,Bakery,7,3.50,24.50
+2026-10-27,Tuesday,Soup of the day (cup),Café,14,5.00,70.00
+2026-10-27,Tuesday,Soup of the day (bowl),Café,11,8.00,88.00
+2026-10-27,Tuesday,Sandwich,Café,11,11.50,126.50
+2026-10-27,Tuesday,Soup and half-sandwich,Café,8,12.50,100.00
+2026-10-27,Tuesday,Drip coffee,Café,41,3.00,123.00
+2026-10-27,Tuesday,Latte or cappuccino,Café,33,5.25,173.25
+2026-10-27,Tuesday,Hot tea,Café,6,3.00,18.00
+2026-10-28,Wednesday,Sourdough loaf,Bakery,15,9.00,135.00
+2026-10-28,Wednesday,Seeded rye loaf,Bakery,9,10.00,90.00
+2026-10-28,Wednesday,Butter croissant,Bakery,42,4.50,189.00
+2026-10-28,Wednesday,Chocolate croissant,Bakery,20,5.00,100.00
+2026-10-28,Wednesday,Cinnamon roll,Bakery,14,5.00,70.00
+2026-10-28,Wednesday,Muffin of the day,Bakery,22,3.75,82.50
+2026-10-28,Wednesday,Cookie,Bakery,21,3.00,63.00
+2026-10-28,Wednesday,Flourless chocolate cookie,Bakery,6,3.50,21.00
+2026-10-28,Wednesday,Soup of the day (cup),Café,21,5.00,105.00
+2026-10-28,Wednesday,Soup of the day (bowl),Café,13,8.00,104.00
+2026-10-28,Wednesday,Sandwich,Café,14,11.50,161.00
+2026-10-28,Wednesday,Soup and half-sandwich,Café,11,12.50,137.50
+2026-10-28,Wednesday,Drip coffee,Café,57,3.00,171.00
+2026-10-28,Wednesday,Latte or cappuccino,Café,41,5.25,215.25
+2026-10-28,Wednesday,Hot tea,Café,11,3.00,33.00
+2026-10-29,Thursday,Sourdough loaf,Bakery,11,9.00,99.00
+2026-10-29,Thursday,Butter croissant,Bakery,37,4.50,166.50
+2026-10-29,Thursday,Chocolate croissant,Bakery,20,5.00,100.00
+2026-10-29,Thursday,Cinnamon roll,Bakery,16,5.00,80.00
+2026-10-29,Thursday,Muffin of the day,Bakery,20,3.75,75.00
+2026-10-29,Thursday,Cookie,Bakery,21,3.00,63.00
+2026-10-29,Thursday,Flourless chocolate cookie,Bakery,8,3.50,28.00
+2026-10-29,Thursday,Soup of the day (cup),Café,17,5.00,85.00
+2026-10-29,Thursday,Soup of the day (bowl),Café,13,8.00,104.00
+2026-10-29,Thursday,Sandwich,Café,13,11.50,149.50
+2026-10-29,Thursday,Soup and half-sandwich,Café,12,12.50,150.00
+2026-10-29,Thursday,Drip coffee,Café,54,3.00,162.00
+2026-10-29,Thursday,Latte or cappuccino,Café,42,5.25,220.50
+2026-10-29,Thursday,Hot tea,Café,9,3.00,27.00
+2026-10-30,Friday,Sourdough loaf,Bakery,15,9.00,135.00
+2026-10-30,Friday,Butter croissant,Bakery,35,4.50,157.50
+2026-10-30,Friday,Chocolate croissant,Bakery,18,5.00,90.00
+2026-10-30,Friday,Cinnamon roll,Bakery,16,5.00,80.00
+2026-10-30,Friday,Muffin of the day,Bakery,21,3.75,78.75
+2026-10-30,Friday,Cookie,Bakery,16,3.00,48.00
+2026-10-30,Friday,Flourless chocolate cookie,Bakery,8,3.50,28.00
+2026-10-30,Friday,Soup of the day (cup),Café,15,5.00,75.00
+2026-10-30,Friday,Soup of the day (bowl),Café,12,8.00,96.00
+2026-10-30,Friday,Sandwich,Café,13,11.50,149.50
+2026-10-30,Friday,Soup and half-sandwich,Café,10,12.50,125.00
+2026-10-30,Friday,Drip coffee,Café,54,3.00,162.00
+2026-10-30,Friday,Latte or cappuccino,Café,36,5.25,189.00
+2026-10-30,Friday,Hot tea,Café,9,3.00,27.00
+2026-10-31,Saturday,Sourdough loaf,Bakery,19,9.00,171.00
+2026-10-31,Saturday,Seeded rye loaf,Bakery,10,10.00,100.00
+2026-10-31,Saturday,Butter croissant,Bakery,50,4.50,225.00
+2026-10-31,Saturday,Chocolate croissant,Bakery,31,5.00,155.00
+2026-10-31,Saturday,Cardamom bun,Bakery,30,5.00,150.00
+2026-10-31,Saturday,Cinnamon roll,Bakery,26,5.00,130.00
+2026-10-31,Saturday,Muffin of the day,Bakery,29,3.75,108.75
+2026-10-31,Saturday,Cookie,Bakery,22,3.00,66.00
+2026-10-31,Saturday,Flourless chocolate cookie,Bakery,10,3.50,35.00
+2026-10-31,Saturday,Soup of the day (cup),Café,24,5.00,120.00
+2026-10-31,Saturday,Soup of the day (bowl),Café,20,8.00,160.00
+2026-10-31,Saturday,Sandwich,Café,18,11.50,207.00
+2026-10-31,Saturday,Soup and half-sandwich,Café,14,12.50,175.00
+2026-10-31,Saturday,Drip coffee,Café,69,3.00,207.00
+2026-10-31,Saturday,Latte or cappuccino,Café,54,5.25,283.50
+2026-10-31,Saturday,Hot tea,Café,12,3.00,36.00
+2026-11-01,Sunday,Sourdough loaf,Bakery,15,9.00,135.00
+2026-11-01,Sunday,Butter croissant,Bakery,50,4.50,225.00
+2026-11-01,Sunday,Chocolate croissant,Bakery,28,5.00,140.00
+2026-11-01,Sunday,Cardamom bun,Bakery,35,5.00,175.00
+2026-11-01,Sunday,Cinnamon roll,Bakery,19,5.00,95.00
+2026-11-01,Sunday,Muffin of the day,Bakery,26,3.75,97.50
+2026-11-01,Sunday,Cookie,Bakery,29,3.00,87.00
+2026-11-01,Sunday,Flourless chocolate cookie,Bakery,9,3.50,31.50
+2026-11-01,Sunday,Soup of the day (cup),Café,11,5.00,55.00
+2026-11-01,Sunday,Soup of the day (bowl),Café,7,8.00,56.00
+2026-11-01,Sunday,Sandwich,Café,8,11.50,92.00
+2026-11-01,Sunday,Soup and half-sandwich,Café,6,12.50,75.00
+2026-11-01,Sunday,Drip coffee,Café,63,3.00,189.00
+2026-11-01,Sunday,Latte or cappuccino,Café,52,5.25,273.00
+2026-11-01,Sunday,Hot tea,Café,12,3.00,36.00
+2026-11-03,Tuesday,Sourdough loaf,Bakery,12,9.00,108.00
+2026-11-03,Tuesday,Butter croissant,Bakery,29,4.50,130.50
+2026-11-03,Tuesday,Chocolate croissant,Bakery,17,5.00,85.00
+2026-11-03,Tuesday,Cinnamon roll,Bakery,16,5.00,80.00
+2026-11-03,Tuesday,Muffin of the day,Bakery,19,3.75,71.25
+2026-11-03,Tuesday,Cookie,Bakery,16,3.00,48.00
+2026-11-03,Tuesday,Flourless chocolate cookie,Bakery,6,3.50,21.00
+2026-11-03,Tuesday,Soup of the day (cup),Café,13,5.00,65.00
+2026-11-03,Tuesday,Soup of the day (bowl),Café,10,8.00,80.00
+2026-11-03,Tuesday,Sandwich,Café,14,11.50,161.00
+2026-11-03,Tuesday,Soup and half-sandwich,Café,8,12.50,100.00
+2026-11-03,Tuesday,Drip coffee,Café,53,3.00,159.00
+2026-11-03,Tuesday,Latte or cappuccino,Café,31,5.25,162.75
+2026-11-03,Tuesday,Hot tea,Café,8,3.00,24.00
+2026-11-04,Wednesday,Sourdough loaf,Bakery,12,9.00,108.00
+2026-11-04,Wednesday,Seeded rye loaf,Bakery,8,10.00,80.00
+2026-11-04,Wednesday,Butter croissant,Bakery,39,4.50,175.50
+2026-11-04,Wednesday,Chocolate croissant,Bakery,17,5.00,85.00
+2026-11-04,Wednesday,Cinnamon roll,Bakery,16,5.00,80.00
+2026-11-04,Wednesday,Muffin of the day,Bakery,20,3.75,75.00
+2026-11-04,Wednesday,Cookie,Bakery,18,3.00,54.00
+2026-11-04,Wednesday,Flourless chocolate cookie,Bakery,8,3.50,28.00
+2026-11-04,Wednesday,Soup of the day (cup),Café,14,5.00,70.00
+2026-11-04,Wednesday,Soup of the day (bowl),Café,12,8.00,96.00
+2026-11-04,Wednesday,Sandwich,Café,13,11.50,149.50
+2026-11-04,Wednesday,Soup and half-sandwich,Café,9,12.50,112.50
+2026-11-04,Wednesday,Drip coffee,Café,53,3.00,159.00
+2026-11-04,Wednesday,Latte or cappuccino,Café,32,5.25,168.00
+2026-11-04,Wednesday,Hot tea,Café,10,3.00,30.00
+2026-11-05,Thursday,Sourdough loaf,Bakery,15,9.00,135.00
+2026-11-05,Thursday,Butter croissant,Bakery,40,4.50,180.00
+2026-11-05,Thursday,Chocolate croissant,Bakery,18,5.00,90.00
+2026-11-05,Thursday,Cinnamon roll,Bakery,15,5.00,75.00
+2026-11-05,Thursday,Muffin of the day,Bakery,21,3.75,78.75
+2026-11-05,Thursday,Cookie,Bakery,21,3.00,63.00
+2026-11-05,Thursday,Flourless chocolate cookie,Bakery,7,3.50,24.50
+2026-11-05,Thursday,Soup of the day (cup),Café,18,5.00,90.00
+2026-11-05,Thursday,Soup of the day (bowl),Café,15,8.00,120.00
+2026-11-05,Thursday,Sandwich,Café,14,11.50,161.00
+2026-11-05,Thursday,Soup and half-sandwich,Café,10,12.50,125.00
+2026-11-05,Thursday,Drip coffee,Café,51,3.00,153.00
+2026-11-05,Thursday,Latte or cappuccino,Café,38,5.25,199.50
+2026-11-05,Thursday,Hot tea,Café,10,3.00,30.00
+2026-11-06,Friday,Sourdough loaf,Bakery,16,9.00,144.00
+2026-11-06,Friday,Butter croissant,Bakery,37,4.50,166.50
+2026-11-06,Friday,Chocolate croissant,Bakery,20,5.00,100.00
+2026-11-06,Friday,Cinnamon roll,Bakery,16,5.00,80.00
+2026-11-06,Friday,Muffin of the day,Bakery,25,3.75,93.75
+2026-11-06,Friday,Cookie,Bakery,20,3.00,60.00
+2026-11-06,Friday,Flourless chocolate cookie,Bakery,7,3.50,24.50
+2026-11-06,Friday,Soup of the day (cup),Café,17,5.00,85.00
+2026-11-06,Friday,Soup of the day (bowl),Café,15,8.00,120.00
+2026-11-06,Friday,Sandwich,Café,14,11.50,161.00
+2026-11-06,Friday,Soup and half-sandwich,Café,12,12.50,150.00
+2026-11-06,Friday,Drip coffee,Café,60,3.00,180.00
+2026-11-06,Friday,Latte or cappuccino,Café,45,5.25,236.25
+2026-11-06,Friday,Hot tea,Café,13,3.00,39.00
+2026-11-07,Saturday,Sourdough loaf,Bakery,26,9.00,234.00
+2026-11-07,Saturday,Seeded rye loaf,Bakery,12,10.00,120.00
+2026-11-07,Saturday,Butter croissant,Bakery,59,4.50,265.50
+2026-11-07,Saturday,Chocolate croissant,Bakery,35,5.00,175.00
+2026-11-07,Saturday,Cardamom bun,Bakery,32,5.00,160.00
+2026-11-07,Saturday,Cinnamon roll,Bakery,25,5.00,125.00
+2026-11-07,Saturday,Muffin of the day,Bakery,41,3.75,153.75
+2026-11-07,Saturday,Cookie,Bakery,29,3.00,87.00
+2026-11-07,Saturday,Flourless chocolate cookie,Bakery,15,3.50,52.50
+2026-11-07,Saturday,Soup of the day (cup),Café,29,5.00,145.00
+2026-11-07,Saturday,Soup of the day (bowl),Café,28,8.00,224.00
+2026-11-07,Saturday,Sandwich,Café,24,11.50,276.00
+2026-11-07,Saturday,Soup and half-sandwich,Café,18,12.50,225.00
+2026-11-07,Saturday,Drip coffee,Café,105,3.00,315.00
+2026-11-07,Saturday,Latte or cappuccino,Café,64,5.25,336.00
+2026-11-07,Saturday,Hot tea,Café,18,3.00,54.00
+2026-11-08,Sunday,Sourdough loaf,Bakery,16,9.00,144.00
+2026-11-08,Sunday,Butter croissant,Bakery,47,4.50,211.50
+2026-11-08,Sunday,Chocolate croissant,Bakery,25,5.00,125.00
+2026-11-08,Sunday,Cardamom bun,Bakery,36,5.00,180.00
+2026-11-08,Sunday,Cinnamon roll,Bakery,20,5.00,100.00
+2026-11-08,Sunday,Muffin of the day,Bakery,26,3.75,97.50
+2026-11-08,Sunday,Cookie,Bakery,21,3.00,63.00
+2026-11-08,Sunday,Flourless chocolate cookie,Bakery,9,3.50,31.50
+2026-11-08,Sunday,Soup of the day (cup),Café,8,5.00,40.00
+2026-11-08,Sunday,Soup of the day (bowl),Café,8,8.00,64.00
+2026-11-08,Sunday,Sandwich,Café,9,11.50,103.50
+2026-11-08,Sunday,Soup and half-sandwich,Café,7,12.50,87.50
+2026-11-08,Sunday,Drip coffee,Café,72,3.00,216.00
+2026-11-08,Sunday,Latte or cappuccino,Café,43,5.25,225.75
+2026-11-08,Sunday,Hot tea,Café,12,3.00,36.00
+2026-11-10,Tuesday,Sourdough loaf,Bakery,12,9.00,108.00
+2026-11-10,Tuesday,Butter croissant,Bakery,35,4.50,157.50
+2026-11-10,Tuesday,Chocolate croissant,Bakery,21,5.00,105.00
+2026-11-10,Tuesday,Cinnamon roll,Bakery,13,5.00,65.00
+2026-11-10,Tuesday,Muffin of the day,Bakery,17,3.75,63.75
+2026-11-10,Tuesday,Cookie,Bakery,16,3.00,48.00
+2026-11-10,Tuesday,Flourless chocolate cookie,Bakery,8,3.50,28.00
+2026-11-10,Tuesday,Soup of the day (cup),Café,15,5.00,75.00
+2026-11-10,Tuesday,Soup of the day (bowl),Café,11,8.00,88.00
+2026-11-10,Tuesday,Sandwich,Café,11,11.50,126.50
+2026-11-10,Tuesday,Soup and half-sandwich,Café,9,12.50,112.50
+2026-11-10,Tuesday,Drip coffee,Café,42,3.00,126.00
+2026-11-10,Tuesday,Latte or cappuccino,Café,29,5.25,152.25
+2026-11-10,Tuesday,Hot tea,Café,8,3.00,24.00
+2026-11-11,Wednesday,Sourdough loaf,Bakery,11,9.00,99.00
+2026-11-11,Wednesday,Seeded rye loaf,Bakery,7,10.00,70.00
+2026-11-11,Wednesday,Butter croissant,Bakery,28,4.50,126.00
+2026-11-11,Wednesday,Chocolate croissant,Bakery,18,5.00,90.00
+2026-11-11,Wednesday,Cinnamon roll,Bakery,14,5.00,70.00
+2026-11-11,Wednesday,Muffin of the day,Bakery,24,3.75,90.00
+2026-11-11,Wednesday,Cookie,Bakery,16,3.00,48.00
+2026-11-11,Wednesday,Flourless chocolate cookie,Bakery,7,3.50,24.50
+2026-11-11,Wednesday,Soup of the day (cup),Café,16,5.00,80.00
+2026-11-11,Wednesday,Soup of the day (bowl),Café,12,8.00,96.00
+2026-11-11,Wednesday,Sandwich,Café,14,11.50,161.00
+2026-11-11,Wednesday,Soup and half-sandwich,Café,10,12.50,125.00
+2026-11-11,Wednesday,Drip coffee,Café,45,3.00,135.00
+2026-11-11,Wednesday,Latte or cappuccino,Café,32,5.25,168.00
+2026-11-11,Wednesday,Hot tea,Café,10,3.00,30.00
+2026-11-12,Thursday,Sourdough loaf,Bakery,16,9.00,144.00
+2026-11-12,Thursday,Butter croissant,Bakery,36,4.50,162.00
+2026-11-12,Thursday,Chocolate croissant,Bakery,22,5.00,110.00
+2026-11-12,Thursday,Cinnamon roll,Bakery,17,5.00,85.00
+2026-11-12,Thursday,Muffin of the day,Bakery,21,3.75,78.75
+2026-11-12,Thursday,Cookie,Bakery,19,3.00,57.00
+2026-11-12,Thursday,Flourless chocolate cookie,Bakery,8,3.50,28.00
+2026-11-12,Thursday,Soup of the day (cup),Café,16,5.00,80.00
+2026-11-12,Thursday,Soup of the day (bowl),Café,15,8.00,120.00
+2026-11-12,Thursday,Sandwich,Café,10,11.50,115.00
+2026-11-12,Thursday,Soup and half-sandwich,Café,11,12.50,137.50
+2026-11-12,Thursday,Drip coffee,Café,56,3.00,168.00
+2026-11-12,Thursday,Latte or cappuccino,Café,33,5.25,173.25
+2026-11-12,Thursday,Hot tea,Café,9,3.00,27.00
+2026-11-13,Friday,Sourdough loaf,Bakery,14,9.00,126.00
+2026-11-13,Friday,Butter croissant,Bakery,40,4.50,180.00
+2026-11-13,Friday,Chocolate croissant,Bakery,20,5.00,100.00
+2026-11-13,Friday,Cinnamon roll,Bakery,17,5.00,85.00
+2026-11-13,Friday,Muffin of the day,Bakery,24,3.75,90.00
+2026-11-13,Friday,Cookie,Bakery,17,3.00,51.00
+2026-11-13,Friday,Flourless chocolate cookie,Bakery,8,3.50,28.00
+2026-11-13,Friday,Soup of the day (cup),Café,19,5.00,95.00
+2026-11-13,Friday,Soup of the day (bowl),Café,15,8.00,120.00
+2026-11-13,Friday,Sandwich,Café,13,11.50,149.50
+2026-11-13,Friday,Soup and half-sandwich,Café,12,12.50,150.00
+2026-11-13,Friday,Drip coffee,Café,46,3.00,138.00
+2026-11-13,Friday,Latte or cappuccino,Café,39,5.25,204.75
+2026-11-13,Friday,Hot tea,Café,10,3.00,30.00
+2026-11-14,Saturday,Sourdough loaf,Bakery,20,9.00,180.00
+2026-11-14,Saturday,Seeded rye loaf,Bakery,11,10.00,110.00
+2026-11-14,Saturday,Butter croissant,Bakery,56,4.50,252.00
+2026-11-14,Saturday,Chocolate croissant,Bakery,28,5.00,140.00
+2026-11-14,Saturday,Cardamom bun,Bakery,30,5.00,150.00
+2026-11-14,Saturday,Cinnamon roll,Bakery,21,5.00,105.00
+2026-11-14,Saturday,Muffin of the day,Bakery,32,3.75,120.00
+2026-11-14,Saturday,Cookie,Bakery,26,3.00,78.00
+2026-11-14,Saturday,Flourless chocolate cookie,Bakery,11,3.50,38.50
+2026-11-14,Saturday,Soup of the day (cup),Café,23,5.00,115.00
+2026-11-14,Saturday,Soup of the day (bowl),Café,23,8.00,184.00
+2026-11-14,Saturday,Sandwich,Café,23,11.50,264.50
+2026-11-14,Saturday,Soup and half-sandwich,Café,15,12.50,187.50
+2026-11-14,Saturday,Drip coffee,Café,82,3.00,246.00
+2026-11-14,Saturday,Latte or cappuccino,Café,56,5.25,294.00
+2026-11-14,Saturday,Hot tea,Café,13,3.00,39.00
+2026-11-15,Sunday,Sourdough loaf,Bakery,22,9.00,198.00
+2026-11-15,Sunday,Butter croissant,Bakery,47,4.50,211.50
+2026-11-15,Sunday,Chocolate croissant,Bakery,26,5.00,130.00
+2026-11-15,Sunday,Cardamom bun,Bakery,40,5.00,200.00
+2026-11-15,Sunday,Cinnamon roll,Bakery,19,5.00,95.00
+2026-11-15,Sunday,Muffin of the day,Bakery,22,3.75,82.50
+2026-11-15,Sunday,Cookie,Bakery,27,3.00,81.00
+2026-11-15,Sunday,Flourless chocolate cookie,Bakery,9,3.50,31.50
+2026-11-15,Sunday,Soup of the day (cup),Café,7,5.00,35.00
+2026-11-15,Sunday,Soup of the day (bowl),Café,8,8.00,64.00
+2026-11-15,Sunday,Sandwich,Café,7,11.50,80.50
+2026-11-15,Sunday,Soup and half-sandwich,Café,7,12.50,87.50
+2026-11-15,Sunday,Drip coffee,Café,64,3.00,192.00
+2026-11-15,Sunday,Latte or cappuccino,Café,55,5.25,288.75
+2026-11-15,Sunday,Hot tea,Café,14,3.00,42.00
+2026-11-17,Tuesday,Sourdough loaf,Bakery,11,9.00,99.00
+2026-11-17,Tuesday,Butter croissant,Bakery,35,4.50,157.50
+2026-11-17,Tuesday,Chocolate croissant,Bakery,18,5.00,90.00
+2026-11-17,Tuesday,Cinnamon roll,Bakery,13,5.00,65.00
+2026-11-17,Tuesday,Muffin of the day,Bakery,17,3.75,63.75
+2026-11-17,Tuesday,Cookie,Bakery,17,3.00,51.00
+2026-11-17,Tuesday,Flourless chocolate cookie,Bakery,7,3.50,24.50
+2026-11-17,Tuesday,Soup of the day (cup),Café,16,5.00,80.00
+2026-11-17,Tuesday,Soup of the day (bowl),Café,15,8.00,120.00
+2026-11-17,Tuesday,Sandwich,Café,12,11.50,138.00
+2026-11-17,Tuesday,Soup and half-sandwich,Café,9,12.50,112.50
+2026-11-17,Tuesday,Drip coffee,Café,51,3.00,153.00
+2026-11-17,Tuesday,Latte or cappuccino,Café,30,5.25,157.50
+2026-11-17,Tuesday,Hot tea,Café,9,3.00,27.00
+2026-11-18,Wednesday,Sourdough loaf,Bakery,12,9.00,108.00
+2026-11-18,Wednesday,Seeded rye loaf,Bakery,8,10.00,80.00
+2026-11-18,Wednesday,Butter croissant,Bakery,37,4.50,166.50
+2026-11-18,Wednesday,Chocolate croissant,Bakery,17,5.00,85.00
+2026-11-18,Wednesday,Cinnamon roll,Bakery,16,5.00,80.00
+2026-11-18,Wednesday,Muffin of the day,Bakery,17,3.75,63.75
+2026-11-18,Wednesday,Cookie,Bakery,16,3.00,48.00
+2026-11-18,Wednesday,Flourless chocolate cookie,Bakery,7,3.50,24.50
+2026-11-18,Wednesday,Soup of the day (cup),Café,16,5.00,80.00
+2026-11-18,Wednesday,Soup of the day (bowl),Café,12,8.00,96.00
+2026-11-18,Wednesday,Sandwich,Café,13,11.50,149.50
+2026-11-18,Wednesday,Soup and half-sandwich,Café,10,12.50,125.00
+2026-11-18,Wednesday,Drip coffee,Café,43,3.00,129.00
+2026-11-18,Wednesday,Latte or cappuccino,Café,30,5.25,157.50
+2026-11-18,Wednesday,Hot tea,Café,10,3.00,30.00
+2026-11-19,Thursday,Sourdough loaf,Bakery,12,9.00,108.00
+2026-11-19,Thursday,Butter croissant,Bakery,36,4.50,162.00
+2026-11-19,Thursday,Chocolate croissant,Bakery,17,5.00,85.00
+2026-11-19,Thursday,Cinnamon roll,Bakery,13,5.00,65.00
+2026-11-19,Thursday,Muffin of the day,Bakery,18,3.75,67.50
+2026-11-19,Thursday,Cookie,Bakery,21,3.00,63.00
+2026-11-19,Thursday,Flourless chocolate cookie,Bakery,6,3.50,21.00
+2026-11-19,Thursday,Soup of the day (cup),Café,16,5.00,80.00
+2026-11-19,Thursday,Soup of the day (bowl),Café,15,8.00,120.00
+2026-11-19,Thursday,Sandwich,Café,13,11.50,149.50
+2026-11-19,Thursday,Soup and half-sandwich,Café,12,12.50,150.00
+2026-11-19,Thursday,Drip coffee,Café,51,3.00,153.00
+2026-11-19,Thursday,Latte or cappuccino,Café,41,5.25,215.25
+2026-11-19,Thursday,Hot tea,Café,10,3.00,30.00
+2026-11-20,Friday,Sourdough loaf,Bakery,13,9.00,117.00
+2026-11-20,Friday,Butter croissant,Bakery,34,4.50,153.00
+2026-11-20,Friday,Chocolate croissant,Bakery,18,5.00,90.00
+2026-11-20,Friday,Cinnamon roll,Bakery,14,5.00,70.00
+2026-11-20,Friday,Muffin of the day,Bakery,22,3.75,82.50
+2026-11-20,Friday,Cookie,Bakery,24,3.00,72.00
+2026-11-20,Friday,Flourless chocolate cookie,Bakery,8,3.50,28.00
+2026-11-20,Friday,Soup of the day (cup),Café,18,5.00,90.00
+2026-11-20,Friday,Soup of the day (bowl),Café,16,8.00,128.00
+2026-11-20,Friday,Sandwich,Café,15,11.50,172.50
+2026-11-20,Friday,Soup and half-sandwich,Café,12,12.50,150.00
+2026-11-20,Friday,Drip coffee,Café,54,3.00,162.00
+2026-11-20,Friday,Latte or cappuccino,Café,47,5.25,246.75
+2026-11-20,Friday,Hot tea,Café,10,3.00,30.00
+2026-11-21,Saturday,Sourdough loaf,Bakery,18,9.00,162.00
+2026-11-21,Saturday,Seeded rye loaf,Bakery,11,10.00,110.00
+2026-11-21,Saturday,Butter croissant,Bakery,63,4.50,283.50
+2026-11-21,Saturday,Chocolate croissant,Bakery,26,5.00,130.00
+2026-11-21,Saturday,Cardamom bun,Bakery,32,5.00,160.00
+2026-11-21,Saturday,Cinnamon roll,Bakery,20,5.00,100.00
+2026-11-21,Saturday,Muffin of the day,Bakery,27,3.75,101.25
+2026-11-21,Saturday,Cookie,Bakery,28,3.00,84.00
+2026-11-21,Saturday,Flourless chocolate cookie,Bakery,12,3.50,42.00
+2026-11-21,Saturday,Soup of the day (cup),Café,22,5.00,110.00
+2026-11-21,Saturday,Soup of the day (bowl),Café,19,8.00,152.00
+2026-11-21,Saturday,Sandwich,Café,20,11.50,230.00
+2026-11-21,Saturday,Soup and half-sandwich,Café,17,12.50,212.50
+2026-11-21,Saturday,Drip coffee,Café,68,3.00,204.00
+2026-11-21,Saturday,Latte or cappuccino,Café,45,5.25,236.25
+2026-11-21,Saturday,Hot tea,Café,14,3.00,42.00
+2026-11-22,Sunday,Sourdough loaf,Bakery,17,9.00,153.00
+2026-11-22,Sunday,Butter croissant,Bakery,38,4.50,171.00
+2026-11-22,Sunday,Chocolate croissant,Bakery,21,5.00,105.00
+2026-11-22,Sunday,Cardamom bun,Bakery,33,5.00,165.00
+2026-11-22,Sunday,Cinnamon roll,Bakery,18,5.00,90.00
+2026-11-22,Sunday,Muffin of the day,Bakery,27,3.75,101.25
+2026-11-22,Sunday,Cookie,Bakery,22,3.00,66.00
+2026-11-22,Sunday,Flourless chocolate cookie,Bakery,10,3.50,35.00
+2026-11-22,Sunday,Soup of the day (cup),Café,10,5.00,50.00
+2026-11-22,Sunday,Soup of the day (bowl),Café,8,8.00,64.00
+2026-11-22,Sunday,Sandwich,Café,8,11.50,92.00
+2026-11-22,Sunday,Soup and half-sandwich,Café,6,12.50,75.00
+2026-11-22,Sunday,Drip coffee,Café,61,3.00,183.00
+2026-11-22,Sunday,Latte or cappuccino,Café,36,5.25,189.00
+2026-11-22,Sunday,Hot tea,Café,12,3.00,36.00
