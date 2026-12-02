@@ -174,8 +174,8 @@ Run these five checks once setup is done.
 
 ## Next
 
-- Write down the rules for your staff with the **staff AI-use policy** template (coming soon in
-  `templates/`).
+- Write down the rules for your staff with the **staff AI-use policy** template:
+  [templates/staff-ai-policy.md](https://github.com/UCS-MS/openai/blob/main/templates/staff-ai-policy.md).
 - Watch for the "what never to paste into AI" video in this series.
 
 ---
