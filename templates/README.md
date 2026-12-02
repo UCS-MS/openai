@@ -8,7 +8,7 @@ License: [CC BY 4.0](../LICENSE-docs).
 
 | Template | What it's for |
 | --- | --- |
-| Business Brain | One document describing your voice, services, prices and FAQs, which you load into ChatGPT, Claude or Gemini so the answers sound like you |
+| [Business Brain](business-brain.md) | One document describing your voice, services, prices and FAQs, which you load into ChatGPT, Claude or Gemini so the answers sound like you |
 | Staff AI-use policy | What staff may and may not paste into AI tools, and who approves what |
 | Payment-verification checklist | How to check invoices and payment requests before paying, against fake invoices and cloned voices |
 | SOP | A standard operating procedure layout |
