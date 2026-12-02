@@ -9,6 +9,8 @@ drafts will start from your facts and your voice instead of guesses.
 **Last updated:** [date]
 **Next review:** [date, about 3 months out, or whenever prices or hours change]
 
+*AI tool details in this template were last checked on December 2, 2026. See [Sources](#sources).*
+
 ---
 
 ## Before you start: what NOT to put in here
@@ -21,9 +23,19 @@ The AI tool will read and store this document. Leave out:
 - employee personal details such as pay, home addresses or health information;
 - anything you wouldn't want a stranger to read.
 
-Use a **business** plan where you can. Business plans generally don't train their models on
-your data, while personal plans may, depending on your settings. Check before you load it:
-see the `setups/` folder at github.com/UCS-MS/openai.
+Use a **business** plan where you can:
+
+- **Business plans.** OpenAI (ChatGPT Business), Anthropic (Claude's Team and Enterprise plans)
+  and Google (Gemini in Google Workspace) all say they don't train their AI on your business
+  content by default ([OpenAI](https://openai.com/enterprise-privacy/), [Anthropic](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training), [Google](https://support.google.com/a/answer/15706919)).
+- **Personal plans.** On ChatGPT Free, Plus or Pro and on Claude Free, Pro or Max, your chats
+  can be used for training unless you switch that off in your settings ([OpenAI](https://help.openai.com/en/articles/7730893-data-controls-faq-for-chatgpt),
+  [Anthropic](https://privacy.claude.com/en/articles/10023555-how-is-my-data-used-in-model-training)).
+- **Feedback.** On ChatGPT and Claude, sending feedback on a chat (thumbs up or down) can let
+  that conversation be used for training, even on a business plan ([OpenAI](https://help.openai.com/en/articles/7730893-data-controls-faq-for-chatgpt),
+  [Anthropic](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training)).
+
+Check your settings before you load it: see the `setups/` folder at github.com/UCS-MS/openai.
 
 ---
 
@@ -140,9 +152,9 @@ tool are in the `setups/` folder at github.com/UCS-MS/openai.
 
 | Tool | Where it goes |
 | --- | --- |
-| ChatGPT | Create a **Project**, add this file to the project's files, and paste the starter instructions below into the project instructions |
-| Claude | Create a **Project**, add this file to the project knowledge, and paste the starter instructions into the project instructions |
-| Gemini | Create a **Gem**, add this file as a knowledge file, and paste the starter instructions into the Gem's instructions |
+| ChatGPT | Create a **Project**, add this file to the project's files, and paste the starter instructions below into the project instructions ([OpenAI](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)) |
+| Claude | Create a **Project**, add this file to the project knowledge, and paste the starter instructions into the project instructions ([Anthropic](https://support.claude.com/en/articles/9517075)) |
+| Gemini | Create a **Gem**, add this file as a knowledge file, and paste the starter instructions into the Gem's instructions ([Google](https://support.google.com/gemini/answer/15146780)) |
 
 **Starter instructions** (copy and paste, then change the business name):
 
@@ -171,6 +183,21 @@ Run these five tests after you load it, and again every time you update it.
 5. **Ask about your hours on a holiday.** If it's wrong, update section 1 or section 7.
 
 When something fails, fix the document, not the conversation. The document is what the AI reads next time.
+
+---
+
+## Sources
+
+All checked December 2, 2026.
+
+- [OpenAI: Enterprise privacy](https://openai.com/enterprise-privacy/): ChatGPT Business data isn't used for training by default
+- [OpenAI: Data controls in ChatGPT](https://help.openai.com/en/articles/7730893-data-controls-faq-for-chatgpt): personal-plan training setting; feedback
+- [OpenAI: Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+- [Anthropic: Is my data used for model training?](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training): commercial plans; feedback
+- [Anthropic: How is my data used in model training?](https://privacy.claude.com/en/articles/10023555-how-is-my-data-used-in-model-training): Free, Pro and Max plans
+- [Anthropic: Projects](https://support.claude.com/en/articles/9517075)
+- [Google: Generative AI in Google Workspace Privacy Hub](https://support.google.com/a/answer/15706919)
+- [Google: Use Gems in Gemini Apps](https://support.google.com/gemini/answer/15146780)
 
 ---
 
