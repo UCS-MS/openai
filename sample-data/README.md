@@ -7,12 +7,15 @@ License: [CC BY 4.0](../LICENSE-docs).
 
 ## Demo businesses
 
-| Folder | Business |
-| --- | --- |
-| `bakery-cafe/` | A neighborhood bakery-café |
-| `hvac-plumbing/` | An HVAC and plumbing contractor |
-| `gift-boutique/` | A gift boutique with an online shop |
-| `fab-shop/` | A 30-person steel fabrication shop |
+| Folder | Business | Owner | What it is |
+| --- | --- | --- | --- |
+| `bakery-cafe/` | Example Bakery & Café | Rosa | A neighborhood bakery-café |
+| `hvac-plumbing/` | Example Heating, Cooling & Plumbing | Dana | An HVAC and plumbing contractor |
+| `gift-boutique/` | Example Gift Boutique | Priya | A gift boutique with an online shop |
+| `fab-shop/` | Example Fab Shop | Walt | A 30-person steel fabrication shop |
+
+The names are generic on purpose. "Example" marks every business as made up, the same way the
+reserved `example.com` domain does. Owners have first names only.
 
 Typical files are inventory, invoices, purchase orders, leads and vendor prices, as CSV.
 
