@@ -30,17 +30,13 @@ Source: [OpenAI](https://help.openai.com/en/articles/8542115-chatgpt-business-ge
 Prices are in US dollars, and they vary by country.
 
 - **One person is enough to start.** OpenAI's [sign-up help](https://help.openai.com/en/articles/8980713-signing-up-for-chatgpt-business)
-  says so, and we bought a 1-person account on December 2, 2026 without a problem. OpenAI's
-  [pricing page](https://chatgpt.com/pricing) still says "starting at 2 users", but that wasn't
-  enforced. On your own, that's **$25 a month, or $20 a month if you pay for the year**. Add
+  says so, and we bought a 1-person account on December 2, 2026 without a problem.
+  On your own, that's **$25 a month, or $20 a month if you pay for the year**. Add
   people when they need it.
-- **Free month:** some businesses are offered a free first month for up to 5 people. It needs a
-  card and renews automatically unless you cancel
-  ([OpenAI](https://help.openai.com/en/articles/8980713-signing-up-for-chatgpt-business)).
 - **Extra charges:** if you use more than your plan includes, ChatGPT can charge extra, but only
   if your spending settings allow it. Step 7 sets that to $0
   ([OpenAI](https://help.openai.com/en/articles/12003714)). The add-in for Word, Excel and
-  PowerPoint is charged by use too
+  PowerPoint is charged by usage too
   ([OpenAI](https://help.openai.com/en/articles/20001526-chatgpt-for-word)).
 
 ---
@@ -190,8 +186,8 @@ Do these five checks when you're done.
    sending.
 4. **Share a test chat, then open the link in a private browser window** where you're not logged
    in. It should **not** open.
-5. **Open Workspace settings > Billing.** Check the number of people, monthly or yearly, and any
-   free-trial end date. Put the renewal date in your calendar.
+5. **Open Workspace settings > Billing.** Check the number of people and monthly or yearly
+   billing. Put the renewal date in your calendar.
 
 ## Next
 
@@ -206,8 +202,7 @@ Do these five checks when you're done.
 All checked December 2, 2026.
 
 - [ChatGPT Business general FAQ](https://help.openai.com/en/articles/8542115-chatgpt-business-general-faq): prices, roles
-- [Signing up for ChatGPT Business](https://help.openai.com/en/articles/8980713-signing-up-for-chatgpt-business): sign-up, 1-person start, free month
-- [ChatGPT pricing](https://chatgpt.com/pricing): "starting at 2 users"
+- [Signing up for ChatGPT Business](https://help.openai.com/en/articles/8980713-signing-up-for-chatgpt-business): sign-up, 1-person start
 - [Manage billing](https://help.openai.com/en/articles/8792536-manage-billing-on-chatgpt-team): adding and removing people
 - [Migrating your personal workspace](https://help.openai.com/en/articles/8801890-migrating-your-personal-workspace-to-chatgpt-business): merging
 - [Managing members, seat types and roles](https://help.openai.com/en/articles/8542216-managing-members-seat-types-and-roles-in-chatgpt-business)
