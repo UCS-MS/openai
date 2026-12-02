@@ -10,14 +10,14 @@ This repository uses two licenses, chosen by folder.
 
 | Folder | What it holds | License |
 | --- | --- | --- |
-| `skills/` | Agent skills (`SKILL.md` folders) | [Apache License 2.0](LICENSE) |
-| `tools/` | Small tools and scripts | [Apache License 2.0](LICENSE) |
-| `workflows/` | Scheduled tasks, flows and agent setups | [Apache License 2.0](LICENSE) |
-| `templates/` | Fill-in documents, policies and checklists | [CC BY 4.0](LICENSE-docs) |
-| `setups/` | Step-by-step platform setup guides | [CC BY 4.0](LICENSE-docs) |
-| `prompts/` | Copy-paste prompt packs | [CC BY 4.0](LICENSE-docs) |
-| `workshops/` | Slides, handouts and facilitator notes | [CC BY 4.0](LICENSE-docs) |
-| `sample-data/` | Synthetic data for the demo businesses | [CC BY 4.0](LICENSE-docs) |
+| [`skills/`](skills/) | Agent skills (`SKILL.md` folders) | [Apache License 2.0](LICENSE) |
+| [`tools/`](tools/) | Small tools and scripts | [Apache License 2.0](LICENSE) |
+| [`workflows/`](workflows/) | Scheduled tasks, flows and agent setups | [Apache License 2.0](LICENSE) |
+| [`templates/`](templates/) | Fill-in documents, policies and checklists | [CC BY 4.0](LICENSE-docs) |
+| [`setups/`](setups/) | Step-by-step platform setup guides | [CC BY 4.0](LICENSE-docs) |
+| [`prompts/`](prompts/) | Copy-paste prompt packs | [CC BY 4.0](LICENSE-docs) |
+| [`workshops/`](workshops/) | Slides, handouts and facilitator notes | [CC BY 4.0](LICENSE-docs) |
+| [`sample-data/`](sample-data/) | Synthetic data for the demo businesses | [CC BY 4.0](LICENSE-docs) |
 
 Files at the top level, such as this README, are under CC BY 4.0. If a file
 carries its own license notice, that notice applies.
