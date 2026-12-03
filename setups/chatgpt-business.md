@@ -44,8 +44,8 @@ Prices are in US dollars, and they vary by country.
 ## Before you start: three decisions
 
 - [ ] **Whose email runs the account.** That person, the owner, controls billing and settings.
-  Use a **business email** such as you@yourbusiness.com, not a personal one, so the account
-  stays with the business.
+  Use a **business email** at your own business's domain (for example you@example.com), not a
+  personal one, so the account stays with the business.
 - [ ] **How many people now.** Add more later. A new person is charged from the day you add them.
   Removing someone **doesn't lower your bill by itself**: you also reduce the number of people
   you pay for, and that takes effect at your next bill
