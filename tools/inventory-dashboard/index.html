@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inventory dashboard</title>
+<!-- Inventory dashboard by UCS. Apache 2.0. One file, no libraries, no network calls.
+     Restyle it by changing the custom properties just below. -->
+<style>
+:root {
+  /* Fonts */
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-size: 16px;
+  /* Colours (text on background all pass WCAG AA contrast) */
+  --color-bg: #f5f3ee;
+  --color-surface: #ffffff;
+  --color-text: #1f2933;
+  --color-muted: #52606d;
+  --color-border: #c9ced6;
+  --color-accent: #1a5f7a;
+  --color-accent-text: #ffffff;
+  --color-focus: #b45309;
+  --color-alert-bg: #fdecea;
+  --color-alert-text: #7a1c12;
+  --color-notice-bg: #fff3cd;
+  --color-notice-text: #5c4300;
+  --color-ok-bg: #e3f4ea;
+  --color-ok-text: #14532d;
+  --color-head-bg: #e8edf2;
+  /* Chart category colours (a colour-blind-friendly set) */
+  --cat-1: #0072b2;
+  --cat-2: #e69f00;
+  --cat-3: #009e73;
+  --cat-4: #d55e00;
+  --cat-5: #cc79a7;
+  --cat-6: #56b4e9;
+  --cat-7: #b8a800;
+  --cat-8: #666666;
+  /* Shape */
+  --radius: 10px;
+  --max-width: 1100px;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--color-bg); color: var(--color-text);
+  font-family: var(--font-body); font-size: var(--font-size); line-height: 1.5;
+}
+main { max-width: var(--max-width); margin: 0 auto; padding: 16px; }
+h1 { font-size: 1.75rem; margin: 0.4em 0 0.2em; }
+h2 { font-size: 1.3rem; margin: 0 0 0.3em; }
+h3 { font-size: 1.05rem; margin: 0; }
+p { margin: 0.4em 0; }
+.muted { color: var(--color-muted); }
+.card {
+  background: var(--color-surface); border: 1px solid var(--color-border);
+  border-radius: var(--radius); padding: 16px; margin: 16px 0;
+}
+.privacy { border-left: 6px solid var(--color-accent); }
+:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+.loader-grid { display: grid; gap: 12px; grid-template-columns: 1fr; }
+@media (min-width: 640px) { .loader-grid { grid-template-columns: 1fr 1fr; } }
+label { display: block; font-weight: 600; margin-bottom: 4px; }
+input[type="file"] {
+  width: 100%; padding: 8px; border: 1px solid var(--color-border); border-radius: 6px;
+  background: var(--color-surface); color: var(--color-text); font: inherit;
+}
+.hint { font-weight: 400; color: var(--color-muted); display: block; font-size: 0.9rem; }
+.dropzone {
+  border: 2px dashed var(--color-border); border-radius: var(--radius); padding: 14px;
+  text-align: center; color: var(--color-muted); margin-bottom: 12px;
+}
+.dropzone.over { border-color: var(--color-accent); background: var(--color-head-bg); }
+.buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+button {
+  font: inherit; font-weight: 600; padding: 10px 16px; border-radius: 8px; cursor: pointer;
+  border: 2px solid var(--color-accent); background: var(--color-accent); color: var(--color-accent-text);
+  min-height: 44px;
+}
+button.secondary { background: var(--color-surface); color: var(--color-accent); }
+button:hover { filter: brightness(0.93); }
+.banner { border-radius: var(--radius); padding: 12px 16px; margin: 16px 0; font-weight: 600; }
+.banner.fictional { background: var(--color-notice-bg); color: var(--color-notice-text); border: 2px solid var(--color-notice-text); }
+.banner.error { background: var(--color-alert-bg); color: var(--color-alert-text); border: 2px solid var(--color-alert-text); }
+.banner.error ul { margin: 6px 0 0; padding-left: 20px; font-weight: 400; }
+.banner.warn { background: var(--color-notice-bg); color: var(--color-notice-text); font-weight: 400; }
+.banner.ok { background: var(--color-ok-bg); color: var(--color-ok-text); font-weight: 400; }
+.tiles { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; margin: 16px 0; }
+@media (min-width: 800px) { .tiles { grid-template-columns: repeat(4, 1fr); } }
+.tile { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius); padding: 14px; margin: 0; }
+.tile dt { color: var(--color-muted); font-size: 0.9rem; }
+.tile dd { margin: 4px 0 0; font-size: 1.7rem; font-weight: 700; }
+.tile dd small { display: block; font-size: 0.8rem; font-weight: 400; color: var(--color-muted); }
+.table-wrap { overflow-x: auto; margin-top: 8px; }
+table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+caption { text-align: left; color: var(--color-muted); padding-bottom: 6px; }
+th, td { border-bottom: 1px solid var(--color-border); padding: 7px 10px; text-align: left; vertical-align: top; }
+thead th { background: var(--color-head-bg); position: sticky; top: 0; }
+td:first-child { white-space: nowrap; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+tfoot td { font-weight: 700; border-top: 2px solid var(--color-text); }
+.empty { color: var(--color-muted); font-style: italic; }
+.legend { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 0; margin: 8px 0; }
+.legend li { display: flex; align-items: center; gap: 6px; }
+.swatch { width: 14px; height: 14px; border-radius: 3px; display: inline-block; border: 1px solid var(--color-text); }
+svg.chart { width: 100%; height: auto; max-width: 760px; display: block; }
+svg.chart text { fill: var(--color-text); font-family: var(--font-body); font-size: 12px; }
+svg.chart .axis { stroke: var(--color-muted); stroke-width: 1; }
+svg.chart .grid { stroke: var(--color-border); stroke-width: 1; }
+.small { font-size: 0.9rem; }
+footer { color: var(--color-muted); font-size: 0.9rem; padding: 8px 0 32px; }
+[hidden] { display: none !important; }
+@media print {
+  body { background: #fff; font-size: 11pt; }
+  .no-print, .loader, .buttons { display: none !important; }
+  .card, .tile { border-color: #999; break-inside: avoid; }
+  .table-wrap { overflow: visible; }
+  thead { display: table-header-group; }
+  tr { break-inside: avoid; }
+  thead th { position: static; }
+  .banner.fictional { border: 2px solid #000; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Inventory dashboard</h1>
+    <p class="muted">Turn your stock and sales spreadsheets into one page: what to reorder, what is not selling, and what is selling best.</p>
+  </header>
+
+  <section class="card privacy" aria-labelledby="privacy-h">
+    <h2 id="privacy-h">Your files stay on your computer</h2>
+    <p>This page reads your two spreadsheets right here in your browser. Nothing is uploaded, saved or sent anywhere. The reorder list it makes is a <strong>draft</strong>. It orders nothing.</p>
+  </section>
+
+  <section class="card loader no-print" aria-labelledby="load-h">
+    <h2 id="load-h">1. Choose your two files</h2>
+    <div class="dropzone" id="dropzone">Drag your two <strong>.csv</strong> files onto this box, or choose them below.</div>
+    <div class="loader-grid">
+      <div>
+        <label for="file-products">Stock file (products.csv)
+          <span class="hint">One row per product, with stock on hand and reorder point.</span></label>
+        <input type="file" id="file-products" accept=".csv,text/csv">
+      </div>
+      <div>
+        <label for="file-sales">Sales file (sales.csv)
+          <span class="hint">Units sold per product per week.</span></label>
+        <input type="file" id="file-sales" accept=".csv,text/csv">
+      </div>
+    </div>
+    <div class="buttons">
+      <button type="button" id="btn-sample">Try it with the sample boutique data</button>
+      <button type="button" id="btn-reset" class="secondary">Start over</button>
+    </div>
+    <details class="small" style="margin-top:12px">
+      <summary>What columns do my files need?</summary>
+      <p><strong>Stock file:</strong> <code>sku, product, category, supplier, unit_cost, retail_price, on_hand, reorder_point, reorder_qty</code></p>
+      <p><strong>Sales file:</strong> <code>week_starting, sku, units_sold_in_store, units_sold_online, revenue</code></p>
+      <p>Dates look like <code>2026-11-23</code>. Extra columns are fine, and the column order does not matter.</p>
+    </details>
+  </section>
+
+  <div id="messages" aria-live="polite"></div>
+
+  <div id="results" hidden>
+    <div id="fiction-banner" class="banner fictional" hidden>Demo business, fictional. All data made up.</div>
+    <p class="muted" id="data-note"></p>
+
+    <h2 class="sr-only" style="position:absolute;left:-9999px">Summary</h2>
+    <dl class="tiles" id="tiles"></dl>
+
+    <section class="card" aria-labelledby="reorder-h">
+      <h2 id="reorder-h">Reorder now</h2>
+      <p class="small muted" id="reorder-note"></p>
+      <div class="table-wrap" role="region" aria-labelledby="reorder-h" tabindex="0">
+        <table id="reorder-table"></table>
+      </div>
+      <div class="buttons no-print">
+        <button type="button" id="btn-download">Download reorder list (CSV)</button>
+      </div>
+      <p class="small muted no-print">The download is a draft list for you to look over. It does not contact any supplier or order anything.</p>
+    </section>
+
+    <section class="card" aria-labelledby="slow-h">
+      <h2 id="slow-h">Slow movers</h2>
+      <p class="small muted" id="slow-note"></p>
+      <div class="table-wrap" role="region" aria-labelledby="slow-h" tabindex="0">
+        <table id="slow-table"></table>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="top-h">
+      <h2 id="top-h">Top 10 sellers, last 4 weeks</h2>
+      <div class="table-wrap" role="region" aria-labelledby="top-h" tabindex="0">
+        <table id="top-table"></table>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="chart-h">
+      <h2 id="chart-h">Units sold each week, by category</h2>
+      <div id="chart"></div>
+      <ul class="legend" id="legend"></ul>
+      <div class="table-wrap" role="region" aria-label="Weekly units by category, as a table" tabindex="0">
+        <table id="cat-table"></table>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>Draft only. You decide what to order. Check the five numbers in the README before you trust it.</p>
+    <p>Tool by UCS &middot; <a href="https://github.com/UCS-MS/openai">github.com/UCS-MS/openai</a> &middot; Apache 2.0</p>
+  </footer>
+</main>
+
+<script src="sample-data.js"></script>
+<script>
+"use strict";
+/* ---------- The numbers (no page code in here, so it can be checked in Node) ---------- */
+var Core = (function () {
+  var PRODUCT_COLS = ['sku', 'product', 'category', 'supplier', 'unit_cost', 'retail_price', 'on_hand', 'reorder_point', 'reorder_qty'];
+  var SALES_COLS = ['week_starting', 'sku', 'units_sold_in_store', 'units_sold_online', 'revenue'];
+  var SLOW_MAX_UNITS = 2;      /* slow mover: 2 or fewer units sold in the last 4 weeks ... */
+  var WINDOW_WEEKS = 4;        /* ... where "last 4 weeks" = the newest week in the sales file and the 3 before it */
+
+  function FriendlyError(message) { this.name = 'FriendlyError'; this.message = message; }
+  FriendlyError.prototype = Object.create(Error.prototype);
+
+  /* Reads CSV text. Handles a BOM, CRLF / LF line ends, quoted fields with commas, "" inside quotes. */
+  function parseCSV(text) {
+    text = String(text).replace(/^﻿/, '');
+    var rows = [], row = [], field = '', inQ = false, i = 0, n = text.length;
+    function endRow() {
+      row.push(field); field = '';
+      if (!(row.length === 1 && row[0].trim() === '')) rows.push(row);
+      row = [];
+    }
+    while (i < n) {
+      var c = text.charAt(i);
+      if (inQ) {
+        if (c === '"') {
+          if (text.charAt(i + 1) === '"') { field += '"'; i += 2; continue; }
+          inQ = false; i++; continue;
+        }
+        field += c; i++; continue;
+      }
+      if (c === '"' && field === '') { inQ = true; i++; continue; }
+      if (c === ',') { row.push(field); field = ''; i++; continue; }
+      if (c === '\r' || c === '\n') {
+        if (c === '\r' && text.charAt(i + 1) === '\n') i++;
+        endRow(); i++; continue;
+      }
+      field += c; i++;
+    }
+    if (inQ) throw new FriendlyError('A quote mark in the file is never closed, so the file could not be read. Check that every opening " has a closing ".');
+    if (field !== '' || row.length) endRow();
+    return rows;
+  }
+
+  function normHeader(h) { return String(h).replace(/^﻿/, '').trim().toLowerCase(); }
+
+  /* Turns rows into objects keyed by header name. Throws a friendly message when columns are missing. */
+  function toObjects(rows, expected, label) {
+    if (!rows.length) throw new FriendlyError('The ' + label + ' file is empty.');
+    var headers = rows[0].map(normHeader);
+    var missing = expected.filter(function (c) { return headers.indexOf(c) < 0; });
+    if (missing.length) {
+      throw new FriendlyError('The ' + label + ' file is missing these columns: ' + missing.join(', ') +
+        '. The first row must have these column names: ' + expected.join(', ') +
+        '. (Extra columns are fine, and the order does not matter.)');
+    }
+    var out = [];
+    for (var r = 1; r < rows.length; r++) {
+      var o = { _row: r + 1 };
+      for (var c = 0; c < headers.length; c++) o[headers[c]] = (rows[r][c] === undefined ? '' : rows[r][c]).trim();
+      out.push(o);
+    }
+    if (!out.length) throw new FriendlyError('The ' + label + ' file has column names but no data rows.');
+    return out;
+  }
+
+  /* "12.50", "$1,200.5", "7" -> whole cents */
+  function toCents(s) {
+    var t = String(s).replace(/[$,\s]/g, '');
+    var m = /^(\d+)(?:\.(\d{1,2}))?$/.exec(t);
+    if (!m) return null;
+    return parseInt(m[1], 10) * 100 + (m[2] ? parseInt((m[2] + '0').slice(0, 2), 10) : 0);
+  }
+  function toCount(s) {
+    return /^\d+$/.test(String(s)) ? parseInt(s, 10) : null;
+  }
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function dateMs(s) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s);
+    if (!m) return null;
+    var t = Date.UTC(+m[1], +m[2] - 1, +m[3]);
+    return new Date(t).getUTCMonth() === +m[2] - 1 ? t : null;
+  }
+  function isoFromMs(t) {
+    var d = new Date(t);
+    return d.getUTCFullYear() + '-' + pad(d.getUTCMonth() + 1) + '-' + pad(d.getUTCDate());
+  }
+
+  function problems(list, label) {
+    if (list.length) {
+      var more = list.length > 5 ? ' (and ' + (list.length - 5) + ' more)' : '';
+      throw new FriendlyError('Some values in the ' + label + ' file are not what was expected: ' + list.slice(0, 5).join('; ') + more + '.');
+    }
+  }
+
+  function readProducts(rows) {
+    var objs = toObjects(rows, PRODUCT_COLS, 'stock (products)');
+    var bad = [], seen = {}, out = [];
+    objs.forEach(function (o) {
+      var cost = toCents(o.unit_cost), retail = toCents(o.retail_price);
+      var oh = toCount(o.on_hand), rp = toCount(o.reorder_point), rq = toCount(o.reorder_qty);
+      if (!o.sku) bad.push('row ' + o._row + ' has no sku');
+      else if (seen[o.sku]) bad.push('row ' + o._row + ': sku ' + o.sku + ' appears twice');
+      else if (cost === null) bad.push('row ' + o._row + ' (' + o.sku + '): unit_cost "' + o.unit_cost + '" is not a price');
+      else if (retail === null) bad.push('row ' + o._row + ' (' + o.sku + '): retail_price "' + o.retail_price + '" is not a price');
+      else if (oh === null) bad.push('row ' + o._row + ' (' + o.sku + '): on_hand "' + o.on_hand + '" is not a whole number');
+      else if (rp === null) bad.push('row ' + o._row + ' (' + o.sku + '): reorder_point "' + o.reorder_point + '" is not a whole number');
+      else if (rq === null) bad.push('row ' + o._row + ' (' + o.sku + '): reorder_qty "' + o.reorder_qty + '" is not a whole number');
+      else {
+        seen[o.sku] = true;
+        out.push({ sku: o.sku, product: o.product, category: o.category, supplier: o.supplier,
+          unit_cost_cents: cost, on_hand: oh, reorder_point: rp, reorder_qty: rq });
+      }
+    });
+    problems(bad, 'stock (products)');
+    return out;
+  }
+
+  function readSales(rows) {
+    var objs = toObjects(rows, SALES_COLS, 'sales');
+    var bad = [], out = [];
+    objs.forEach(function (o) {
+      var ms = dateMs(o.week_starting), a = toCount(o.units_sold_in_store), b = toCount(o.units_sold_online), rev = toCents(o.revenue);
+      if (ms === null) bad.push('row ' + o._row + ': week_starting "' + o.week_starting + '" is not a date like 2026-11-23');
+      else if (!o.sku) bad.push('row ' + o._row + ' has no sku');
+      else if (a === null) bad.push('row ' + o._row + ': units_sold_in_store "' + o.units_sold_in_store + '" is not a whole number');
+      else if (b === null) bad.push('row ' + o._row + ': units_sold_online "' + o.units_sold_online + '" is not a whole number');
+      else if (rev === null) bad.push('row ' + o._row + ': revenue "' + o.revenue + '" is not an amount');
+      else out.push({ week: o.week_starting, ms: ms, sku: o.sku, units: a + b, revenue_cents: rev });
+    });
+    problems(bad, 'sales');
+    return out;
+  }
+
+  /* Which kind of file is this, going by its first row? */
+  function detectKind(text) {
+    try {
+      var rows = parseCSV(text);
+      if (!rows.length) return 'unknown';
+      var h = rows[0].map(normHeader);
+      if (h.indexOf('on_hand') >= 0 || h.indexOf('reorder_point') >= 0) return 'products';
+      if (h.indexOf('week_starting') >= 0 || h.indexOf('units_sold_in_store') >= 0) return 'sales';
+    } catch (e) { /* fall through */ }
+    return 'unknown';
+  }
+
+  /* All the dashboard numbers. */
+  function analyze(productsText, salesText) {
+    var products = readProducts(parseCSV(productsText));
+    var sales = readSales(parseCSV(salesText));
+    var warnings = [];
+
+    var bySku = {};
+    products.forEach(function (p) { bySku[p.sku] = p; });
+
+    var weekSet = {};
+    sales.forEach(function (s) { weekSet[s.week] = s.ms; });
+    var weeks = Object.keys(weekSet).sort();
+    var latest = weeks[weeks.length - 1];
+    var cutoff = isoFromMs(weekSet[latest] - (WINDOW_WEEKS - 1) * 7 * 86400000);
+    var windowWeeks = weeks.filter(function (w) { return w >= cutoff; });
+    if (windowWeeks.length < WINDOW_WEEKS) {
+      warnings.push('The sales file has only ' + windowWeeks.length + ' week(s) in the last 4 weeks, so averages and slow movers may look off.');
+    }
+
+    var unknown = 0;
+    var units4 = {}, rev4 = {}, lastSold = {}, byCatWeek = {};
+    var categories = [];
+    products.forEach(function (p) { if (categories.indexOf(p.category) < 0) categories.push(p.category); });
+    categories.sort();
+    categories.forEach(function (c) { byCatWeek[c] = {}; weeks.forEach(function (w) { byCatWeek[c][w] = 0; }); });
+
+    sales.forEach(function (s) {
+      var p = bySku[s.sku];
+      if (!p) { unknown++; return; }
+      byCatWeek[p.category][s.week] += s.units;
+      if (s.week >= cutoff) {
+        units4[s.sku] = (units4[s.sku] || 0) + s.units;
+        rev4[s.sku] = (rev4[s.sku] || 0) + s.revenue_cents;
+      }
+      if (s.units > 0 && (!lastSold[s.sku] || s.week > lastSold[s.sku])) lastSold[s.sku] = s.week;
+    });
+    if (unknown) warnings.push(unknown + ' row(s) in the sales file use a sku that is not in the stock file. They were left out.');
+
+    var stockValue = 0, unitsLast4 = 0;
+    products.forEach(function (p) {
+      stockValue += p.on_hand * p.unit_cost_cents;
+      unitsLast4 += units4[p.sku] || 0;
+    });
+
+    function bySkuOrder(a, b) { return a.sku < b.sku ? -1 : a.sku > b.sku ? 1 : 0; }
+
+    var reorder = products.filter(function (p) { return p.on_hand <= p.reorder_point; }).map(function (p) {
+      var u = units4[p.sku] || 0;
+      return {
+        sku: p.sku, product: p.product, supplier: p.supplier, on_hand: p.on_hand, reorder_point: p.reorder_point,
+        units4: u,
+        /* weeks left = on_hand / (units4 / 4), in tenths, rounded half up, using whole numbers only */
+        weeks_x10: u > 0 ? Math.floor((2 * p.on_hand * 10 * WINDOW_WEEKS + u) / (2 * u)) : null,
+        suggested_qty: p.reorder_qty, unit_cost_cents: p.unit_cost_cents,
+        suggested_cost_cents: p.reorder_qty * p.unit_cost_cents
+      };
+    });
+    reorder.sort(function (a, b) {
+      var ra = a.units4 > 0 ? a.on_hand / a.units4 : Infinity, rb = b.units4 > 0 ? b.on_hand / b.units4 : Infinity;
+      return ra < rb ? -1 : ra > rb ? 1 : bySkuOrder(a, b);
+    });
+
+    var slow = products.filter(function (p) { return p.on_hand > 0 && (units4[p.sku] || 0) <= SLOW_MAX_UNITS; }).map(function (p) {
+      return { sku: p.sku, product: p.product, category: p.category, on_hand: p.on_hand, units4: units4[p.sku] || 0,
+        cash_cents: p.on_hand * p.unit_cost_cents, last_sold: lastSold[p.sku] || null };
+    });
+    slow.sort(function (a, b) { return b.cash_cents - a.cash_cents || bySkuOrder(a, b); });
+
+    var top = products.filter(function (p) { return (units4[p.sku] || 0) > 0; }).map(function (p) {
+      return { sku: p.sku, product: p.product, category: p.category, units4: units4[p.sku], revenue4_cents: rev4[p.sku] || 0 };
+    });
+    top.sort(function (a, b) { return b.units4 - a.units4 || bySkuOrder(a, b); });
+    top = top.slice(0, 10);
+
+    var catMatrix = {};
+    categories.forEach(function (c) { catMatrix[c] = weeks.map(function (w) { return byCatWeek[c][w]; }); });
+
+    return {
+      stock_value_cents: stockValue,
+      reorder_count: reorder.length,
+      slow_count: slow.length,
+      units_last4: unitsLast4,
+      window: [cutoff, latest],
+      weeks: weeks,
+      first_week: weeks[0],
+      product_count: products.length,
+      reorder: reorder,
+      reorder_cost_cents: reorder.reduce(function (t, r) { return t + r.suggested_cost_cents; }, 0),
+      slow: slow,
+      slow_cash_cents: slow.reduce(function (t, r) { return t + r.cash_cents; }, 0),
+      top: top,
+      categories: categories,
+      category_weekly: catMatrix,
+      warnings: warnings
+    };
+  }
+
+  /* ---- formatting ---- */
+  var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  function fmtMoney(cents) {
+    var whole = Math.floor(cents / 100), c = cents % 100;
+    return '$' + String(whole).replace(/\B(?=(\d{3})+(?!\d))/g, ',') + '.' + pad(c);
+  }
+  function fmtDate(iso) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso); return MONTHS[+m[2] - 1] + ' ' + (+m[3]); }
+  function fmtTenths(x10) { return Math.floor(x10 / 10) + '.' + (x10 % 10); }
+  function fmtAvg(units4) { return (units4 / WINDOW_WEEKS).toFixed(2); }
+  function csvCell(v) {
+    var s = String(v);
+    if (/^[=+\-@\t\r]/.test(s)) s = "'" + s;           /* stop spreadsheet programs running a cell as a formula */
+    return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+  }
+  function reorderCsv(result) {
+    var lines = [['sku', 'product', 'supplier', 'on_hand', 'reorder_point', 'avg_weekly_units_last_4_weeks',
+      'weeks_of_stock_left', 'suggested_order_qty', 'unit_cost', 'suggested_order_cost', 'status'].join(',')];
+    result.reorder.forEach(function (r) {
+      lines.push([r.sku, r.product, r.supplier, r.on_hand, r.reorder_point, fmtAvg(r.units4),
+        r.weeks_x10 === null ? 'no recent sales' : fmtTenths(r.weeks_x10), r.suggested_qty,
+        (r.unit_cost_cents / 100).toFixed(2), (r.suggested_cost_cents / 100).toFixed(2),
+        'DRAFT - not ordered'].map(csvCell).join(','));
+    });
+    return lines.join('\r\n') + '\r\n';
+  }
+
+  return { parseCSV: parseCSV, analyze: analyze, detectKind: detectKind, reorderCsv: reorderCsv,
+    fmtMoney: fmtMoney, fmtDate: fmtDate, fmtTenths: fmtTenths, fmtAvg: fmtAvg,
+    FriendlyError: FriendlyError, PRODUCT_COLS: PRODUCT_COLS, SALES_COLS: SALES_COLS };
+})();
+
+/* ---------- The page ---------- */
+if (typeof document !== 'undefined') (function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var state = { products: null, sales: null, sample: false, result: null };
+
+  function h(tag, attrs) {
+    var e = document.createElement(tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) {
+      if (k === 'class') e.className = attrs[k]; else e.setAttribute(k, attrs[k]);
+    });
+    function add(c) {
+      if (c === null || c === undefined) return;
+      if (Array.isArray(c)) { c.forEach(add); return; }
+      e.appendChild(typeof c === 'object' ? c : document.createTextNode(String(c)));
+    }
+    for (var i = 2; i < arguments.length; i++) add(arguments[i]);
+    return e;
+  }
+  function clear(node) { while (node.firstChild) node.removeChild(node.firstChild); }
+
+  function showMessage(kind, text, list) {
+    var box = $('messages');
+    var role = kind === 'error' ? 'alert' : 'status';
+    var d = h('div', { 'class': 'banner ' + kind, role: role }, text);
+    if (list && list.length) d.appendChild(h('ul', null, list.map(function (t) { return h('li', null, t); })));
+    box.appendChild(d);
+  }
+  function clearMessages() { clear($('messages')); }
+
+  function fileText(file) {
+    if (file.text) return file.text();
+    return new Promise(function (resolve, reject) {
+      var r = new FileReader();
+      r.onload = function () { resolve(String(r.result)); };
+      r.onerror = function () { reject(r.error); };
+      r.readAsText(file);
+    });
+  }
+
+  function takeFiles(files, forcedKind) {
+    clearMessages();
+    state.sample = false;
+    var list = Array.prototype.slice.call(files);
+    return Promise.all(list.map(function (f) { return fileText(f).then(function (t) { return { name: f.name, text: t }; }); }))
+      .then(function (items) {
+        items.forEach(function (it) {
+          var kind = forcedKind || Core.detectKind(it.text);
+          if (kind === 'products') state.products = it;
+          else if (kind === 'sales') state.sales = it;
+          else showMessage('error', 'I could not tell what "' + it.name + '" is.',
+            ['A stock file needs these columns: ' + Core.PRODUCT_COLS.join(', '),
+             'A sales file needs these columns: ' + Core.SALES_COLS.join(', ')]);
+        });
+        run();
+      })
+      .catch(function () { showMessage('error', 'That file could not be read. Is it a .csv file?'); });
+  }
+
+  function run() {
+    if (!state.products || !state.sales) {
+      $('results').hidden = true;
+      var missing = !state.products ? 'the stock file (products.csv)' : 'the sales file (sales.csv)';
+      if (state.products || state.sales) showMessage('ok', 'Got one file. Now choose ' + missing + '.');
+      return;
+    }
+    try {
+      state.result = Core.analyze(state.products.text, state.sales.text);
+    } catch (e) {
+      $('results').hidden = true;
+      if (e instanceof Core.FriendlyError) showMessage('error', e.message);
+      else showMessage('error', 'Something went wrong reading those files. Check that they are plain .csv files with the column names listed above.');
+      return;
+    }
+    render(state.result);
+  }
+
+  function table(id, caption, headCells, bodyRows, footRow) {
+    var t = $(id); clear(t);
+    t.appendChild(h('caption', null, caption));
+    t.appendChild(h('thead', null, h('tr', null, headCells.map(function (c) {
+      return h('th', { scope: 'col', 'class': c.num ? 'num' : '' }, c.label);
+    }))));
+    t.appendChild(h('tbody', null, bodyRows));
+    if (footRow) t.appendChild(h('tfoot', null, footRow));
+  }
+  function td(v, num) { return h('td', { 'class': num ? 'num' : '' }, v); }
+
+  function tile(label, value, note) {
+    return h('div', { 'class': 'tile' }, h('dt', null, label), h('dd', null, value, note ? h('small', null, note) : null));
+  }
+
+  function render(r) {
+    var who = state.sample ? 'Priya' : 'you';
+    $('results').hidden = false;
+    $('fiction-banner').hidden = !state.sample;
+    $('data-note').textContent = 'Sales from ' + Core.fmtDate(r.first_week) + ' to the week of ' + Core.fmtDate(r.window[1]) +
+      ' (' + r.weeks.length + ' weeks). "Last 4 weeks" means the weeks starting ' + Core.fmtDate(r.window[0]) + ' to ' + Core.fmtDate(r.window[1]) +
+      '. Stock is whatever your stock file says.';
+
+    var tiles = $('tiles'); clear(tiles);
+    tiles.appendChild(tile('Stock value at cost', Core.fmtMoney(r.stock_value_cents), r.product_count + ' products'));
+    tiles.appendChild(tile('At or below reorder point', String(r.reorder_count), 'items to look at'));
+    tiles.appendChild(tile('Slow movers', String(r.slow_count), Core.fmtMoney(r.slow_cash_cents) + ' tied up at cost'));
+    tiles.appendChild(tile('Units sold, last 4 weeks', String(r.units_last4), 'in store and online'));
+
+    /* Messages from the numbers (kept after any file messages) */
+    clearMessages();
+    r.warnings.forEach(function (w) { showMessage('warn', w); });
+
+    $('reorder-note').textContent = 'These items have on hand at or below the reorder point in your stock file. ' +
+      'Weeks of stock left = on hand divided by the average units sold per week over the last 4 weeks. ' +
+      'The suggested order is the reorder_qty from your sheet. It is only a suggestion, so ' + who + ' decide' + (state.sample ? 's' : '') + '.';
+    var rrows = r.reorder.map(function (x) {
+      return h('tr', null, td(x.sku), td(x.product), td(x.supplier), td(x.on_hand, true), td(x.reorder_point, true),
+        td(Core.fmtAvg(x.units4), true), td(x.weeks_x10 === null ? 'no recent sales' : Core.fmtTenths(x.weeks_x10), true),
+        td(x.suggested_qty, true), td(Core.fmtMoney(x.suggested_cost_cents), true));
+    });
+    if (!rrows.length) rrows = [h('tr', null, h('td', { colspan: 9, 'class': 'empty' }, 'Nothing is at or below its reorder point.'))];
+    table('reorder-table', 'Reorder now: ' + r.reorder.length + ' items, lowest weeks of stock first',
+      [{ label: 'SKU' }, { label: 'Product' }, { label: 'Supplier' }, { label: 'On hand', num: 1 }, { label: 'Reorder point', num: 1 },
+       { label: 'Avg units per week (last 4 weeks)', num: 1 }, { label: 'Weeks of stock left', num: 1 },
+       { label: 'Suggested order (qty from your sheet) \u2014 ' + who + ' decide' + (state.sample ? 's' : ''), num: 1 }, { label: 'Cost of suggested order', num: 1 }],
+      rrows,
+      r.reorder.length ? h('tr', null, h('td', { colspan: 8 }, 'Total if all suggested orders were placed'), td(Core.fmtMoney(r.reorder_cost_cents), true)) : null);
+    $('btn-download').disabled = !r.reorder.length;
+
+    $('slow-note').textContent = 'Rule: the item is in stock, but 2 or fewer units sold in the last 4 weeks. ' +
+      'A brand-new item can show up here just because it has not had time to sell, so you decide what is really slow. Biggest cash first.';
+    var srows = r.slow.map(function (x) {
+      return h('tr', null, td(x.sku), td(x.product), td(x.category), td(x.on_hand, true), td(x.units4, true),
+        td(x.last_sold ? Core.fmtDate(x.last_sold) : 'not in this file'), td(Core.fmtMoney(x.cash_cents), true));
+    });
+    if (!srows.length) srows = [h('tr', null, h('td', { colspan: 7, 'class': 'empty' }, 'No slow movers found.'))];
+    table('slow-table', 'Slow movers: ' + r.slow.length + ' items',
+      [{ label: 'SKU' }, { label: 'Product' }, { label: 'Category' }, { label: 'On hand', num: 1 },
+       { label: 'Units sold, last 4 weeks', num: 1 }, { label: 'Last sold (week of)' }, { label: 'Cash tied up at cost', num: 1 }],
+      srows,
+      r.slow.length ? h('tr', null, h('td', { colspan: 6 }, 'Total cash tied up'), td(Core.fmtMoney(r.slow_cash_cents), true)) : null);
+
+    var trows = r.top.map(function (x, i) {
+      return h('tr', null, td(i + 1, true), td(x.sku), td(x.product), td(x.category), td(x.units4, true), td(Core.fmtMoney(x.revenue4_cents), true));
+    });
+    if (!trows.length) trows = [h('tr', null, h('td', { colspan: 6, 'class': 'empty' }, 'No sales in the last 4 weeks.'))];
+    table('top-table', 'Top sellers by units, last 4 weeks',
+      [{ label: 'Rank', num: 1 }, { label: 'SKU' }, { label: 'Product' }, { label: 'Category' },
+       { label: 'Units sold', num: 1 }, { label: 'Sales', num: 1 }], trows);
+
+    renderChart(r);
+  }
+
+  var SVGNS = 'http://www.w3.org/2000/svg';
+  function s(tag, attrs, text) {
+    var e = document.createElementNS(SVGNS, tag);
+    Object.keys(attrs || {}).forEach(function (k) { e.setAttribute(k, attrs[k]); });
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+  function niceMax(v) {
+    if (v <= 10) return 10;
+    var mag = Math.pow(10, Math.floor(Math.log(v) / Math.LN10)), f = v / mag;
+    return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 5 ? 5 : 10) * mag;
+  }
+
+  function renderChart(r) {
+    var W = 720, H = 340, L = 48, R = 12, T = 24, B = 40, pw = W - L - R, ph = H - T - B;
+    var totals = r.weeks.map(function (w, i) {
+      return r.categories.reduce(function (t, c) { return t + r.category_weekly[c][i]; }, 0);
+    });
+    var max = niceMax(Math.max.apply(null, totals.concat([1])));
+    var svg = s('svg', { 'class': 'chart', viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-labelledby': 'chart-title chart-desc' });
+    svg.appendChild(s('title', { id: 'chart-title' }, 'Units sold each week, stacked by category'));
+    svg.appendChild(s('desc', { id: 'chart-desc' }, 'Stacked columns, one per week from ' + Core.fmtDate(r.weeks[0]) + ' to ' +
+      Core.fmtDate(r.weeks[r.weeks.length - 1]) + '. The same numbers are in the table below the chart.'));
+    function y(v) { return T + ph - (v / max) * ph; }
+    for (var k = 0; k <= 4; k++) {
+      var v = max * k / 4;
+      svg.appendChild(s('line', { 'class': 'grid', x1: L, x2: W - R, y1: y(v), y2: y(v) }));
+      svg.appendChild(s('text', { x: L - 6, y: y(v) + 4, 'text-anchor': 'end' }, String(Math.round(v))));
+    }
+    svg.appendChild(s('line', { 'class': 'axis', x1: L, x2: L, y1: T, y2: T + ph }));
+    svg.appendChild(s('line', { 'class': 'axis', x1: L, x2: W - R, y1: T + ph, y2: T + ph }));
+    var slot = pw / r.weeks.length, bw = slot * 0.62;
+    r.weeks.forEach(function (w, i) {
+      var x = L + slot * i + (slot - bw) / 2, acc = 0;
+      r.categories.forEach(function (c, ci) {
+        var u = r.category_weekly[c][i];
+        if (!u) return;
+        var seg = s('rect', { x: x, width: bw, y: y(acc + u), height: (u / max) * ph, style: 'fill:var(--cat-' + (ci % 8 + 1) + ');stroke:#fff;stroke-width:1' });
+        seg.appendChild(s('title', {}, c + ', week of ' + Core.fmtDate(w) + ': ' + u + ' units'));
+        svg.appendChild(seg);
+        acc += u;
+      });
+      svg.appendChild(s('text', { x: x + bw / 2, y: y(totals[i]) - 5, 'text-anchor': 'middle', style: 'font-weight:700' }, String(totals[i])));
+      svg.appendChild(s('text', { x: x + bw / 2, y: T + ph + 16, 'text-anchor': 'middle' }, Core.fmtDate(w)));
+    });
+    svg.appendChild(s('text', { x: L + pw / 2, y: H - 6, 'text-anchor': 'middle' }, 'Week starting (number on top = all units that week)'));
+    var box = $('chart'); clear(box); box.appendChild(svg);
+
+    var lg = $('legend'); clear(lg);
+    r.categories.forEach(function (c, ci) {
+      lg.appendChild(h('li', null, h('span', { 'class': 'swatch', style: 'background:var(--cat-' + (ci % 8 + 1) + ')' }), c));
+    });
+
+    var head = [{ label: 'Category' }].concat(r.weeks.map(function (w) { return { label: Core.fmtDate(w), num: 1 }; })).concat([{ label: 'Total', num: 1 }]);
+    var rows = r.categories.map(function (c) {
+      var vals = r.category_weekly[c], sum = vals.reduce(function (a, b) { return a + b; }, 0);
+      return h('tr', null, h('th', { scope: 'row' }, c), vals.map(function (v) { return td(v, true); }), td(sum, true));
+    });
+    var foot = h('tr', null, h('th', { scope: 'row' }, 'All categories'), totals.map(function (v) { return td(v, true); }),
+      td(totals.reduce(function (a, b) { return a + b; }, 0), true));
+    table('cat-table', 'Units sold per week, by category (week starting)', head, rows, foot);
+  }
+
+  function download() {
+    if (!state.result) return;
+    var blob = new Blob(['﻿' + Core.reorderCsv(state.result)], { type: 'text/csv;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url; a.download = 'reorder-list-DRAFT.csv';
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+  }
+
+  function reset() {
+    state = { products: null, sales: null, sample: false, result: null };
+    $('file-products').value = ''; $('file-sales').value = '';
+    $('results').hidden = true; clearMessages();
+  }
+
+  $('file-products').addEventListener('change', function (e) { if (e.target.files.length) takeFiles(e.target.files, 'products'); });
+  $('file-sales').addEventListener('change', function (e) { if (e.target.files.length) takeFiles(e.target.files, 'sales'); });
+  $('btn-download').addEventListener('click', download);
+  $('btn-reset').addEventListener('click', reset);
+  $('btn-sample').addEventListener('click', function () {
+    clearMessages();
+    if (typeof window.SAMPLE_PRODUCTS_CSV !== 'string' || typeof window.SAMPLE_SALES_CSV !== 'string') {
+      showMessage('error', 'The sample data file (sample-data.js) is missing. Keep it in the same folder as this page.');
+      return;
+    }
+    $('file-products').value = ''; $('file-sales').value = '';
+    state.products = { name: 'products.csv (sample)', text: window.SAMPLE_PRODUCTS_CSV };
+    state.sales = { name: 'sales.csv (sample)', text: window.SAMPLE_SALES_CSV };
+    state.sample = true;
+    run();
+  });
+  var dz = $('dropzone');
+  ['dragenter', 'dragover'].forEach(function (ev) { dz.addEventListener(ev, function (e) { e.preventDefault(); dz.classList.add('over'); }); });
+  ['dragleave', 'drop'].forEach(function (ev) { dz.addEventListener(ev, function (e) { e.preventDefault(); dz.classList.remove('over'); }); });
+  dz.addEventListener('drop', function (e) { if (e.dataTransfer && e.dataTransfer.files.length) takeFiles(e.dataTransfer.files, null); });
+  /* A file dropped anywhere else would make the browser open it and leave this page. */
+  window.addEventListener('dragover', function (e) { e.preventDefault(); });
+  window.addEventListener('drop', function (e) { e.preventDefault(); });
+})();
+
+if (typeof module !== 'undefined' && module.exports) module.exports = Core;
+</script>
+</body>
+</html>

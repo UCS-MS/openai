@@ -1,0 +1,23 @@
+note,machine,cause,minutes
+2026-11-09-day,Plasma,Worn tip and shield,27
+2026-11-09-day,Press brake,Back gauge sensor cable,40
+2026-11-10-day,Big saw,Blade snapped,45
+2026-11-11-second,Powder coat oven,Burner tripping on low gas,60
+2026-11-11-second,Plasma,Water in compressor,20
+2026-11-12-day,Laser,Nozzle swap after head crash,30
+2026-11-12-day,Press brake,Hydraulic hose weeping,20
+2026-11-12-day,Plasma,Out of 3/8 plate,120
+2026-11-13-second,MIG cell 1,Shielding gas empty,10
+2026-11-13-second,Big saw,Clogged coolant pump,24
+2026-11-13-second,Plasma,Torch height control,15
+2026-11-16-day,Press brake,Bad hydraulic fitting,60
+2026-11-17-second,Saw,Guard sensor switch loose,20
+2026-11-17-second,MIG cell 2,Burned ground clamp lug,25
+2026-11-18-day,Plasma,Leaking torch lead,40
+2026-11-18-day,Press brake,Stuck foot pedal,15
+2026-11-18-day,Powder coat oven,Color change cleanout,45
+2026-11-19-second,Big saw,Bandwheel bearing,90
+2026-11-19-second,Laser,Nitrogen ran out,20
+2026-11-20-day,Plasma,Compressor overload,10
+2026-11-20-day,Weld positioner bay 1,Contactor,35
+2026-11-20-day,Big saw,Planned bearing swap,60

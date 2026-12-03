@@ -14,5 +14,6 @@ License: [CC BY 4.0](../LICENSE-docs).
 | [SOP](sop.md) | A standard operating procedure layout |
 | [Shift report](shift-report.md) | A shift handoff record |
 | [Quote sheet](quote-sheet.md) | A quote or estimate with pricing rules |
+| [Ad campaign kit](ad-campaign-kit.md) | A one-page brief, ad copy grid and test plan for a first local ad campaign |
 
 Each template comes as Markdown, with a Word or Google Docs copy where that helps owners.

@@ -1,0 +1,22 @@
+note,date,shift,machine,cause,minutes
+2026-11-09-day,2026-11-09,day,Plasma,Worn tip and shield,25
+2026-11-09-day,2026-11-09,day,Press brake,Loose back-gauge sensor cable,40
+2026-11-10-day,2026-11-10,day,Big saw,Blade broke,45
+2026-11-10-day,2026-11-10,day,MIG bay 3,Wire feeder jam,15
+2026-11-11-second,2026-11-11,second,Powder coat oven,Low gas pressure trips,90
+2026-11-11-second,2026-11-11,second,Plasma,Water in compressor,20
+2026-11-12-day,2026-11-12,day,Laser,Head crash and nozzle swap,30
+2026-11-12-day,2026-11-12,day,Press brake,Hydraulic hose weep,20
+2026-11-13-second,2026-11-13,second,MIG cell 1,Shielding gas ran empty,10
+2026-11-13-second,2026-11-13,second,Big saw,Clogged coolant pump,25
+2026-11-13-second,2026-11-13,second,Plasma,Torch height control fault,15
+2026-11-16-day,2026-11-16,day,Press brake,Hydraulic pressure loss from bad fitting,60
+2026-11-16-day,2026-11-16,day,Powder coat conveyor,Chain jumped,30
+2026-11-17-second,2026-11-17,second,Big saw,Loose guard-sensor switch,20
+2026-11-17-second,2026-11-17,second,MIG cell 2,Burned ground clamp lug,25
+2026-11-18-day,2026-11-18,day,Plasma,Leaking torch lead,40
+2026-11-18-day,2026-11-18,day,Press brake,Stuck foot pedal switch,15
+2026-11-19-second,2026-11-19,second,Big saw,Bandwheel bearing noise,90
+2026-11-19-second,2026-11-19,second,Laser,Nitrogen ran out,20
+2026-11-20-day,2026-11-20,day,Plasma,Compressor overload trip,10
+2026-11-20-day,2026-11-20,day,Welding positioner,Bad contactor (MIG bay 1),35

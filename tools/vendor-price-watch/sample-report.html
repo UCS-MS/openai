@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly vendor price watch</title>
+<style>
+:root {
+  --bg: #f7f6f2; --card: #ffffff; --ink: #1d2733; --muted: #566270; --line: #d9d6cc;
+  --accent: #1f4e79; --rise: #8a3b00; --rise-bg: #fdebd9; --spike: #5b3a8c; --spike-bg: #ece4f7;
+  --ok: #1d5c35; --ok-bg: #e3f2e8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14181d; --card: #1c222a; --ink: #e8ecf0; --muted: #a3afbc; --line: #34404c;
+    --accent: #8ec1f0; --rise: #ffc08a; --rise-bg: #3a2616; --spike: #cdb6f2; --spike-bg: #2b2140;
+    --ok: #9fdcb3; --ok-bg: #1a2e22;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: 1.5rem 1rem 3rem; background: var(--bg); color: var(--ink);
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 62rem; margin: 0 auto; }
+h1 { font-size: 1.7rem; margin: 0 0 .25rem; color: var(--accent); }
+h2 { font-size: 1.2rem; margin: 0 0 .25rem; }
+.meta { color: var(--muted); margin: 0 0 1.25rem; }
+.meta p { margin: 0; }
+.note { display: inline-block; margin-top: .5rem; padding: .15rem .6rem; border: 1px solid var(--line);
+  border-radius: .4rem; background: var(--card); }
+section { background: var(--card); border: 1px solid var(--line); border-radius: .6rem;
+  padding: 1rem 1.1rem 1.1rem; margin: 0 0 1.1rem; }
+section p.intro { margin: 0 0 .75rem; color: var(--muted); }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th, td { text-align: left; padding: .4rem .6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: .8rem; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+td.num { white-space: nowrap; }
+.empty { margin: 0; padding: .5rem .75rem; border-radius: .4rem; background: var(--ok-bg); color: var(--ok); }
+.tag { display: inline-block; padding: 0 .45rem; border-radius: .3rem; font-weight: 600; white-space: nowrap; }
+.tag.up { background: var(--rise-bg); color: var(--rise); }
+.tag.spike { background: var(--spike-bg); color: var(--spike); }
+ul { margin: .25rem 0 0; padding-left: 1.2rem; }
+footer { margin-top: 1.5rem; padding-top: 1rem; border-top: 2px solid var(--line); }
+footer .decides { font-weight: 700; }
+footer small { color: var(--muted); }
+a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<h1>Weekly vendor price watch</h1>
+<div class="meta">
+<p>Week of Nov 30, 2026</p>
+<p>Made from the file: vendor-prices.csv and materials.csv</p>
+<p class="note">Demo business, fictional. All data made up.</p>
+</div>
+<section aria-labelledby="h-cheapest">
+<h2 id="h-cheapest">Cheapest this week</h2>
+<p class="intro">Lowest quote for each item in the week of Nov 30, 2026.</p>
+<div class="scroll"><table>
+<caption class="sr" hidden>Cheapest this week</caption>
+<thead><tr><th scope="col">Item</th><th scope="col">Cheapest</th><th scope="col">Price</th><th scope="col">Next cheapest</th><th scope="col">Cheaper by</th><th scope="col">Note</th></tr></thead><tbody>
+<tr><td>A36 plate 1/2 in</td><td>Supplier B</td><td>$0.638/lb</td><td>Supplier A $0.670/lb</td><td>4.8% less</td><td>Supplier B has been cheapest since the week of Nov 2. Before that it was Supplier A.</td></tr>
+<tr><td>A36 plate 1/4 in</td><td>Supplier B</td><td>$0.662/lb</td><td>Supplier C $0.672/lb</td><td>1.5% less</td><td>Supplier B has been cheapest since the week of Nov 2. Before that it was Supplier A.</td></tr>
+<tr><td>Angle 2x2x1/4</td><td>Supplier D</td><td>$2.61/ft</td><td>Supplier A $2.71/ft</td><td>3.7% less</td><td>Cheapest every week in this file.</td></tr>
+<tr><td>CR sheet 16 ga</td><td>Supplier B</td><td>$84.47/sheet</td><td>Supplier C $85.67/sheet</td><td>1.4% less</td><td>Cheapest every week in this file.</td></tr>
+<tr><td>Grinding discs 4.5 in (box of 25)</td><td>Supplier D</td><td>$47.77/box</td><td>Supplier E $49.45/box</td><td>3.4% less</td><td>Cheapest every week in this file.</td></tr>
+<tr><td>HR sheet 11 ga</td><td>Supplier A</td><td>$76.91/sheet</td><td>Supplier B $78.86/sheet</td><td>2.5% less</td><td>Cheapest every week in this file.</td></tr>
+<tr><td>MIG wire ER70S-6 0.035</td><td>Supplier D</td><td>$2.32/lb</td><td>Supplier E $2.43/lb</td><td>4.5% less</td><td>Cheapest every week in this file.</td></tr>
+<tr><td>Powder coat standard colors</td><td>Supplier E</td><td>$9.40/lb</td><td>Supplier D $9.69/lb</td><td>3.0% less</td><td>Cheapest every week in this file.</td></tr>
+<tr><td>Shielding gas 75/25 cylinder</td><td>Supplier D</td><td>$59.70/cylinder</td><td>Supplier E $66.85/cylinder</td><td>10.7% less</td><td>Supplier D has been cheapest since the week of Nov 9. Before that it was Supplier E.</td></tr>
+<tr><td>Square tube 2x2x1/8</td><td>Supplier C</td><td>$2.95/ft</td><td>Supplier B $3.10/ft</td><td>4.8% less</td><td>Cheapest every week in this file.</td></tr>
+</tbody></table></div>
+</section>
+<section aria-labelledby="h-changed">
+<h2 id="h-changed">Changed more than 5% since last week</h2>
+<p class="intro">Any supplier price that moved this much in one week.</p>
+<p class="empty">Nothing moved more than 5% this week.</p>
+</section>
+<section aria-labelledby="h-rises">
+<h2 id="h-rises">Price rises that stuck</h2>
+<p class="intro">Up 5% or more over the last 6 weeks and still up. A real rise, so re-check quotes that haven&#x27;t been bought yet, and ask other suppliers.</p>
+<div class="scroll"><table>
+<caption class="sr" hidden>Price rises that stuck</caption>
+<thead><tr><th scope="col">Item</th><th scope="col">Supplier</th><th scope="col">Was</th><th scope="col">Now</th><th scope="col">Change</th><th scope="col">What it means</th></tr></thead><tbody>
+<tr><td>Shielding gas 75/25 cylinder</td><td>Supplier E</td><td>$56.78/cylinder (week of Oct 26)</td><td>$66.85/cylinder</td><td><span class="tag up">+17.7%</span></td><td>Supplier D is now the cheapest, at $59.70/cylinder.</td></tr>
+<tr><td>A36 plate 1/4 in</td><td>Supplier A</td><td>$0.644/lb (week of Oct 19)</td><td>$0.695/lb</td><td><span class="tag up">+7.9%</span></td><td>Supplier B is now the cheapest, at $0.662/lb.</td></tr>
+<tr><td>A36 plate 1/2 in</td><td>Supplier A</td><td>$0.626/lb (week of Oct 19)</td><td>$0.670/lb</td><td><span class="tag up">+7.0%</span></td><td>Supplier B is now the cheapest, at $0.638/lb.</td></tr>
+</tbody></table></div>
+</section>
+<section aria-labelledby="h-spikes">
+<h2 id="h-spikes">One-week spikes</h2>
+<p class="intro">Jumped, then came back within a week. Worth a phone call to the supplier, not a reason to change suppliers.</p>
+<div class="scroll"><table>
+<caption class="sr" hidden>One-week spikes</caption>
+<thead><tr><th scope="col">Item</th><th scope="col">Supplier</th><th scope="col">Normal</th><th scope="col">Spike</th><th scope="col">When</th><th scope="col">Change</th><th scope="col">What happened</th></tr></thead><tbody>
+<tr><td>HR sheet 11 ga</td><td>Supplier B</td><td>$78.53/sheet</td><td>$90.14/sheet</td><td>week of Oct 12</td><td><span class="tag spike">+14.8%</span></td><td>Back to $78.53/sheet the next week.</td></tr>
+</tbody></table></div>
+</section>
+<section aria-labelledby="h-costlist">
+<h2 id="h-costlist">Your cost list is out of date</h2>
+<p class="intro">Your cost list compared with this week&#x27;s cheapest quote. Update the list before you quote jobs from it.</p>
+<p class="empty">Every item we could match is within 1% of this week&#x27;s cheapest quote.</p>
+</section>
+<section aria-labelledby="h-notes"><h2 id="h-notes">Notes about the file</h2><ul>
+<li>7 item(s) on your cost list aren&#x27;t in the price file, so they weren&#x27;t checked: A36 plate 3/8 in, HR sheet 14 ga (4x8), Square tube 1x1x1/8, Rectangular tube 2x4x1/4, Flat bar 2x1/4, Round bar 1 in, Channel C3x4.1.</li>
+<li>In the price file but not on your cost list: Grinding discs 4.5 in (box of 25), Shielding gas 75/25 cylinder.</li>
+</ul></section>
+<footer>
+<p>This report only recommends. It never orders, emails or changes anything.</p>
+<p class="decides">Walt decides.</p>
+<small>Tool by UCS &middot; <a href="https://github.com/UCS-MS/openai">github.com/UCS-MS/openai</a> &middot; licensed <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a></small>
+</footer></main></body></html>
